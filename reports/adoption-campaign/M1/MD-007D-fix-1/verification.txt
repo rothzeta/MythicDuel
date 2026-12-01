@@ -1,0 +1,75 @@
+Exact corrected revision cfdd9e03622f6821ad174b72b1dbe5bbb5b67dc1
+
+FixtureActorQualification (build exit 0, process exit 0)
+Authoritative composition 73EFB0228E8A1017DD17100196F4006BCB31B9786ADDFA599F74B5FFF5F740CC.
+HistoryOracle matched nine complete Seat1 refreshes. Seat2 Hand 4→5, Deck 8→7.
+Actor-local Advance revisions 6 → 7 → 8. Stale rejection revision 10.
+Public reveal left 'Seat2 played Fixture Lookout (S2-C0003).' and right 'Seat2 played Fixture Lookout (S2-C0005).'.
+Trusted witness only. Admission left 1→1, right 1→2. Idle step left 1→1, right 2→3. Visible Advance raw sequences 6/7.
+DefenseOracle matched 13 executable opening offers and three separate replies.
+Block A dealt 3/1, Block B dealt 3/2 and discarded B then X, and Pass took S2-1 from 4 to 7. Replies cost zero.
+Forged C, wrong Seat, consumed token and removed target rejected. No blockers resolved immediately; Terminal offered no candidates.
+Queued Refresh, Poll and identical retry matched after in-memory restore. The next step committed once in both sessions.
+Closed session 24 refused its listed d-13 reply. Replacement 26 resolved it; separate session 25 stayed intact.
+Held view stayed immutable and dropping a scoped consumer view left the duel usable.
+A future queued reply crossed a retained publication with identical actor views and resolved at its due step.
+Live fixture actor qualification passed.
+
+MD-006T (build exit 0, process exit 0)
+DETECTED reordered public choices - public order: candidate order differs
+DETECTED omitted blocker - pending defense: candidate membership or cost differs
+PASS defense opening, replies, no blockers, forged/stale and admission refusal
+PASS authored independent histories, receipts, trusted divergence and public reveal
+DETECTED forbidden actor field - refresh: $ field set differs
+DETECTED forbidden receipt field - submit: $ field set differs
+DETECTED same hidden identity in both histories - refresh after extra idle step: private identity or command key is visible
+DETECTED lost public reveal - right public reveal: expected drawn identity once on public Battlefield and gone from own hand
+DETECTED terminal receipt before host step - advance pre-step poll: $.$type value differs
+MD-006T authored checks passed.
+
+FixtureCombatCheck (build exit 0, process exit 0)
+Declaration: cost (0,0,1), X exhausted, Seat1 active, Seat2 d-13 has A/B/pass, budgets 1/1, no damage.
+Block A: X damage 1/2 exhausted, A damage 3/4 ready, S2-1 damage 4, budgets 1/1, Combat d-14.
+Block A again: damage accumulates to 5 on A and 1 on Y, both discarded, S2-2 damage 0, budgets 0/1.
+Block B: B takes 3/3 and X takes 2/2, each exact instance goes to its owner's Discard, S2-1 damage 4.
+Pass: S2-1 damage 4 -> 7, units undamaged, budgets 1/1, Combat d-14.
+Invalid replies: IllegalChoice, WrongActor, StaleDecision; no position, payment or facts; pending input and original remain usable.
+Direct C: C counters for 2 and takes 3, X and C discarded, S2-1 damage 4, Combat d-13 without defense.
+No blockers: declaration and damage in one outcome, S2-1 damage 7, X exhausted, Combat d-13 without defense.
+First break: S2-1 damage 10, one break fact, no win, Y can attack S2-2/S2-3 and cannot target S2-1.
+Second break: S2-1 damage 11 (0 displayed remaining), one break fact, no win, S2-3 is the only Shrine target.
+Third Shrine: Block A keeps damage 7 and Combat; Pass reaches 10, breaks, wins Seat1/Seat2, and all later actions reject.
+Declaration controls: wrong, missing, off-Battlefield and broken targets, opposing/exhausted/new attackers and spent budget preserve the input.
+Seat2 declaration: Seat2 budget 1 -> 0, A exhausts with damage 3, X stays ready with damage 1.
+Fixture combat oracle checks passed.
+
+FixtureSessionCheck (build exit 0, process exit 0)
+Rejections: WrongActor, IllegalChoice, InvalidSubmission, CostUnavailable. World, RNG, IDs and facts unchanged.
+Unsupported schema admission refused with no sequence or pollable receipt.
+Capture A568A6F67D37345D158C5ED4FE7D5DF06F6F24D8EEAC87E9B3F250C7CA3C89CB net10.0.
+Step 5, world revision 1, issuer mythicduel.seat1, sequence 5, Committed.
+Play 1: Seat1 S1-C0001 (hunter). Hand 4, Offerings 0, Battlefield 1, exhausted.
+Canonical codec round-tripped play and prepared defense. Seat2 alone saw d-3.
+Restore rejected duplicate and reassigned instances and an absent Shrine.
+Restore retained the committed receipt and issuer. command-2 committed once in both histories; captures matched.
+Relocated package restored identically; a Hunter Attack edit changed identity and refused restore.
+Owner veto discarded a proposed state, fact, RNG draw and ID. The valid draft reused draw 24003837 and ID 1.
+Live fixture session checks passed.
+
+Direct archive checks
+block-a pending successor equals uninterrupted future (cmp exit 0)
+block-a queued successor equals uninterrupted future (cmp exit 0)
+block-b pending successor equals uninterrupted future (cmp exit 0)
+block-b queued successor equals uninterrupted future (cmp exit 0)
+pass pending successor equals uninterrupted future (cmp exit 0)
+pass queued successor equals uninterrupted future (cmp exit 0)
+Both physical package trees are byte-identical to content/fixture.
+Turn 6 saved Seat2 entries:
+  S2-C0002 fixture.warden entered turn 2 ready=True
+  S2-C0004 fixture.smith entered turn 4 ready=True
+  S2-C0005 fixture.lookout entered turn 4 ready=False
+Turn 9 saved Seat2 entries:
+  S2-C0002 fixture.warden entered turn 4 ready=True
+  S2-C0009 fixture.smith entered turn 5 ready=True
+  S2-C0005 fixture.lookout entered turn 7 ready=False
+Only decoded mutation is owners[0].data.pendingAttack.shrine.value: S2-1 -> S2-missing.
