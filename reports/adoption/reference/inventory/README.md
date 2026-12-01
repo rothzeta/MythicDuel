@@ -9,6 +9,10 @@ The [baseline](../../../../docs/plans/raqia-adoption/baseline.md) also identifie
 V2 combat branch `37695bbaf2908017f1d0d249b2c13be95b27cca9`. It resolves locally.
 MD-001 owns its assessment.
 
+- [Test dispositions](tests.md)
+- [Disputed positions and observations](positions.md)
+- [Reference checks and commands](verification.md)
+
 ## Catalog
 
 The [direct API export](catalog.json) contains all 30 card definitions (13 Red,
@@ -67,8 +71,19 @@ directory so legacy reports stay intact.
 scratch=$(mktemp -d)
 dotnet build MythicDuel.slnx -m:1
 dotnet run --project MythicDuel.Sim --no-build -- --mode catalog --out "$scratch/cli" --catalog-file catalog.json
-dotnet new console -f net10.0 --no-restore -o "$scratch/catalog"
-dotnet add "$scratch/catalog/catalog.csproj" reference "$PWD/MythicDuel.Core/MythicDuel.Core.csproj"
+mkdir -p "$scratch/catalog"
+cat > "$scratch/catalog/catalog.csproj" <<EOF_PROJECT
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$PWD/MythicDuel.Core/MythicDuel.Core.csproj" />
+  </ItemGroup>
+</Project>
+EOF_PROJECT
 ```
 
 Use the following as `"$scratch/catalog/Program.cs"`, then run
