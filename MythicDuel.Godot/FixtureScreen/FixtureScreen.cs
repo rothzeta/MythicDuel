@@ -27,7 +27,8 @@ public partial class FixtureScreen : ScrollContainer
         choices = GetNode<VBoxContainer>("%Choices");
     }
 
-    public void Render(FixtureView view, bool submissionPending = false)
+    public void Render(FixtureView view, bool submissionPending = false,
+        FixtureCommandFeedback? latestFeedback = null)
     {
         if (currentView?.Viewer != view.Viewer || currentView.Decision?.Token != view.Decision?.Token)
             selectedAttacker = null;
@@ -44,7 +45,7 @@ public partial class FixtureScreen : ScrollContainer
             context.Text += $"\n{SeatName(result.Winner)} wins  ·  {SeatName(result.Loser)} loses";
 
         RenderBoard(view);
-        RenderFeedback(view);
+        RenderFeedback(view, latestFeedback);
         RenderHand(view);
         RenderChoices(view);
     }
@@ -82,13 +83,14 @@ public partial class FixtureScreen : ScrollContainer
         }
     }
 
-    private void RenderFeedback(FixtureView view)
+    private void RenderFeedback(FixtureView view, FixtureCommandFeedback? latestFeedback)
     {
         Clear(feedback);
         AddHeading(feedback, "Feedback");
         foreach (var line in view.PublicFeedback)
             AddText(feedback, line);
-        foreach (var receipt in view.OwnFeedback)
+        var receipts = latestFeedback is null ? view.OwnFeedback : [latestFeedback];
+        foreach (var receipt in receipts)
         {
             var status = receipt switch
             {
@@ -99,7 +101,7 @@ public partial class FixtureScreen : ScrollContainer
             };
             AddText(feedback, $"{receipt.Key.Value}  ·  {status}");
         }
-        if (view.PublicFeedback.IsEmpty && view.OwnFeedback.IsEmpty)
+        if (view.PublicFeedback.IsEmpty && receipts.IsEmpty)
             AddText(feedback, "No feedback yet.");
     }
 
