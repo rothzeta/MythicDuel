@@ -60,8 +60,9 @@ timeout 180 "${editor[@]}" --export-release 'MD-008X Linux Exchange' "$scratch/e
 managed=data_MythicDuel.Godot_linuxbsd_x86_64
 export_root=$scratch/export
 test -x "$export_root/fixture.x86_64"
+test -s "$export_root/fixture.x86_64"
 authority=(MythicDuel.App MythicDuel.Engine Raqia.Runtime Raqia.Runtime.Contracts Raqia.Kernel)
-for file in fixture.pck "$managed"/{MythicDuel.Godot.dll,MythicDuel.Godot.deps.json,MythicDuel.Godot.runtimeconfig.json,libhostfxr.so,libhostpolicy.so,libcoreclr.so,System.Private.CoreLib.dll}; do
+for file in fixture.pck "$managed"/{MythicDuel.Godot.dll,MythicDuel.Godot.deps.json,MythicDuel.Godot.runtimeconfig.json,GodotSharp.dll,libhostfxr.so,libhostpolicy.so,libcoreclr.so,System.Private.CoreLib.dll}; do
     test -s "$export_root/$file"
 done
 for assembly in "${authority[@]}"; do
