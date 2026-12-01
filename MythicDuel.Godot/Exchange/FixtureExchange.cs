@@ -1,4 +1,5 @@
 using Godot;
+using GodotEngine = global::Godot.Engine;
 
 namespace MythicDuel.GodotHost;
 
@@ -9,7 +10,7 @@ public partial class FixtureExchange : Node
 #if FIXTURE_EXCHANGE
         if (!OS.HasFeature("editor") && OS.GetCmdlineUserArgs() is ["--fixture-exchange", .. var args])
         {
-            Console.WriteLine($"godot={Godot.Engine.GetVersionInfo()["string"]} display={DisplayServer.GetName()}");
+            Console.WriteLine($"godot={GodotEngine.GetVersionInfo()["string"]} display={DisplayServer.GetName()}");
             GetTree().Quit(Support.MD007D.Program.RunExchange("godot", OS.GetExecutablePath(), args));
             return;
         }
