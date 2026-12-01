@@ -1,0 +1,376 @@
+MD-002D-1 verification transcript, 2026-12-01 UTC
+MythicDuel source ac83a8f82fca10100f3d35de5461b8c5f5c05d64
+Tested consumer b8bb98de6bac27eaaf7b0cc3fa35d94ed3158fb3
+Raqia gitlink and checked-out HEAD 82abe6517d02cb416cb4c0ff08cddeaf2dace26a
+Console color control sequences and trailing whitespace removed.
+
+--- Initial GitHub access in default network sandbox ---
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002d
+command=GIT_TERMINAL_PROMPT=0 git ls-remote https://github.com/rothzeta/raqia.git HEAD
+fatal: unable to access 'https://github.com/rothzeta/raqia.git/': Could not resolve host: github.com
+exit=128
+
+--- Corrected GitHub access with approved network ---
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002d
+command=GIT_TERMINAL_PROMPT=0 git ls-remote https://github.com/rothzeta/raqia.git HEAD
+82abe6517d02cb416cb4c0ff08cddeaf2dace26a	HEAD
+exit=0
+
+--- Fresh clone bootstrap with approved network ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=GIT_TERMINAL_PROMPT=0 git submodule update --init -- vendor/raqia
+Submodule 'raqia' (https://github.com/rothzeta/raqia.git) registered for path 'vendor/raqia'
+Cloning into '/tmp/md-002d.AITyaIea/consumer/vendor/raqia'...
+Submodule path 'vendor/raqia': checked out '82abe6517d02cb416cb4c0ff08cddeaf2dace26a'
+exit=0
+
+--- Pinned .NET SDK ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet --version
+10.0.401
+exit=0
+
+--- Headless managed build ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet build Support/MD-002D/HeadlessCheck/HeadlessCheck.csproj -m:1
+
+Welcome to .NET 10.0!
+---------------------
+SDK Version: 10.0.401
+
+----------------
+Installed an ASP.NET Core HTTPS development certificate.
+To trust the certificate, run 'dotnet dev-certs https --trust'
+Learn about HTTPS: https://aka.ms/dotnet-https
+
+----------------
+Write your first app: https://aka.ms/dotnet-hello-world
+Find out what's new: https://aka.ms/dotnet-whats-new
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+  Determining projects to restore...
+  Restored /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 142 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj (in 159 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj (in 159 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj (in 142 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/Support/MD-002D/HeadlessCheck/HeadlessCheck.csproj (in 159 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.App/MythicDuel.App.csproj (in 159 ms).
+  Raqia.Kernel -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+/tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj]
+  MythicDuel.Engine -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.App/bin/Debug/net10.0/MythicDuel.App.dll
+  HeadlessCheck -> /tmp/md-002d.AITyaIea/consumer/Support/MD-002D/HeadlessCheck/bin/Debug/net10.0/HeadlessCheck.dll
+
+Build succeeded.
+
+/tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj]
+    1 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.11
+exit=0
+
+--- Headless operation and view ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet run --project Support/MD-002D/HeadlessCheck/HeadlessCheck.csproj --no-build
+Raqia headless check passed. Queued -> Committed. View 3 -> 7 (revision 0 -> 1). Closed.
+exit=0
+
+--- Godot managed build ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet build MythicDuel.Godot/MythicDuel.Godot.csproj -m:1
+  Determining projects to restore...
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj (in 870 ms).
+  5 of 6 projects are up-to-date for restore.
+  Raqia.Kernel -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  MythicDuel.Engine -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.App/bin/Debug/net10.0/MythicDuel.App.dll
+  MythicDuel.Godot -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Godot/.godot/mono/temp/bin/Debug/MythicDuel.Godot.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.50
+exit=0
+
+--- Reference build ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet build MythicDuel.slnx -m:1
+  Determining projects to restore...
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Core/MythicDuel.Core.csproj (in 146 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine.Sim/MythicDuel.Engine.Sim.csproj (in 91 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Sim/MythicDuel.Sim.csproj (in 152 ms).
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Tests/MythicDuel.Tests.csproj (in 1.46 sec).
+  Restored /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj (in 1.46 sec).
+  3 of 8 projects are up-to-date for restore.
+  MythicDuel.Core -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Core/bin/Debug/net10.0/MythicDuel.Core.dll
+  Raqia.Kernel -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  MythicDuel.Engine -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  MythicDuel.Engine.Sim -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll
+  MythicDuel.Engine.Tests -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll
+  MythicDuel.Sim -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Sim/bin/Debug/net10.0/MythicDuel.Sim.dll
+  MythicDuel.Tests -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.54
+exit=0
+
+--- Reference tests ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet test MythicDuel.slnx -m:1
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Raqia.Kernel -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002d.AITyaIea/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  MythicDuel.Engine -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  MythicDuel.Engine.Tests -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll
+Test run for /tmp/md-002d.AITyaIea/consumer/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 30 ms - MythicDuel.Engine.Tests.dll (net10.0)
+  MythicDuel.Core -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Core/bin/Debug/net10.0/MythicDuel.Core.dll
+  MythicDuel.Sim -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Sim/bin/Debug/net10.0/MythicDuel.Sim.dll
+  MythicDuel.Tests -> /tmp/md-002d.AITyaIea/consumer/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll
+Test run for /tmp/md-002d.AITyaIea/consumer/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    77, Skipped:     0, Total:    77, Duration: 523 ms - MythicDuel.Tests.dll (net10.0)
+exit=0
+
+--- Reference single game ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet run --project MythicDuel.Sim --no-build -- --mode single --seed 123 --deck-red red-hunter-evolution --deck-iron iron-hyena-aggro --out /tmp/md-002d.AITyaIea/poc/single
+Single game complete: winner=red-hunter-evolution turns=24
+exit=0
+
+--- Reference 100-game batch ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet run --project MythicDuel.Sim --no-build -- --mode batch --games 100 --seed 123 --deck-red red-hunter-evolution --deck-iron iron-hyena-aggro --out /tmp/md-002d.AITyaIea/poc/batch
+Batch complete: 100 games written to /tmp/md-002d.AITyaIea/poc/batch/20261201-171908
+exit=0
+
+--- Godot editor identity ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --version
+4.7.2.stable.mono.official.ed1daf0bf
+exit=0
+
+--- Godot project import ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --path MythicDuel.Godot --import
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] loading_editor_layout | Started Loading editor (5 steps)
+[   0% ] loading_editor_layout | Loading editor layout...
+[  16% ] loading_editor_layout | Loading docks...
+[ DONE ] loading_editor_layout
+
+exit=0
+
+--- Disposable scene first X11 attempt ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=xvfb-run -a -s -screen\ 0\ 1024x768x24\ -nolisten\ tcp /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --verbose --path MythicDuel.Godot --scene res://MD002DSceneCheck.tscn --quit-after 2
+xvfb-run: error: xauth command not found
+exit=3
+
+--- Disposable scene with direct Xvfb before providing X11 libraries ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+virtual display=:0 (Xvfb -displayfd 3 -screen 0 1024x768x24 -nolisten tcp)
+command=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --verbose --audio-driver Dummy --path MythicDuel.Godot --scene res://MD002DSceneCheck.tscn --quit-after 2
+WorkerThreadPool: 6 threads, 1 max low-priority.
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+SDL: Init OK!
+Accessibility: AccessKit driver loaded.
+libXcursor.so.1: cannot open shared object file: No such file or directory
+ERROR: Can't load XCursor dynamically.
+   at: DisplayServerX11 (platform/linuxbsd/x11/display_server_x11.cpp:6853)
+WARNING: Display driver x11 failed, falling back to wayland.
+     at: setup2 (main/main.cpp:3380)
+libwayland-client.so.0: cannot open shared object file: No such file or directory
+WARNING: Can't load the Wayland client library.
+     at: init (platform/linuxbsd/wayland/wayland_thread.cpp:5531)
+ERROR: Could not initialize the Wayland thread.
+   at: DisplayServerWayland (platform/linuxbsd/wayland/display_server_wayland.cpp:2296)
+ERROR: Can't create the Wayland display server.
+   at: create_func (platform/linuxbsd/wayland/display_server_wayland.cpp:2264)
+ERROR: Unable to create DisplayServer, all display drivers failed.
+Use "--headless" command line argument to run the engine in headless mode if this is desired (e.g. for continuous integration).
+   at: setup2 (main/main.cpp:3390)
+WARNING: 6 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+     at: cleanup (core/object/object.cpp:2536)
+Leaked instance: NavigationServer2DManager:3087007906
+Leaked instance: NavigationServer3DManager:3103785123
+Leaked instance: GDScriptEditorTranslationParserPlugin:9223372040042447016 - Reference count: 2
+Leaked instance: AccessibilityServer:3288334510
+Leaked instance: DisplayServer:3305111727
+Leaked instance: NativeMenu:3321888944
+Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).
+Orphan StringName: add_icon_radio_check_item (static: 0, total: 1)
+Orphan StringName: add_filter (static: 0, total: 1)
+Orphan StringName: add_tab (static: 0, total: 1)
+Orphan StringName: filters (static: 0, total: 1)
+Orphan StringName: add_icon_item (static: 0, total: 1)
+Orphan StringName: add_item (static: 0, total: 1)
+Orphan StringName: set_filters (static: 0, total: 1)
+Orphan StringName: add_icon_check_item (static: 0, total: 1)
+Orphan StringName: add_multistate_item (static: 0, total: 1)
+Orphan StringName: set_tab_title (static: 0, total: 1)
+Orphan StringName: atr (static: 0, total: 1)
+Orphan StringName: add_check_item (static: 0, total: 1)
+Orphan StringName: text (static: 0, total: 1)
+Orphan StringName: AudioStream (static: 0, total: 1)
+Orphan StringName: tr (static: 0, total: 1)
+Orphan StringName: add_submenu_item (static: 0, total: 1)
+Orphan StringName: add_submenu_node_item (static: 0, total: 1)
+Orphan StringName: set_tooltip_text (static: 0, total: 1)
+Orphan StringName: AudioStreamRandomizer (static: 0, total: 6)
+Orphan StringName: tr_n (static: 0, total: 1)
+Orphan StringName: placeholder_text (static: 0, total: 1)
+Orphan StringName: set_text (static: 0, total: 1)
+Orphan StringName: atr_n (static: 0, total: 1)
+Orphan StringName: tooltip_text (static: 0, total: 1)
+Orphan StringName: add_separator (static: 0, total: 1)
+Orphan StringName: set_placeholder (static: 0, total: 1)
+Orphan StringName: set_item_text (static: 0, total: 1)
+Orphan StringName: add_radio_check_item (static: 0, total: 1)
+StringName: 28 unclaimed string names at exit.
+exit=1
+
+--- Disposable scene in headless Godot ---
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --verbose --path MythicDuel.Godot --scene res://MD002DSceneCheck.tscn --quit-after 2
+WorkerThreadPool: 6 threads, 1 max low-priority.
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+SDL: Init OK!
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+.NET: Initializing module...
+Found hostfxr: /home/metatron/.dotnet/host/fxr/10.0.12/libhostfxr.so
+.NET: hostfxr initialized
+.NET: GodotPlugins initialized
+CORE API HASH: 3677103882
+EDITOR API HASH: 1629494564
+SceneTreeFTI: traversal method DEFAULT
+Loaded system CA certificates
+Loading resource: res://MD002DSceneCheck.tscn remapped: res://MD002DSceneCheck.tscn
+Completed load for: 'res://MD002DSceneCheck.tscn' remapped 'res://MD002DSceneCheck.tscn' at thread -1
+Unloading: Disposing tracked instances...
+Unloading: Finished disposing tracked instances.
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
+exit=0
+
+--- Scratch Debian X11 dependency download ---
+cwd=/tmp/md-002d.AITyaIea/desktop-debs
+command=apt-get download libxcursor1 libxinerama1 libxss1
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 libxcursor1 amd64 1:1.2.3-1 [39.7 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 libxinerama1 amd64 2:1.1.4-3+b4 [16.0 kB]
+Get:4 https://deb.debian.org/debian trixie/main amd64 libxss1 amd64 1:1.2.3-1+b3 [17.0 kB]
+Fetched 72.7 kB in 0s (434 kB/s)
+exit=0
+
+--- Disposable scene with direct Xvfb and scratch X11 libraries ---
+LD_LIBRARY_PATH=/tmp/md-002d.AITyaIea/desktop-lib/usr/lib/x86_64-linux-gnu
+cwd=/tmp/md-002d.AITyaIea/consumer
+virtual display=:0 (Xvfb -displayfd 3 -screen 0 1024x768x24 -nolisten tcp)
+command=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --verbose --audio-driver Dummy --path MythicDuel.Godot --scene res://MD002DSceneCheck.tscn --quit-after 2
+WorkerThreadPool: 6 threads, 1 max low-priority.
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+SDL: Init OK!
+Accessibility: AccessKit driver loaded.
+Xshape 1.1 detected.
+Xinerama 1.1 detected.
+Xrandr 1.6 detected.
+Xrender 0.11 detected.
+Xinput 2.2 detected.
+XInput: Refreshing devices.
+XInput: No touch devices found.
+Input method started.
+Detecting GPUs, set DRI_PRIME in the environment to override GPU detection logic.
+Only one GPU found, using default.
+Accessibility: window 0 adapter created.
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+XcursorGetTheme could not get cursor theme
+Failed loading custom cursor: left_ptr
+Failed loading custom cursor: xterm
+Failed loading custom cursor: hand2
+Failed loading custom cursor: cross
+Failed loading custom cursor: watch
+Failed loading custom cursor: left_ptr_watch
+Failed loading custom cursor: fleur
+Failed loading custom cursor: dnd-move
+Failed loading custom cursor: crossed_circle
+Failed loading custom cursor: v_double_arrow
+Failed loading custom cursor: h_double_arrow
+Failed loading custom cursor: size_bdiag
+Failed loading custom cursor: size_fdiag
+Failed loading custom cursor: move
+Failed loading custom cursor: row_resize
+Failed loading custom cursor: col_resize
+Failed loading custom cursor: question_arrow
+DBus 1.16.2 detected.
+Using "default" pen tablet driver...
+Shader 'CanvasSdfShaderGLES3' SHA256: e1fc4015d45db07fce0346b99c312728ab006030520ec796da1461e1428345c5
+Shader 'SkeletonShaderGLES3' SHA256: e42116215ed2a92dea7085176e3b3f1089edcb71a3405ab67073ce8e77114587
+Shader 'ParticlesShaderGLES3' SHA256: ffb4401639aafac71f9f113685cb6db157587dac2f1a352495327188f37419b2
+Shader 'ParticlesCopyShaderGLES3' SHA256: 826f4c822241d48a5251f5069f9781b034e657d580e0c94bb916da952bee53b5
+Shader 'CopyShaderGLES3' SHA256: 8e9443aa4b684ddd8943bffac4063cca51daba573b73bd6ebb6a15a023b35d42
+Shader 'CubemapFilterShaderGLES3' SHA256: 7d0f7673e184bb74d9f911e0aa90b55d157f7c33b79e4672b4fca4fb3573ac00
+Shader 'GlowShaderGLES3' SHA256: 427cfd9bd0cc4045ecaa4bc4f23055a2a40660411d8e1663897a7c2cd3c80665
+Shader 'PostShaderGLES3' SHA256: d42fe4516c6fdc8d420760c688277f65a0eb2c3ab6939c556404e04b25605697
+Shader 'FeedShaderGLES3' SHA256: 9c5f15371d9ed62661ff3bb3ecc28f82cb15be9a4be89518b1f6fd8d372fbe4b
+Shader 'CanvasShaderGLES3' SHA256: 16f1396f2f5ac39d277138cd33a6d284e2d97309f2a547816c220d0ef0318826
+Shader 'CanvasOcclusionShaderGLES3' SHA256: 6baa8caaecef40c331cf27f156879d8ca7d8bf94ec84f8168903490f61264d2d
+Shader 'SceneShaderGLES3' SHA256: 31a20b10164e4dec5c32d2d55b7815f3753e61e5a14deee17dcbc8ad8ddad8d8
+Shader 'SkyShaderGLES3' SHA256: 018037c76675d5aa479b8d6fab4462587586616124093692f099b74ed4b847ef
+Shader 'TexBlitShaderGLES3' SHA256: 164ea8204afa014fcb0dc8b854e570f311fcde3c83c12332ea81730620f6a63d
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+.NET: Initializing module...
+Found hostfxr: /home/metatron/.dotnet/host/fxr/10.0.12/libhostfxr.so
+.NET: hostfxr initialized
+.NET: GodotPlugins initialized
+CORE API HASH: 3677103882
+EDITOR API HASH: 1629494564
+SceneTreeFTI: traversal method DEFAULT
+Loaded system CA certificates
+Loading resource: res://MD002DSceneCheck.tscn remapped: res://MD002DSceneCheck.tscn
+Completed load for: 'res://MD002DSceneCheck.tscn' remapped 'res://MD002DSceneCheck.tscn' at thread -1
+Unloading: Disposing tracked instances...
+Unloading: Finished disposing tracked instances.
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
+Accessibility: window 0 adapter destroyed.
+exit=0
