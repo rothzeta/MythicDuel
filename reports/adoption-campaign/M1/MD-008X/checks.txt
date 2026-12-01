@@ -1,0 +1,102 @@
+MD-008X solution and fixture checks
+Candidate fa43fea79256adbe844a263eb7edf53adc0091cf
+Private ordinary source /tmp/md008x.y3IazY1T/ordinary/source
+The initial solution build used commit 985abc5dbedcd46b68943313acd91dd86b5df05f.
+The candidate changes after that commit affect only the private staging, verifier and support README.
+The scratch source was aligned to the candidate before the final tests and remaining checks.
+
+build raw=/tmp/md008x.y3IazY1T/ordinary/logs/build.log sha256=942f7ed30efd26a931f64e52f22fd2117e74bf0c6f150647d0f4975b9289052d
+cwd=/tmp/md008x.y3IazY1T/ordinary/source
+command=dotnet build MythicDuel.slnx -m:1
+Build succeeded.
+exit=0
+
+test-private raw=/tmp/md008x.y3IazY1T/ordinary/logs/test-private.log sha256=a7822c75a60ef53b738fc7953339c1e6a3d2455a6e63e0de8d35fc5d99b3b6c9
+cwd=/tmp/md008x.y3IazY1T/ordinary/source
+command=unshare --user --map-root-user --net bash -ec ip\ link\ set\ lo\ up\;\ exec\ \"\$@\" _ dotnet test MythicDuel.slnx -m:1
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 37 ms - MythicDuel.Engine.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:    77, Skipped:     0, Total:    77, Duration: 522 ms - MythicDuel.Tests.dll (net10.0)
+exit=0
+
+godot-build raw=/tmp/md008x.y3IazY1T/ordinary/logs/godot-build.log sha256=8180275b4a7be8c3e385a15b4767e84ef7d2a57dc277620735615ba60bc02d82
+cwd=/tmp/md008x.y3IazY1T/ordinary/source
+command=dotnet build MythicDuel.Godot/MythicDuel.Godot.csproj -m:1
+Build succeeded.
+exit=0
+
+poc-single raw=/tmp/md008x.y3IazY1T/ordinary/logs/poc-single.log sha256=c840e0f346f0e6e4492ad2b9e25b9723ec99d79f835cc64ce61da98172f8fc3e
+cwd=/tmp/md008x.y3IazY1T/ordinary/source
+command=dotnet run --project MythicDuel.Sim --no-build -- --mode single --seed 123 --deck-red red-hunter-evolution --deck-iron iron-hyena-aggro --out /tmp/md008x.y3IazY1T/ordinary/poc-single
+Single game complete: winner=red-hunter-evolution turns=24
+exit=0
+
+poc-batch raw=/tmp/md008x.y3IazY1T/ordinary/logs/poc-batch.log sha256=561aaeaa13d29ffc3aa2bbbd788bf56f12524f5c493d2d259b59c90720fc257a
+cwd=/tmp/md008x.y3IazY1T/ordinary/source
+command=dotnet run --project MythicDuel.Sim --no-build -- --mode batch --games 100 --seed 123 --deck-red red-hunter-evolution --deck-iron iron-hyena-aggro --out /tmp/md008x.y3IazY1T/ordinary/poc-batch
+Batch complete: 100 games written to /tmp/md008x.y3IazY1T/ordinary/poc-batch/20261201-205955
+exit=0
+
+md007d-exact raw=/tmp/md008x.y3IazY1T/ordinary/logs/md007d-exact.log sha256=91d2f13306ee3a28425e4c008674b88db53300c4cc9cfdd944a418c402183c64
+cwd=/tmp/md008x.y3IazY1T/ordinary/source
+command=bash Support/MD-007D/verify.sh
+Build succeeded.
+semantic refusal: session.candidate-failed: The decision, attack or result does not match the window. (Parameter 'state')
+Both disk boundaries matched uninterrupted control for all three replies.
+parent exit=0 run=/tmp/md-007d.aKxTxrDn source=fa43fea79256adbe844a263eb7edf53adc0091cf
+exit=0
+
+interactive raw=/tmp/md008x.y3IazY1T/ordinary/logs/interactive.log sha256=4c2ea7741fe46e5cbd55394d7ba7b6ef85249357ce112ca6c5734175d838d936
+cwd=/tmp/md008x.y3IazY1T/ordinary/work
+command=python3 /tmp/md008x.y3IazY1T/ordinary/source/Support/MD-007L/check-console-input.py /tmp/md008x.y3IazY1T/ordinary/source/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll /tmp/md008x.y3IazY1T/ordinary/source/content/fixture
+Input did not match the current decision and choice number.
+Fixture closed by input.
+exit=0
+
+ranked raw=/tmp/md008x.y3IazY1T/ordinary/logs/ranked.log sha256=48950a32eed49f602525e7ede4558aedd3e1a137a74863c90ad552a6ed9f8984
+cwd=/tmp/md008x.y3IazY1T/ordinary/work
+command=dotnet /tmp/md008x.y3IazY1T/ordinary/source/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll --mode fixture --package /tmp/md008x.y3IazY1T/ordinary/source/content/fixture --seed 123 --bots
+Seat2 defeated Seat1 on turn 31.
+exit=0
+
+legacy-stdin raw=/tmp/md008x.y3IazY1T/ordinary/logs/legacy-stdin.log sha256=3f3bd51fc1a68d2cc1321e1506682424a3ee048a85eed0eebc6a3c8d3489b49e
+cwd=/tmp/md008x.y3IazY1T/ordinary/work
+command=bash -o pipefail -c printf\ \"\\nq\\n\"\ \|\ timeout\ 10\ dotnet\ \"\$1\" _ /tmp/md008x.y3IazY1T/ordinary/source/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll
+Action executed. Turn advanced.
+exit=0
+
+legacy-batch raw=/tmp/md008x.y3IazY1T/ordinary/logs/legacy-batch.log sha256=0b53bbfc951eb44f0b530f2fb168dcfacbb2773c61fb4529927215ef783b3f18
+cwd=/tmp/md008x.y3IazY1T/ordinary/work
+command=dotnet /tmp/md008x.y3IazY1T/ordinary/source/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll --mode batch --games 2 --out /tmp/md008x.y3IazY1T/ordinary/legacy-batch
+Batch complete: 2 games run.
+exit=0
+
+Reference batch seeds 123–222
+games=100 red=74 iron=26 timeouts=0
+39d6015fc3dcdfeeb53a484432b2fd3b8e04f39043aa93783bf4c9f77cad45af  /tmp/md008x.y3IazY1T/ordinary/poc-batch/20261201-205955/batch-summary.json
+The solution and MD-007D builds reported existing CS8603 in RandomLegalBot.cs:11.
+
+Preflight observations and recovery
+/tmp/md008x.y3IazY1T/logs/stage.log
+Default sandbox denied the private network setup netlink socket. Staging stopped at editor import.
+/tmp/md008x.y3IazY1T/preflight2/logs/stage.log
+Under the default sandbox, editor socket setup and the MSBuild subprocess failed.
+The exporter returned but the fresh stage also lacked MythicDuel.Godot.dll. The output-presence guard stopped staging.
+/tmp/md008x.y3IazY1T/preflight2/logs/direct.log
+Direct publishing then exposed missing FixtureCombatFacts namespace import, corrected before the first committed build.
+/tmp/md008x.y3IazY1T/candidate/logs/godot-identify.log
+The complete export started on X11 and exited 1 because its release template disables --scene overrides.
+The final export was rebuilt in a fresh stage and selected the packaged scene via override.cfg.
+/tmp/md008x.y3IazY1T/ordinary/logs/test.log
+The initial solution test command exited 1 after the host runner was denied a local socket.
+Both suites passed inside an isolated loopback network namespace.
+/tmp/md008x.y3IazY1T/ordinary/logs/md007d.log
+The first MD-007D rerun passed but its source metadata lookup found no .git in the clean archive.
+The later MD-007D run used private Git metadata pointing at the candidate and recorded the revision.
+/tmp/md008x.y3IazY1T/ordinary/logs/legacy.log
+The legacy CLI stdin reached EOF without a quit command. Its existing input loop continued until SIGTERM (exit 143).
+A bounded run with Enter and q on stdin passed, as did its legacy batch mode.
+
+Package pins and external qualification
+Foundation revision 82abe6517d02cb416cb4c0ff08cddeaf2dace26a and toolchain match the MD-002 qualification.
+The earlier Foundation conformance evidence is referenced in the report.
+The ordinary Godot build did not select the opt-in diagnostic MSBuild target.

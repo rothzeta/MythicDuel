@@ -1,0 +1,294 @@
+MD-008X private runtime evidence
+Collected 2026-12-01T21:02:49+00:00
+Raw staging and runtime evidence /tmp/md008x.y3IazY1T/final
+Full shell trace and combined verifier log digests
+d6db9495df288ea9bc474d113eebf8ba4d5c2a9c69d60b2e1173389f749f8136  /tmp/md008x.y3IazY1T/final/logs/stage.log
+a02ab3a931436daec465cc2ecbb1882b8e0bf9327a3adce29b8ad25e80af89b7  /tmp/md008x.y3IazY1T/final/logs/verify.log
+87e9572cf030493a1f7ba83d385129046b224374ca1414911674b30fc44276d7  /tmp/md008x.y3IazY1T/final/logs/xvfb.log
+
+Pinned build, import, copy, and export commands from staging trace
+launch cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m1-md-008x
+bash -x /tmp/md008x.y3IazY1T/final/source/Support/MD-008X/stage.sh /tmp/md008x.y3IazY1T/final/source /tmp/md008x.y3IazY1T/final /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64
++ cd /tmp/md008x.y3IazY1T/final/source
++ dotnet --version
++ dotnet new sln --name MythicDuel.Godot --output MythicDuel.Godot --format sln
++ dotnet sln MythicDuel.Godot/MythicDuel.Godot.sln add MythicDuel.Godot/MythicDuel.Godot.csproj
++ dotnet restore MythicDuel.Godot/MythicDuel.Godot.csproj -m:1 -r linux-x64 -p:SelfContained=true -p:Configuration=ExportRelease
++ timeout 120 unshare --user --map-root-user --net env GODOT_SILENCE_ROOT_WARNING=1 /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --import
++ timeout 180 unshare --user --map-root-user --net env GODOT_SILENCE_ROOT_WARNING=1 /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --export-release 'MD-008X Linux Exchange' /tmp/md008x.y3IazY1T/final/export/fixture.x86_64
++ cp -a content/fixture /tmp/md008x.y3IazY1T/final/export/content/
++ cp -a /tmp/md008x.y3IazY1T/final/export /tmp/md008x.y3IazY1T/final/relocated
++ diff -qr /tmp/md008x.y3IazY1T/final/export /tmp/md008x.y3IazY1T/final/relocated
++ dotnet publish MythicDuel.Engine.Sim/MythicDuel.Engine.Sim.csproj -m:1 -c Release -r linux-x64 --self-contained -o /tmp/md008x.y3IazY1T/final/sim
++ cp -a content/fixture /tmp/md008x.y3IazY1T/final/sim/content/
++ diff -qr /tmp/md008x.y3IazY1T/final/sim/content/fixture /tmp/md008x.y3IazY1T/final/relocated/content/fixture
+exit=0
+
+Executable, PCK, startup override and managed entry digests
+d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc  /tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64
+7d8540d600e47b806c178eccb5c37138980541587a686d840bcba12f1697ef0e  /tmp/md008x.y3IazY1T/final/relocated/fixture.pck
+4168108df934176c87084a8fe0094a44863c5de345cfb6f5786e5baf6b4447c1  /tmp/md008x.y3IazY1T/final/relocated/override.cfg
+dce55f07ab0c0997167cb72be8a28c7a4c3fb239e105dd95444e98e23397e542  /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.dll
+a897ad9fa71f23141ff992996d4d163d66ef0a2dd66ae992e6ecf9a73c075131  /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim
+2fd623f5894c9edbaea77378cc0c5963211f0d054edf3cc3aaf0bc42bd139486  /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.dll
+
+Verifier output with every comparison, process ID, exit, wrapper argv digest and full log digest
+command=python3 /tmp/md008x.y3IazY1T/final/source/Support/MD-008X/verify.py /tmp/md008x.y3IazY1T/final /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-008x
+Xvfb -displayfd 4 -screen 0 1024x768x24 -nolisten tcp -auth /tmp/md008x.y3IazY1T/final/runtime-profile/Xauthority
+private display=:0 pid=1082626
+inventory export 205 files 01d917c21c9da310ba9e75f1891ed99417f985d5fbdf901faa167666c339d64f
+inventory relocated 205 files 01d917c21c9da310ba9e75f1891ed99417f985d5fbdf901faa167666c339d64f
+inventory sim 208 files 435dd2d7d77eae38a7c8ef881a8303f92848073cc9d57cb815aad22ab5b4e9e4
+dependency /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json MythicDuel.App/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json MythicDuel.Engine/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json Raqia.Runtime/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json Raqia.Runtime.Contracts/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json Raqia.Kernel/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json MythicDuel.Engine.Sim/1.0.0
+payload ad29bf0ecc9d4224f15bf6d5c7f110febe44fa7077970bbf0213967007603dd3 /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.deps.json
+payload 542c92af19efa01d5f899547dda634acddfdd16ff03970f25584a81ebd3f4a3d /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.runtimeconfig.json
+payload 2420322efa34abb54e37f27ec39060cf90e3bb135fae5f91c644aac1216d8f1d /tmp/md008x.y3IazY1T/final/sim/libhostfxr.so
+payload df5cfe7ba5abf7931f4836726f2fbb0d47dc32caa45d3c209ddf7ccd25c32f4c /tmp/md008x.y3IazY1T/final/sim/libcoreclr.so
+dependency /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json MythicDuel.App/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json MythicDuel.Engine/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json Raqia.Runtime/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json Raqia.Runtime.Contracts/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json Raqia.Kernel/1.0.0
+dependency /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json MythicDuel.Godot/1.0.0
+payload fcdd99533955e1facfc1e444e461762663e7794f548a90c691f7d68517d8703b /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.deps.json
+payload 542c92af19efa01d5f899547dda634acddfdd16ff03970f25584a81ebd3f4a3d /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.runtimeconfig.json
+payload 2420322efa34abb54e37f27ec39060cf90e3bb135fae5f91c644aac1216d8f1d /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/libhostfxr.so
+payload df5cfe7ba5abf7931f4836726f2fbb0d47dc32caa45d3c209ddf7ccd25c32f4c /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/libcoreclr.so
+sim-identify pid=1082650 exit=0 argv.sha256=4fcdd14074903ac14d1d075a0c193ff8210e93f71af8c93de53744346dbc3b38 log.sha256=d81f3b04125f7b024cb2bebfa625ea9979b0d0f2e37ef2909930d983c900ea62
+godot-identify pid=1082687 exit=0 argv.sha256=f4826fae58e7bd98d078d609d10ba089f2470099883a8c1317c87905ef4d8474 log.sha256=62557796cbcb22592fbef9b5963282c8e913c8bb860d3bd910ea8b5564671ff4
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/godot-identify/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+sim-to-godot-control pid=1082808 exit=0 argv.sha256=c4a7b19e28400e746262b0a1fa535d42b3f8e869395acdcced1d80777fe1c4f7 log.sha256=ed0964888fb64d4267cccfa1d43e696343016709b0e78c5460ecc44d5f78877c
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+sim-to-godot-pending pid=1082856 exit=0 argv.sha256=2eaeb240da36fec7a1a2c2470e770f530973b93796dc477b13a4dfdaef82a429 log.sha256=84f81970f18558f3b7470ab109d724ed064cd7dd1911237fd2bab238d241c3da
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-pending/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/queued-views.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-pending/queued-views.json sha256=31b8b2e5886cc95a898539c7360a3180e2f04d4bae111462b6c292b5daccb7fb
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/continuation.txt /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-pending/continuation.txt sha256=99bf6481f9c540036b0c6eee235a93e40d915d71eaed1d96e77b15dbee642da1
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/future.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-pending/future.json sha256=77f691dbb2ba99507c704ba878ad2bbc33c0f830592d67604614f6ccfec80516
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/pending-views.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-pending/pending-views.json sha256=fe60d3a9f98556db5ef85978755a236ec72d92902404b087e4dd730b835e233e
+sim-to-godot-queued pid=1082953 exit=0 argv.sha256=8d02ca02df9a6b0e740d572d7ccc1e702591e00f95fa6a633ff38128a961984e log.sha256=56d0e4ff8010197fb2775b43d7959384ed30389b347a2f06c7f25cead1d3f89f
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-queued/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/queued-views.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-queued/queued-views.json sha256=31b8b2e5886cc95a898539c7360a3180e2f04d4bae111462b6c292b5daccb7fb
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/continuation.txt /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-queued/continuation.txt sha256=99bf6481f9c540036b0c6eee235a93e40d915d71eaed1d96e77b15dbee642da1
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/future.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-queued/future.json sha256=77f691dbb2ba99507c704ba878ad2bbc33c0f830592d67604614f6ccfec80516
+godot-to-sim-control pid=1083115 exit=0 argv.sha256=1a48379a3575292092ccfe23e24ba35396f3b7d66e0a803ed21408370d11aec4 log.sha256=3c7922efd50ad17778ce9e397dd23792fd9de4b6f6b901daa96c13ae6744d0a5
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+godot-to-sim-pending pid=1083231 exit=0 argv.sha256=6ba192f8e128eb966121406e6a186e1f79aa6ffc96de068ad8b760e150bfcaac log.sha256=70829ddc66f4b21db49ecb218473b5dc91ba579db313e81314fcc60c00d0a05d
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-pending/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/queued-views.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-pending/queued-views.json sha256=31b8b2e5886cc95a898539c7360a3180e2f04d4bae111462b6c292b5daccb7fb
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/continuation.txt /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-pending/continuation.txt sha256=61290be44e98d60b0bfe3acad556df13b4c9926376a228a2bb91f1a08b31015b
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/future.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-pending/future.json sha256=deb08f588fcffb33425a3676ada688e16df4099c3c839fc0551e231903d53668
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/pending-views.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-pending/pending-views.json sha256=fe60d3a9f98556db5ef85978755a236ec72d92902404b087e4dd730b835e233e
+godot-to-sim-queued pid=1083266 exit=0 argv.sha256=8fb139791f894a09c3cbe1782369ab51d9fd119f87dafabb5f97c984ff3decad log.sha256=9f518aec9032ed6188e2c2bc700775d2dd5ba5a1cc56603365441c65d70f382c
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-queued/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/queued-views.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-queued/queued-views.json sha256=31b8b2e5886cc95a898539c7360a3180e2f04d4bae111462b6c292b5daccb7fb
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/continuation.txt /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-queued/continuation.txt sha256=61290be44e98d60b0bfe3acad556df13b4c9926376a228a2bb91f1a08b31015b
+cmp /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/future.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-queued/future.json sha256=deb08f588fcffb33425a3676ada688e16df4099c3c839fc0551e231903d53668
+edit-baseline pid=1083360 exit=0 argv.sha256=f6d1a51a9bc5792c0fe310c797a4173af934d7214aaa132bd4e016cd0b13cd9e log.sha256=37d973fc20aee3052bf300b44538a2c1f413cfa006de4820a29a29143f8ef504
+cmp /tmp/md008x.y3IazY1T/final/saves/sim-identify/identity.json /tmp/md008x.y3IazY1T/final/saves/edit-baseline/identity.json sha256=78b5ba379a94af1b6adc36f237d53da82c75021ed6c2983feaf60977b838ad5c
+edited only content/fixture/duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb -> e7d626a83e6065ee1de3ad1d7a7c9ecfcfbd01055f5490f8d31021310a096cb6
+edit-refusal pid=1083478 exit=0 argv.sha256=518dd47356c40d4c5215dfa1375b6b6882d8b64be0a71e8c560dff02e078858d log.sha256=cf1bee1fb4b7e942b776f45336d31242c040d85869229bc16fd649b71fd7ba33
+cmp /tmp/md008x.y3IazY1T/final/saves/edit-refusal/before-refusal.json /tmp/md008x.y3IazY1T/final/saves/edit-refusal/after-refusal.json sha256=7d3066ddef8774d2c420ba5f651ff4577556d22277f4e407653f01552199f26a
+Both installed directions matched. Original packages, stages and prior saves verified.
+exit=0
+
+Executed host argv and source-denial observations
+sim-identify cwd=/tmp/md008x.y3IazY1T/final/work/sim-identify
+/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim --mode fixture-exchange identify /tmp/md008x.y3IazY1T/final/saves/sim-identify
+source assets denied=4
+host=sim pid=1082650 cwd=/tmp/md008x.y3IazY1T/final/work/sim-identify process=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim executable=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim sha256=a897ad9fa71f23141ff992996d4d163d66ef0a2dd66ae992e6ecf9a73c075131 package=/tmp/md008x.y3IazY1T/final/sim/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+loaded 1.0.0.0 e9a628ab114764644cc1611530611a1cbf644c9c076991fb74c9ac184f22d4a9 /tmp/md008x.y3IazY1T/final/sim/MythicDuel.App.dll
+loaded 1.0.0.0 34a7fe3c6d9b0defc86f92d9da277edcebfa097e234d98a0b187dce1dc5efd07 /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.dll
+loaded 1.0.0.0 948f6e659a2c8ae8ed3acf00e065ae242f4ec446d20f7dbc54ead4dcdc0b0c4b /tmp/md008x.y3IazY1T/final/sim/Raqia.Runtime.dll
+loaded 1.0.0.0 dbceb08bc7212b5de8538d187a0300dfa830e15547d8875c0f407c50f2b26aa6 /tmp/md008x.y3IazY1T/final/sim/Raqia.Runtime.Contracts.dll
+loaded 1.0.0.0 86e5a12f28d66477ecfaf64118d704390c0666e83191136457010094029d59de /tmp/md008x.y3IazY1T/final/sim/Raqia.Kernel.dll
+loaded 1.0.0.0 2fd623f5894c9edbaea77378cc0c5963211f0d054edf3cc3aaf0bc42bd139486 /tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim.dll
+loaded 10.0.0.0 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3 /tmp/md008x.y3IazY1T/final/sim/System.Private.CoreLib.dll
+{"Identity":{"AuthoritativeHash":"8975A0245A4BF6B1680503FC336889EA76E43F2A57A49B61A277D1C4F9CBD48D","RuntimeTarget":"net10.0"},"Runtime":".NET 10.0.12","Architecture":"X64","Phase":"fixture","Systems":[],"Plugin":"mythicduel.fixture","Owner":"mythicduel.duel","Policy":"MD-007D scripted typed actors, seed 123, no ranked bot","Assemblies":{"MythicDuel.App.dll":"e9a628ab114764644cc1611530611a1cbf644c9c076991fb74c9ac184f22d4a9","MythicDuel.Engine.dll":"34a7fe3c6d9b0defc86f92d9da277edcebfa097e234d98a0b187dce1dc5efd07","Raqia.Runtime.dll":"948f6e659a2c8ae8ed3acf00e065ae242f4ec446d20f7dbc54ead4dcdc0b0c4b","Raqia.Runtime.Contracts.dll":"dbceb08bc7212b5de8538d187a0300dfa830e15547d8875c0f407c50f2b26aa6","Raqia.Kernel.dll":"86e5a12f28d66477ecfaf64118d704390c0666e83191136457010094029d59de"},"PackageFiles":{"README.md":"1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25","duel.json":"d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb","package.json":"1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5"},"CompiledSetup":"ab52c1cd3e80dbda9f6f8e657d852543fc937369a0fa62c1adc84e08749f0c2f","RaiderAttack":3}
+MD-008X PASS sim identify
+exit=0
+
+godot-identify cwd=/tmp/md008x.y3IazY1T/final/work/godot-identify
+/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 --display-driver x11 --audio-driver Dummy -- --fixture-exchange identify /tmp/md008x.y3IazY1T/final/saves/godot-identify
+source assets denied=4
+godot=4.7.2-stable (official) display=X11
+host=godot pid=1082687 cwd=/tmp/md008x.y3IazY1T/final/relocated process=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 executable=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 sha256=d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc package=/tmp/md008x.y3IazY1T/final/relocated/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+loaded 1.0.0.0 e9a628ab114764644cc1611530611a1cbf644c9c076991fb74c9ac184f22d4a9 /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.App.dll
+loaded 1.0.0.0 34a7fe3c6d9b0defc86f92d9da277edcebfa097e234d98a0b187dce1dc5efd07 /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Engine.dll
+loaded 1.0.0.0 948f6e659a2c8ae8ed3acf00e065ae242f4ec446d20f7dbc54ead4dcdc0b0c4b /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Runtime.dll
+loaded 1.0.0.0 dbceb08bc7212b5de8538d187a0300dfa830e15547d8875c0f407c50f2b26aa6 /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Runtime.Contracts.dll
+loaded 1.0.0.0 86e5a12f28d66477ecfaf64118d704390c0666e83191136457010094029d59de /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Kernel.dll
+loaded 1.0.0.0 dce55f07ab0c0997167cb72be8a28c7a4c3fb239e105dd95444e98e23397e542 /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.dll
+loaded 10.0.0.0 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3 /tmp/md008x.y3IazY1T/final/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/System.Private.CoreLib.dll
+{"Identity":{"AuthoritativeHash":"8975A0245A4BF6B1680503FC336889EA76E43F2A57A49B61A277D1C4F9CBD48D","RuntimeTarget":"net10.0"},"Runtime":".NET 10.0.12","Architecture":"X64","Phase":"fixture","Systems":[],"Plugin":"mythicduel.fixture","Owner":"mythicduel.duel","Policy":"MD-007D scripted typed actors, seed 123, no ranked bot","Assemblies":{"MythicDuel.App.dll":"e9a628ab114764644cc1611530611a1cbf644c9c076991fb74c9ac184f22d4a9","MythicDuel.Engine.dll":"34a7fe3c6d9b0defc86f92d9da277edcebfa097e234d98a0b187dce1dc5efd07","Raqia.Runtime.dll":"948f6e659a2c8ae8ed3acf00e065ae242f4ec446d20f7dbc54ead4dcdc0b0c4b","Raqia.Runtime.Contracts.dll":"dbceb08bc7212b5de8538d187a0300dfa830e15547d8875c0f407c50f2b26aa6","Raqia.Kernel.dll":"86e5a12f28d66477ecfaf64118d704390c0666e83191136457010094029d59de"},"PackageFiles":{"README.md":"1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25","duel.json":"d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb","package.json":"1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5"},"CompiledSetup":"ab52c1cd3e80dbda9f6f8e657d852543fc937369a0fa62c1adc84e08749f0c2f","RaiderAttack":3}
+MD-008X PASS godot identify
+exit=0
+
+sim-to-godot-control cwd=/tmp/md008x.y3IazY1T/final/work/sim-to-godot-control
+/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim --mode fixture-exchange control block-b /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control
+source assets denied=4
+host=sim pid=1082808 cwd=/tmp/md008x.y3IazY1T/final/work/sim-to-godot-control process=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim executable=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim sha256=a897ad9fa71f23141ff992996d4d163d66ef0a2dd66ae992e6ecf9a73c075131 package=/tmp/md008x.y3IazY1T/final/sim/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+MD-008X PASS sim control
+exit=0
+
+sim-to-godot-pending cwd=/tmp/md008x.y3IazY1T/final/work/sim-to-godot-pending
+/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 --display-driver x11 --audio-driver Dummy -- --fixture-exchange restore pending block-b /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/pending.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-pending
+source assets denied=4
+godot=4.7.2-stable (official) display=X11
+host=godot pid=1082856 cwd=/tmp/md008x.y3IazY1T/final/relocated process=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 executable=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 sha256=d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc package=/tmp/md008x.y3IazY1T/final/relocated/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+opened at idle input=/tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/pending.json sha256=b20d46d8535a1eb89b1ebcf09c57c531f65b853e4107263c43670b211f5e0b1b session=1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+MD-008X PASS godot restore
+exit=0
+
+sim-to-godot-queued cwd=/tmp/md008x.y3IazY1T/final/work/sim-to-godot-queued
+/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 --display-driver x11 --audio-driver Dummy -- --fixture-exchange restore queued block-b /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/queued.json /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-queued
+source assets denied=4
+godot=4.7.2-stable (official) display=X11
+host=godot pid=1082953 cwd=/tmp/md008x.y3IazY1T/final/relocated process=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 executable=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 sha256=d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc package=/tmp/md008x.y3IazY1T/final/relocated/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+opened at idle input=/tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/queued.json sha256=116d1e3b38bb2f4f1e60092f418f6962abfeafd506936e7d0d0cc15f617340e2 session=1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+MD-008X PASS godot restore
+exit=0
+
+godot-to-sim-control cwd=/tmp/md008x.y3IazY1T/final/work/godot-to-sim-control
+/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 --display-driver x11 --audio-driver Dummy -- --fixture-exchange control pass /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control
+source assets denied=4
+godot=4.7.2-stable (official) display=X11
+host=godot pid=1083115 cwd=/tmp/md008x.y3IazY1T/final/relocated process=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 executable=/tmp/md008x.y3IazY1T/final/relocated/fixture.x86_64 sha256=d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc package=/tmp/md008x.y3IazY1T/final/relocated/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+MD-008X PASS godot control
+exit=0
+
+godot-to-sim-pending cwd=/tmp/md008x.y3IazY1T/final/work/godot-to-sim-pending
+/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim --mode fixture-exchange restore pending pass /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/pending.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-pending
+source assets denied=4
+host=sim pid=1083231 cwd=/tmp/md008x.y3IazY1T/final/work/godot-to-sim-pending process=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim executable=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim sha256=a897ad9fa71f23141ff992996d4d163d66ef0a2dd66ae992e6ecf9a73c075131 package=/tmp/md008x.y3IazY1T/final/sim/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+opened at idle input=/tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/pending.json sha256=b20d46d8535a1eb89b1ebcf09c57c531f65b853e4107263c43670b211f5e0b1b session=1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+MD-008X PASS sim restore
+exit=0
+
+godot-to-sim-queued cwd=/tmp/md008x.y3IazY1T/final/work/godot-to-sim-queued
+/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim --mode fixture-exchange restore queued pass /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/queued.json /tmp/md008x.y3IazY1T/final/saves/godot-to-sim-queued
+source assets denied=4
+host=sim pid=1083266 cwd=/tmp/md008x.y3IazY1T/final/work/godot-to-sim-queued process=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim executable=/tmp/md008x.y3IazY1T/final/sim/MythicDuel.Engine.Sim sha256=a897ad9fa71f23141ff992996d4d163d66ef0a2dd66ae992e6ecf9a73c075131 package=/tmp/md008x.y3IazY1T/final/sim/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+opened at idle input=/tmp/md008x.y3IazY1T/final/saves/godot-to-sim-control/queued.json sha256=80d46f2c43dec879608d0b30cdc3139130171948d1efab9e46f31aae53566bb4 session=1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+MD-008X PASS sim restore
+exit=0
+
+edit-baseline cwd=/tmp/md008x.y3IazY1T/final/work/edit-baseline
+/tmp/md008x.y3IazY1T/final/edited-export/fixture.x86_64 --display-driver x11 --audio-driver Dummy -- --fixture-exchange identify /tmp/md008x.y3IazY1T/final/saves/edit-baseline
+source assets denied=4
+godot=4.7.2-stable (official) display=X11
+host=godot pid=1083360 cwd=/tmp/md008x.y3IazY1T/final/edited-export process=/tmp/md008x.y3IazY1T/final/edited-export/fixture.x86_64 executable=/tmp/md008x.y3IazY1T/final/edited-export/fixture.x86_64 sha256=d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc package=/tmp/md008x.y3IazY1T/final/edited-export/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+MD-008X PASS godot identify
+exit=0
+
+edit-refusal cwd=/tmp/md008x.y3IazY1T/final/work/edit-refusal
+/tmp/md008x.y3IazY1T/final/edited-export/fixture.x86_64 --display-driver x11 --audio-driver Dummy -- --fixture-exchange refuse /tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/pending.json /tmp/md008x.y3IazY1T/final/saves/edit-refusal
+source assets denied=4
+godot=4.7.2-stable (official) display=X11
+host=godot pid=1083478 cwd=/tmp/md008x.y3IazY1T/final/edited-export process=/tmp/md008x.y3IazY1T/final/edited-export/fixture.x86_64 executable=/tmp/md008x.y3IazY1T/final/edited-export/fixture.x86_64 sha256=d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc package=/tmp/md008x.y3IazY1T/final/edited-export/content/fixture
+os=Debian GNU/Linux 13 (trixie)
+loaded 1.0.0.0 e9a628ab114764644cc1611530611a1cbf644c9c076991fb74c9ac184f22d4a9 /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.App.dll
+loaded 1.0.0.0 34a7fe3c6d9b0defc86f92d9da277edcebfa097e234d98a0b187dce1dc5efd07 /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Engine.dll
+loaded 1.0.0.0 948f6e659a2c8ae8ed3acf00e065ae242f4ec446d20f7dbc54ead4dcdc0b0c4b /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Runtime.dll
+loaded 1.0.0.0 dbceb08bc7212b5de8538d187a0300dfa830e15547d8875c0f407c50f2b26aa6 /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Runtime.Contracts.dll
+loaded 1.0.0.0 86e5a12f28d66477ecfaf64118d704390c0666e83191136457010094029d59de /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Kernel.dll
+loaded 1.0.0.0 dce55f07ab0c0997167cb72be8a28c7a4c3fb239e105dd95444e98e23397e542 /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.dll
+loaded 10.0.0.0 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3 /tmp/md008x.y3IazY1T/final/edited-export/data_MythicDuel.Godot_linuxbsd_x86_64/System.Private.CoreLib.dll
+{"Identity":{"AuthoritativeHash":"14EEFA7CD7DAD057D864C2A48A71FD82888E856719BDAA2FA44D2ED3AC4925DB","RuntimeTarget":"net10.0"},"Runtime":".NET 10.0.12","Architecture":"X64","Phase":"fixture","Systems":[],"Plugin":"mythicduel.fixture","Owner":"mythicduel.duel","Policy":"MD-007D scripted typed actors, seed 123, no ranked bot","Assemblies":{"MythicDuel.App.dll":"e9a628ab114764644cc1611530611a1cbf644c9c076991fb74c9ac184f22d4a9","MythicDuel.Engine.dll":"34a7fe3c6d9b0defc86f92d9da277edcebfa097e234d98a0b187dce1dc5efd07","Raqia.Runtime.dll":"948f6e659a2c8ae8ed3acf00e065ae242f4ec446d20f7dbc54ead4dcdc0b0c4b","Raqia.Runtime.Contracts.dll":"dbceb08bc7212b5de8538d187a0300dfa830e15547d8875c0f407c50f2b26aa6","Raqia.Kernel.dll":"86e5a12f28d66477ecfaf64118d704390c0666e83191136457010094029d59de"},"PackageFiles":{"README.md":"1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25","duel.json":"e7d626a83e6065ee1de3ad1d7a7c9ecfcfbd01055f5490f8d31021310a096cb6","package.json":"1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5"},"CompiledSetup":"556a3ecc78e0a2dcb2dade8ef0b9a389c4eacab4f0f165f0c8e51d5cea3cd351","RaiderAttack":4}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+compatibility refusal input=/tmp/md008x.y3IazY1T/final/saves/sim-to-godot-control/pending.json sha256=b20d46d8535a1eb89b1ebcf09c57c531f65b853e4107263c43670b211f5e0b1b old=8975A0245A4BF6B1680503FC336889EA76E43F2A57A49B61A277D1C4F9CBD48D current=14EEFA7CD7DAD057D864C2A48A71FD82888E856719BDAA2FA44D2ED3AC4925DB session.composition-mismatch: Checkpoint composition differs from the fixed composition.
+selection before=1 after=1 samePort=true sameViews=true
+MD-008X PASS godot refuse
+exit=0
+
+Uninterrupted controls. The verifier compared both reader traces byte-for-byte with each control.
+sim-to-godot-control
+idle admitted defense step=39 revision=39 queued=1 sha256=116d1e3b38bb2f4f1e60092f418f6962abfeafd506936e7d0d0cc15f617340e2 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0009"} Queued->Committed seq=40 rev=40 queued=116d1e3b38bb2f4f1e60092f418f6962abfeafd506936e7d0d0cc15f617340e2 terminal=f161d705f319f50a20a5e69db91e2c836a498c6d11ce40e654dc540e11d61458
+resolved defense step=40 revision=40 queued=0 sha256=f161d705f319f50a20a5e69db91e2c836a498c6d11ce40e654dc540e11d61458 owner=bba5b6ae00b86aa7c64454302432d3050a9464306a75ecc618fb31a23a5793fe rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=3b3d02e5c481275c41a00425ae3642b5c1d83ff4c026ba225115258e501c105b terminal=0587f0855913498d059a78f280dea794030d34daeba7fb5fed8f75845a000e42
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=70126d1320c9e61e091443b523dc3600f12ce2a432fa2725dbaa076049b65749 terminal=249ad526845480f64a5146fbeb3ccfea2380e0efc32f4c39d0db0aad17a909f6
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=8a793626a7b08b415ac5e4e0faf2460dd978a36e57c371537f3cddf604585bb8 terminal=297e8e5e13eafd24764e78a41408d79369d6c36d23998c608db452fc10134ae9
+recycled Discard step=43 revision=43 queued=0 sha256=297e8e5e13eafd24764e78a41408d79369d6c36d23998c608db452fc10134ae9 owner=edf9bbfa51cfb9a370d2296f55d7a35f98ab4e36c26c49f764885ca746db7f20 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=c6fc3dad39cb1a5321296c25ff611e3ffc55bd289506531b7411502e82f446b9 terminal=77f691dbb2ba99507c704ba878ad2bbc33c0f830592d67604614f6ccfec80516
+next defender command step=44 revision=44 queued=0 sha256=77f691dbb2ba99507c704ba878ad2bbc33c0f830592d67604614f6ccfec80516 owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+future.json step=44 revision=44 queued=0 sha256=77f691dbb2ba99507c704ba878ad2bbc33c0f830592d67604614f6ccfec80516 owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+
+godot-to-sim-control
+idle admitted defense step=39 revision=39 queued=1 sha256=80d46f2c43dec879608d0b30cdc3139130171948d1efab9e46f31aae53566bb4 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":null} Queued->Committed seq=40 rev=40 queued=80d46f2c43dec879608d0b30cdc3139130171948d1efab9e46f31aae53566bb4 terminal=337f1011cca155361ea8eb56268eb5e403bdec8a861392b2b3be64847d20014e
+resolved defense step=40 revision=40 queued=0 sha256=337f1011cca155361ea8eb56268eb5e403bdec8a861392b2b3be64847d20014e owner=a4b4b38511f9421e7f46650bfa46140cd6c6ca5878b109b95d8f0634cd4b4658 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=01050faae2bf75896cddd860fbf41aecf25a3f8e263cbc026f6da3b050691735 terminal=0bcf93608a68547069ef28dab961ff27579e21f660053c1a7646ba526fdd69a8
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=411b0b8a465333d13c77eacbc183fe05a3830b69687ab6d7c857f4609b992e1e terminal=744ab91b7872cf8c3125e81f2bc684aa20af4a1c6938f3f91f53010d76ba69da
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=2ddebeec83b7abbb0910bb5a6b03b8a29d5da6513f04ff63a30ee4a8ce2a1614 terminal=ac261feb1986888f97471ca7196984ed38f3784194e8cedec814be44913e549a
+recycled Discard step=43 revision=43 queued=0 sha256=ac261feb1986888f97471ca7196984ed38f3784194e8cedec814be44913e549a owner=506010ae1c485f4d9fde9837eb48a23fc84e1f7d6b4d94d0ba44fb0cba4d9623 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=d68a61467660107f702efc0b57681ee00895dafeda0d0a961d982f99b63ddb35 terminal=deb08f588fcffb33425a3676ada688e16df4099c3c839fc0551e231903d53668
+next defender command step=44 revision=44 queued=0 sha256=deb08f588fcffb33425a3676ada688e16df4099c3c839fc0551e231903d53668 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+future.json step=44 revision=44 queued=0 sha256=deb08f588fcffb33425a3676ada688e16df4099c3c839fc0551e231903d53668 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+
+Changed-content incumbent Pass
+before-refusal.json step=39 revision=39 queued=0 sha256=7d3066ddef8774d2c420ba5f651ff4577556d22277f4e407653f01552199f26a owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+after-refusal.json step=39 revision=39 queued=0 sha256=7d3066ddef8774d2c420ba5f651ff4577556d22277f4e407653f01552199f26a owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":null} Queued->Committed seq=40 rev=40 queued=d369701c17c47b1d6328c053ad6e659e3fb1b6ef90321d723550603f9bde7a54 terminal=5f5839d81760a67cc33b267cb89e2e5a935004d922079bdd9c95340d3ff409b7
+after-pass.json step=40 revision=40 queued=0 sha256=5f5839d81760a67cc33b267cb89e2e5a935004d922079bdd9c95340d3ff409b7 owner=55e6af7ea2605be0751e7ec78eecc097090806177b437a7f11e1df01e709748d rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":4,"totalDamage":4}
