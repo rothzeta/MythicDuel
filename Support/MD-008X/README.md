@@ -23,9 +23,10 @@ The staging command uses `Exchange.targets` as a private MSBuild import. It
 generates the scene preset in `source/` and requires fresh `export/` and
 `sim/` directories. The fourth argument can supply the graphical entry scene
 for a combined export. The generated preset includes both scenes and selects
-the graphical scene for ordinary startup. The verifier selects the exchange
-scene explicitly with `--scene` and passes `--fixture-exchange` after Godot's
-`--` separator. The installed Sim selects it with `--mode fixture-exchange`.
+the graphical scene for ordinary startup. A private startup override selects
+the exchange scene in the relocated copy. The verifier passes
+`--fixture-exchange` after Godot's `--` separator. The installed Sim selects it
+with `--mode fixture-exchange`.
 
 Both entries accept `identify OUT`, `control ANSWER OUT`,
 `restore pending|queued ANSWER INPUT OUT`, and `refuse INPUT OUT`. Use an

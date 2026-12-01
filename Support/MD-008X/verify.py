@@ -121,9 +121,12 @@ def run_pair(scratch, checkout, env):
     edited = scratch / "edited-export"
     shutil.copytree(godot, edited)
     staged_files = inventory(staged)
+    relocated_files = inventory(godot)
     sim_files = inventory(sim)
-    assert staged_files == inventory(godot) == inventory(edited)
-    for label, files in (("export", staged_files), ("sim", sim_files)):
+    assert relocated_files == inventory(edited)
+    assert staged_files.keys() == relocated_files.keys()
+    assert all(staged_files[path] == relocated_files[path] for path in staged_files if path != "override.cfg")
+    for label, files in (("export", staged_files), ("relocated", relocated_files), ("sim", sim_files)):
         (scratch / f"{label}.sha256").write_text(
             "".join(f"{checksum}  {name}\n" for name, checksum in files.items())
         )
@@ -154,7 +157,7 @@ def run_pair(scratch, checkout, env):
             managed = sim
         else:
             command += ["--display-driver", "x11", "--audio-driver", "Dummy",
-                        "--scene", "res://Exchange/FixtureExchange.tscn", "--", "--fixture-exchange"]
+                        "--", "--fixture-exchange"]
             managed = install / GODOT_DATA
         command.extend(args)
         if input_file is not None:
@@ -198,7 +201,8 @@ def run_pair(scratch, checkout, env):
         assert all(f"{path}:" in raw for path in originals)
         assert re.search(r"^MD-008X PASS ", raw, re.MULTILINE)
         if install != sim:
-            assert "godot=4.7.2.stable.mono.official.ed1daf0bf display=X11" in raw
+            assert "Godot Engine v4.7.2.stable.mono.official.ed1daf0bf " in raw
+            assert re.search(r"^godot=.* display=X11$", raw, re.MULTILINE)
         pid = int(re.search(r"^host=\w+ pid=(\d+)", raw, re.MULTILINE)[1])
         assert pid not in pids
         pids.add(pid)
@@ -247,9 +251,9 @@ def run_pair(scratch, checkout, env):
     assert old.count(marker) == 1
     edit.write_bytes(old.replace(marker, marker[:-1] + b"4"))
     edited_files = inventory(edited)
-    assert staged_files.keys() == edited_files.keys()
-    assert [name for name in staged_files if staged_files[name] != edited_files[name]] == [definition]
-    print(f"edited only {definition} {staged_files[definition]} -> {edited_files[definition]}", flush=True)
+    assert relocated_files.keys() == edited_files.keys()
+    assert [name for name in relocated_files if relocated_files[name] != edited_files[name]] == [definition]
+    print(f"edited only {definition} {relocated_files[definition]} -> {edited_files[definition]}", flush=True)
     prior_files = inventory(saves)
     source = saves / "sim-to-godot-control/pending.json"
     refusal = run("edit-refusal", edited, "refuse", input_file=source)
@@ -259,7 +263,7 @@ def run_pair(scratch, checkout, env):
     assert changed["PackageFiles"]["package.json"] == identity["PackageFiles"]["package.json"]
     require_equal(refusal / "before-refusal.json", refusal / "after-refusal.json")
     assert all(digest(saves / path) == checksum for path, checksum in prior_files.items())
-    assert inventory(godot) == inventory(staged) == staged_files and inventory(sim) == sim_files
+    assert inventory(godot) == relocated_files and inventory(staged) == staged_files and inventory(sim) == sim_files
     assert inventory(edited) == edited_files and [digest(path) for path in originals] == original_hashes
     print("Both installed directions matched. Original packages, stages and prior saves verified.", flush=True)
 

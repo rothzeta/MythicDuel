@@ -4,7 +4,8 @@ set -euo pipefail
 source_root=$(realpath "$1")
 scratch=$(realpath "$2")
 godot=$(realpath "$3")
-default_scene=${4:-res://Exchange/FixtureExchange.tscn}
+exchange_scene=res://Exchange/FixtureExchange.tscn
+default_scene=${4:-$exchange_scene}
 
 # The supplied checkout and output directories are private and disposable.
 test "$source_root" = "$scratch/source"
@@ -71,6 +72,7 @@ cp -a content/fixture "$export_root/content/"
 printf '[application]\nrun/main_scene="%s"\n' "$default_scene" > "$export_root/override.cfg"
 cp -a "$export_root" "$scratch/relocated"
 diff -qr "$export_root" "$scratch/relocated"
+printf '[application]\nrun/main_scene="%s"\n' "$exchange_scene" > "$scratch/relocated/override.cfg"
 
 dotnet publish MythicDuel.Engine.Sim/MythicDuel.Engine.Sim.csproj -m:1 \
     -c Release -r linux-x64 --self-contained -o "$scratch/sim"
