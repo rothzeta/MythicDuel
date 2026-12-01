@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../MythicDuel.Engine/MythicDuel.Engine.csproj" />
+    <ProjectReference Include="../vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj" />
+  </ItemGroup>
+
+</Project>

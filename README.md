@@ -4,8 +4,8 @@ This repository contains a headless, deterministic .NET 10 simulator for the Myt
 
 ## Current development plan
 
-The next version will use Raqia for the simulation runtime and Godot for desktop
-presentation. Implementation is planned, not delivered. Start with the
+The next version uses Raqia for the simulation runtime and Godot for desktop
+presentation. Start with the
 [Raqia adoption plan](docs/plans/raqia-adoption/README.md) and its
 [orchestrator brief](docs/plans/raqia-adoption/orchestrator.md): 23 user stories,
 dependency gates, acceptance criteria and six specification plans lead from an
@@ -13,10 +13,11 @@ early fixture duel to full rule/content coverage and a verified desktop build.
 
 `MythicDuel.Core` / `.Sim` / `.Tests` are the working POC and retained reference.
 `MythicDuel.Engine` / `.Engine.Sim` / `.Engine.Tests` are the unfinished V2
-scaffolding; their current outputs and test names do not establish a playable
-replacement. No Godot project exists yet. The commands below run the reference
-POC. See the [inspected baseline](docs/plans/raqia-adoption/baseline.md) for exact
-revisions, checks and limitations.
+scaffolding. The [adoption setup and ownership manifest](docs/adoption/ownership.md)
+gives the pinned dependency, shared Godot project and headless check. Follow its
+bootstrap before building the full solution. The game commands below run the
+reference POC. See the [inspected baseline](docs/plans/raqia-adoption/baseline.md)
+for its revisions, checks and limitations.
 
 ## Agent setup
 

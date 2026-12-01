@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="../vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj" />
+    <ProjectReference Include="../vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj" />
+  </ItemGroup>
+
 </Project>

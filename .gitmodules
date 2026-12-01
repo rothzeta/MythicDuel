@@ -1,0 +1,3 @@
+[submodule "raqia"]
+	path = vendor/raqia
+	url = https://github.com/rothzeta/raqia.git

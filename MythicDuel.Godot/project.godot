@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+
+config/name="MythicDuel"
+config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
+
+[dotnet]
+
+project/assembly_name="MythicDuel.Godot"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
