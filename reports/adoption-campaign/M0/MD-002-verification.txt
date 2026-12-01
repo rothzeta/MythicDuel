@@ -1,0 +1,1171 @@
+MD-002-1 verification, 2026-12-01 UTC
+Candidate and tested revision: c76483f36f8f6a5c4bcee681d386eb670fdc15e8
+Producer baseline: b8bb98de6bac27eaaf7b0cc3fa35d94ed3158fb3
+Foundation Git link: 82abe6517d02cb416cb4c0ff08cddeaf2dace26a
+All runtime binaries, outputs, profiles and raw logs were generated under
+/tmp/md-002.YEUdKKvR, using the existing Godot editor and .NET SDK installations.
+Host: Debian GNU/Linux 13.7 (trixie), x86-64.
+
+--- Standard bootstrap at the assignment worktree root ---
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002
+command=git submodule update --init -- vendor/raqia
+error: could not lock config file /opt/dev/MythicDuel/.git/config: Read-only file system
+error: could not lock config file /opt/dev/MythicDuel/.git/config: Read-only file system
+fatal: Failed to register url for submodule path 'vendor/raqia'
+exit=128
+command=GIT_TERMINAL_PROMPT=0 git submodule update --init -- vendor/raqia
+Submodule 'raqia' (https://github.com/rothzeta/raqia.git) registered for path 'vendor/raqia'
+Cloning into '/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/vendor/raqia'...
+Submodule path 'vendor/raqia': checked out '82abe6517d02cb416cb4c0ff08cddeaf2dace26a'
+exit=0 (approved access)
+command=git -C vendor/raqia rev-parse HEAD
+82abe6517d02cb416cb4c0ff08cddeaf2dace26a
+exit=0
+command=dotnet --version
+10.0.401
+exit=0
+command=sha256sum assignments/adoption-campaign/M0/MD-002.md
+4ed33bcaab55d89e255deaeb7783e2d48bc91eeffe9698fae6308f7b3e184275  assignments/adoption-campaign/M0/MD-002.md
+exit=0
+
+--- Tool and cache setup ---
+DOTNET_ROOT=/home/metatron/.dotnet
+DOTNET_CLI_HOME=/tmp/md-002.YEUdKKvR/dotnet-cli
+NUGET_PACKAGES=/tmp/md-002.YEUdKKvR/nuget
+DOTNET_CLI_TELEMETRY_OPTOUT=1
+DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=true (successful reruns)
+LD_LIBRARY_PATH=/tmp/md-002.YEUdKKvR/desktop-lib/usr/lib/x86_64-linux-gnu
+command=apt-get download libxcursor1 libxinerama1 libxss1
+cwd=/tmp/md-002.YEUdKKvR/debs
+libxcursor1 1:1.2.3-1
+libxinerama1 2:1.1.4-3+b4
+libxss1 1:1.2.3-1+b3
+exit=0
+command=dpkg-deb -x "$deb" /tmp/md-002.YEUdKKvR/desktop-lib (for each of the three downloaded packages)
+exit=0
+cwd=/tmp/md-002.YEUdKKvR/tools
+command=curl --fail --location --silent --show-error --output Godot_v4.7.2-stable_mono_export_templates.tpz https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_mono_export_templates.tpz
+exit=0
+command=sha256sum Godot_v4.7.2-stable_mono_export_templates.tpz
+92f8681e349ef1f90891b792da95e3b2b0bd1ed610b78018c58feb2d87e15a9d  Godot_v4.7.2-stable_mono_export_templates.tpz
+exit=0
+command=unzip -j Godot_v4.7.2-stable_mono_export_templates.tpz templates/linux_release.x86_64 templates/linux_debug.x86_64 templates/version.txt -d ../profile/data/godot/export_templates/4.7.2.stable.mono
+exit=0
+The template directory was copied into the clean candidate profile.
+command=git -C vendor/raqia archive HEAD | tar -x -C /tmp/md-002.YEUdKKvR/tools --transform='s,^,foundation/,'
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002
+exit=0
+
+--- Foundation cold-cache restore ---
+cwd=/tmp/md-002.YEUdKKvR/tools/foundation
+command=env DOTNET_CLI_HOME=/tmp/md-002.YEUdKKvR/dotnet-cli NUGET_PACKAGES=/tmp/md-002.YEUdKKvR/offline-nuget ./build.sh
+
+
+==> restore
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+  Determining projects to restore...
+/tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/Raqia.Conformance.csproj : error NU1100: Unable to resolve 'MSTest.TestFramework (>= 4.5.3)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/tools/foundation/Raqia.sln]
+/tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/Raqia.Conformance.csproj : error NU1100: Unable to resolve 'MSTest.TestAdapter (>= 4.5.3)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/tools/foundation/Raqia.sln]
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Kernel/Raqia.Kernel.csproj (in 139 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Foundation.PluginFixture/Raqia.Foundation.PluginFixture.csproj (in 158 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 139 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime/Raqia.Runtime.csproj (in 158 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Host.Headless/Raqia.Host.Headless.csproj (in 158 ms).
+  Failed to restore /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/Raqia.Conformance.csproj (in 159 ms).
+==> restore FAILED (exit 1)
+Restore failed; the build and test steps were not run.
+
+BUILD FAILED: 1 step(s) failed.
+  - restore failed with exit code 1.
+exit=1
+
+--- Foundation online cache seed ---
+cwd=/tmp/md-002.YEUdKKvR/tools/foundation
+command=dotnet restore Raqia.sln -m:1 -s https://api.nuget.org/v3/index.json
+  Determining projects to restore...
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 163 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Foundation.PluginFixture/Raqia.Foundation.PluginFixture.csproj (in 178 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Kernel/Raqia.Kernel.csproj (in 163 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime/Raqia.Runtime.csproj (in 177 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Host.Headless/Raqia.Host.Headless.csproj (in 177 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/Raqia.Conformance.csproj (in 2.4 sec).
+exit=0
+
+--- Foundation documented offline build and embedded conformance invocation ---
+cwd=/tmp/md-002.YEUdKKvR/tools/foundation
+command=./build.sh
+
+==> restore
+  Determining projects to restore...
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Foundation.PluginFixture/Raqia.Foundation.PluginFixture.csproj (in 170 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 159 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Kernel/Raqia.Kernel.csproj (in 159 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime/Raqia.Runtime.csproj (in 170 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Host.Headless/Raqia.Host.Headless.csproj (in 170 ms).
+  Restored /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/Raqia.Conformance.csproj (in 201 ms).
+==> restore passed
+
+==> build
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Raqia.Kernel -> /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  Raqia.Runtime -> /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  Raqia.Host.Headless -> /tmp/md-002.YEUdKKvR/tools/foundation/src/Raqia.Host.Headless/bin/Debug/net10.0/Raqia.Host.Headless.dll
+  Raqia.Foundation.PluginFixture -> /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Foundation.PluginFixture/bin/Debug/net10.0/Raqia.Foundation.PluginFixture.dll
+  Raqia.Conformance -> /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:19.81
+==> build passed
+
+==> test
+skipped WindowsExtendedRootReadsSameNestedFile (0ms)
+  Test is only supported on Windows
+
+Test run summary: Passed! - /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance.dll (net10.0|x64)
+  total: 354
+  failed: 0
+  succeeded: 353
+  skipped: 1
+  duration: 22s 647ms
+==> test passed
+
+BUILD SUCCEEDED: restore, build (zero warnings) and tests all passed.
+
+--- Foundation direct self-hosted runner ---
+utc=2026-12-01T17:36:00Z
+cwd=/tmp/md-002.YEUdKKvR/tools/foundation
+command=./tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance
+skipped WindowsExtendedRootReadsSameNestedFile (0ms)
+  Test is only supported on Windows
+
+Test run summary: Passed! - /tmp/md-002.YEUdKKvR/tools/foundation/tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance.dll (net10.0|x64)
+  total: 354
+  failed: 0
+  succeeded: 353
+  skipped: 1
+  duration: 26s 159ms
+exit=0
+
+--- Initial Godot managed build, candidate precursor 549c326b741ae3f75b62008e3fd0e6056df59e29 ---
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=dotnet build MythicDuel.Godot/MythicDuel.Godot.csproj -m:1
+  Determining projects to restore...
+  Restored /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj (in 244 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj (in 240 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 240 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj (in 240 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/MythicDuel.App.csproj (in 240 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj (in 931 ms).
+  Raqia.Kernel -> /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj]
+  MythicDuel.Engine -> /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/bin/Debug/net10.0/MythicDuel.App.dll
+/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/Probe/Probe.cs(20,74): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+
+Build FAILED.
+
+/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj]
+/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/Probe/Probe.cs(20,74): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+    1 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:10.33
+exit=1
+
+--- Qualified System.Environment in the preflight copy ---
+utc=2026-12-01T17:31:24Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=dotnet build MythicDuel.Godot/MythicDuel.Godot.csproj -m:1
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Raqia.Kernel -> /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  MythicDuel.Engine -> /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/bin/Debug/net10.0/MythicDuel.App.dll
+  MythicDuel.Godot -> /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/.godot/mono/temp/bin/Debug/MythicDuel.Godot.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.46
+exit=0
+
+--- Graphical setup failure and correction ---
+command=Xvfb -displayfd 3 -screen 0 1024x768x24 -nolisten tcp
+The confined attempt failed to bind the local/unix display listeners.
+Raw log: /tmp/md-002.YEUdKKvR/logs/preflight-xvfb.txt
+First diagnostic:
+_XSERVTransSocketCreateListener: failed to bind listener
+Last diagnostic:
+Fatal server error:
+(EE) Failed to find a socket to listen on(EE)
+The display readiness check exited 1. An approved run of the same direct
+Xvfb command opened an isolated display and the preflight scene passed.
+
+--- Exporter attempt without a project-local solution ---
+utc=2026-12-01T17:32:01Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=timeout 120 /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --path MythicDuel.Godot --export-release MD-002\ Linux\ Probe /tmp/md-002.YEUdKKvR/staged-preflight/probe.x86_64
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/exported/133200997/export-4ac808a6583f6d34762ba16761a59413-Probe.scn
+ERROR: Export .NET Project: This project contains C# files but no solution file was found at the following path: /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.sln
+A solution file is required for projects with C# files. Please ensure that the solution file exists in the specified location and try again.
+   at: add_message (./editor/export/editor_export_platform.h:270)
+   C# backtrace (most recent call first):
+       [0] void Godot.EditorNativeCalls.godot_icall_3_490(nint, nint, int, string, string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/EditorNativeCalls.cs:145)
+       [1] void Godot.EditorExportPlatform.AddMessage(Godot.EditorExportPlatform+ExportMessageType, string, string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlatform.cs:295)
+       [2] void GodotTools.Export.ExportPlugin._ExportFile(string, string, System.String[]) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:134)
+       [3] bool Godot.EditorExportPlugin.InvokeGodotClassMethod(Godot.NativeInterop.godot_string_name&, Godot.NativeInterop.NativeVariantPtrArgs, Godot.NativeInterop.godot_variant&) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlugin.cs:734)
+       [4] bool GodotTools.Export.ExportPlugin.InvokeGodotClassMethod(Godot.NativeInterop.godot_string_name&, Godot.NativeInterop.NativeVariantPtrArgs, Godot.NativeInterop.godot_variant&) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Godot.SourceGenerators/Godot.SourceGenerators.ScriptMethodsGenerator/GodotTools.Export.ExportPlugin_ScriptMethods.generated.cs:140)
+       [5] Godot.NativeInterop.godot_bool Godot.Bridge.CSharpInstanceBridge.Call(nint, Godot.NativeInterop.godot_string_name*, Godot.NativeInterop.godot_variant**, int, Godot.NativeInterop.godot_variant_call_error*, Godot.NativeInterop.godot_variant*) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:24)
+ERROR: System.InvalidOperationException: res://Probe/Probe.cs is a C# file but no solution file exists.
+   at GodotTools.Export.ExportPlugin._ExportFile(String path, String type, String[] features) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:line 136
+   at Godot.EditorExportPlugin.InvokeGodotClassMethod(godot_string_name& method, NativeVariantPtrArgs args, godot_variant& ret) in /root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlugin.cs:line 734
+   at GodotTools.Export.ExportPlugin.InvokeGodotClassMethod(godot_string_name& method, NativeVariantPtrArgs args, godot_variant& ret) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Godot.SourceGenerators/Godot.SourceGenerators.ScriptMethodsGenerator/GodotTools.Export.ExportPlugin_ScriptMethods.generated.cs:line 140
+   at Godot.Bridge.CSharpInstanceBridge.Call(IntPtr godotObjectGCHandle, godot_string_name* method, godot_variant** args, Int32 argCount, godot_variant_call_error* refCallError, godot_variant* ret) in /root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:line 24
+   at: void Godot.NativeInterop.ExceptionUtils.LogException(System.Exception) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/NativeInterop/ExceptionUtils.cs:113)
+   C# backtrace (most recent call first):
+       [0] void Godot.GD.PushError(string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/GD.cs:366)
+       [1] void Godot.NativeInterop.ExceptionUtils.LogException(System.Exception) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/NativeInterop/ExceptionUtils.cs:113)
+       [2] Godot.NativeInterop.godot_bool Godot.Bridge.CSharpInstanceBridge.Call(nint, Godot.NativeInterop.godot_string_name*, Godot.NativeInterop.godot_variant**, int, Godot.NativeInterop.godot_variant_call_error*, Godot.NativeInterop.godot_variant*) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:24)
+[  50% ] savepack | Storing File: res://Probe/Probe.cs
+[  50% ] savepack | Storing File: res://Probe/Probe.tscn.remap
+[  50% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  50% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  50% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+
+WARNING: Project export for preset "MD-002 Linux Probe" completed with warnings.
+     at: _fs_changed (editor/editor_node.cpp:1422)
+exit=0
+
+--- Scratch solution generation ---
+utc=2026-12-01T17:32:40Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=dotnet new sln --name MythicDuel.Godot --output MythicDuel.Godot --format sln
+The template "Solution File" was created successfully.
+
+exit=0
+
+utc=2026-12-01T17:32:41Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=dotnet sln MythicDuel.Godot/MythicDuel.Godot.sln add MythicDuel.Godot/MythicDuel.Godot.csproj
+Project `MythicDuel.Godot.csproj` added to the solution.
+Project `../MythicDuel.App/MythicDuel.App.csproj` added to the solution.
+Project `../MythicDuel.Engine/MythicDuel.Engine.csproj` added to the solution.
+Project `../vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj` added to the solution.
+Project `../vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj` added to the solution.
+Project `../vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj` added to the solution.
+exit=0
+
+--- Exporter attempt with solution and cold Linux runtime cache ---
+utc=2026-12-01T17:32:42Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=timeout 120 /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --export-release MD-002\ Linux\ Probe /tmp/md-002.YEUdKKvR/staged-preflight2/probe.x86_64
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] dotnet_publish_project | Started Publishing .NET project... (1 steps)
+[   0% ] dotnet_publish_project | Running dotnet publish
+[ DONE ] dotnet_publish_project
+
+ERROR: Export .NET Project: Failed to build project. Check MSBuild panel for details.
+   at: add_message (./editor/export/editor_export_platform.h:270)
+   C# backtrace (most recent call first):
+       [0] void Godot.EditorNativeCalls.godot_icall_3_490(nint, nint, int, string, string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/EditorNativeCalls.cs:145)
+       [1] void Godot.EditorExportPlatform.AddMessage(Godot.EditorExportPlatform+ExportMessageType, string, string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlatform.cs:295)
+       [2] void GodotTools.Export.ExportPlugin.AddExceptionMessage(Godot.EditorExportPlatform, System.Exception) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:113)
+       [3] void GodotTools.Export.ExportPlugin._ExportBegin(System.String[], bool, string, uint) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:162)
+       [4] bool Godot.EditorExportPlugin.InvokeGodotClassMethod(Godot.NativeInterop.godot_string_name&, Godot.NativeInterop.NativeVariantPtrArgs, Godot.NativeInterop.godot_variant&) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlugin.cs:722)
+       [5] bool GodotTools.Export.ExportPlugin.InvokeGodotClassMethod(Godot.NativeInterop.godot_string_name&, Godot.NativeInterop.NativeVariantPtrArgs, Godot.NativeInterop.godot_variant&) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Godot.SourceGenerators/Godot.SourceGenerators.ScriptMethodsGenerator/GodotTools.Export.ExportPlugin_ScriptMethods.generated.cs:140)
+       [6] Godot.NativeInterop.godot_bool Godot.Bridge.CSharpInstanceBridge.Call(nint, Godot.NativeInterop.godot_string_name*, Godot.NativeInterop.godot_variant**, int, Godot.NativeInterop.godot_variant_call_error*, Godot.NativeInterop.godot_variant*) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:24)
+System.InvalidOperationException: Failed to build project. Check MSBuild panel for details.
+   at GodotTools.Export.ExportPlugin._ExportBeginImpl(String[] features, Boolean isDebug, String path, Int64 flags) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:line 289
+   at GodotTools.Export.ExportPlugin._ExportBegin(String[] features, Boolean isDebug, String path, UInt32 flags) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:line 162
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/exported/133200997/export-4ac808a6583f6d34762ba16761a59413-Probe.scn
+[  50% ] savepack | Storing File: res://Probe/Probe.cs
+[  50% ] savepack | Storing File: res://Probe/Probe.tscn.remap
+[  50% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  50% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  50% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+
+WARNING: Project export for preset "MD-002 Linux Probe" completed with warnings.
+     at: _fs_changed (editor/editor_node.cpp:1422)
+exit=0
+
+--- MSBuild details for the cold export ---
+Project "MythicDuel.Godot.csproj" (Restore target(s)):
+	Project "MythicDuel.Godot.csproj" (_IsProjectRestoreSupported target(s)):
+	Done building project "MythicDuel.Godot.csproj".
+	NuGetMessageTask: Determining projects to restore...
+	Project "MythicDuel.Godot.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+		Project "MythicDuel.App.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+			Project "Raqia.Runtime.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+				Project "Raqia.Kernel.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+				Done building project "Raqia.Kernel.csproj".
+				Project "MythicDuel.Engine.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+					Project "Raqia.Kernel.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+					Done building project "Raqia.Kernel.csproj".
+					Project "Raqia.Runtime.Contracts.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+					Done building project "Raqia.Runtime.Contracts.csproj".
+					Project "Raqia.Runtime.Contracts.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+					Done building project "Raqia.Runtime.Contracts.csproj".
+				Done building project "Raqia.Runtime.csproj".
+			Done building project "MythicDuel.Engine.csproj".
+			Project "MythicDuel.Engine.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+			Done building project "MythicDuel.Engine.csproj".
+		Done building project "MythicDuel.App.csproj".
+	Done building project "MythicDuel.Godot.csproj".
+	Project "MythicDuel.Godot.csproj" (_IsProjectRestoreSupported target(s)):
+	Done building project "MythicDuel.Godot.csproj".
+	Project "MythicDuel.App.csproj" (_IsProjectRestoreSupported target(s)):
+		Project "MythicDuel.Engine.csproj" (_IsProjectRestoreSupported target(s)):
+			Project "Raqia.Runtime.Contracts.csproj" (_IsProjectRestoreSupported target(s)):
+			Done building project "MythicDuel.App.csproj".
+		Done building project "Raqia.Runtime.Contracts.csproj".
+	Done building project "MythicDuel.Engine.csproj".
+	Project "Raqia.Runtime.csproj" (_IsProjectRestoreSupported target(s)):
+	Done building project "Raqia.Runtime.csproj".
+	Project "Raqia.Kernel.csproj" (_IsProjectRestoreSupported target(s)):
+	Done building project "Raqia.Kernel.csproj".
+	Project "MythicDuel.App.csproj" (_GenerateRestoreGraphProjectEntry target(s)):
+		Project "Raqia.Runtime.Contracts.csproj" (_GenerateRestoreGraphProjectEntry target(s)):
+			Project "MythicDuel.Engine.csproj" (_GenerateRestoreGraphProjectEntry target(s)):
+			Done building project "Raqia.Runtime.Contracts.csproj".
+		Done building project "MythicDuel.App.csproj".
+		Project "Raqia.Runtime.csproj" (_GenerateRestoreGraphProjectEntry target(s)):
+		Done building project "MythicDuel.Engine.csproj".
+	Done building project "Raqia.Runtime.csproj".
+	Project "Raqia.Kernel.csproj" (_GenerateRestoreGraphProjectEntry target(s)):
+	Done building project "Raqia.Kernel.csproj".
+	Project "MythicDuel.Godot.csproj" (_GenerateRestoreGraphProjectEntry target(s)):
+	Done building project "MythicDuel.Godot.csproj".
+	Project "MythicDuel.App.csproj" (_GenerateProjectRestoreGraph target(s)):
+		Project "MythicDuel.Engine.csproj" (_GenerateProjectRestoreGraph target(s)):
+			Project "Raqia.Runtime.Contracts.csproj" (_GenerateProjectRestoreGraph target(s)):
+				GetPackagesToPrune: Loading prune package data from PrunePackageData folder
+				GetPackagesToPrune: Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+				GetPackagesToPrune: Loading prune package data from PrunePackageData folder
+				GetPackagesToPrune: Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+				GetPackagesToPrune: Looking for targeting packs in /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref
+				GetPackagesToPrune: Looking for targeting packs in /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref
+				GetPackagesToPrune: Pack directories found: /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.10
+/home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.12
+				GetPackagesToPrune: Pack directories found: /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.10
+/home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.12
+				GetPackagesToPrune: Loading prune package data from PrunePackageData folder
+				GetPackagesToPrune: Failed to load prune package data from PrunePackageData folder, loading from targeting packs instead
+				GetPackagesToPrune: Looking for targeting packs in /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref
+				GetPackagesToPrune: Found package overrides file /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.12/data/PackageOverrides.txt
+				GetPackagesToPrune: Found package overrides file /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.12/data/PackageOverrides.txt
+				GetPackagesToPrune: Pack directories found: /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.10
+/home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.12
+				GetPackagesToPrune: Found package overrides file /home/metatron/.dotnet/packs/Microsoft.NETCore.App.Ref/10.0.12/data/PackageOverrides.txt
+			Done building project "MythicDuel.Engine.csproj".
+		Done building project "Raqia.Runtime.Contracts.csproj".
+	Done building project "MythicDuel.App.csproj".
+	Project "Raqia.Runtime.csproj" (_GenerateProjectRestoreGraph target(s)):
+	Done building project "Raqia.Runtime.csproj".
+	Project "Raqia.Kernel.csproj" (_GenerateProjectRestoreGraph target(s)):
+	Done building project "Raqia.Kernel.csproj".
+	Project "MythicDuel.Godot.csproj" (_GenerateProjectRestoreGraph target(s)):
+	Done building project "MythicDuel.Godot.csproj".
+	RestoreTask: X.509 certificate chain validation will use the fallback certificate bundle at '/home/metatron/.dotnet/sdk/10.0.401/trustedroots/codesignctl.pem'.
+	RestoreTask: X.509 certificate chain validation will use the fallback certificate bundle at '/home/metatron/.dotnet/sdk/10.0.401/trustedroots/timestampctl.pem'.
+	RestoreTask: Restoring packages for /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj...
+	RestoreTask: Restoring packages for /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/MythicDuel.App.csproj...
+	RestoreTask: Restoring packages for /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj...
+	RestoreTask: Restoring packages for /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj...
+	RestoreTask: Restoring packages for /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj...
+	RestoreTask: Restoring packages for /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj...
+	/tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj(0,0): error NU1100: Unable to resolve 'Microsoft.NETCore.App.Runtime.linux-x64 (= 10.0.12)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+	/tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj(0,0): error NU1100: Unable to resolve 'Microsoft.NETCore.App.Runtime.linux-x64 (= 10.0.12)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+	/tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj(0,0): error NU1100: Unable to resolve 'Microsoft.NETCore.App.Runtime.linux-x64 (= 10.0.12)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+	/tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj(0,0): error NU1100: Unable to resolve 'Microsoft.AspNetCore.App.Runtime.linux-x64 (= 10.0.12)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+	/tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj(0,0): error NU1100: Unable to resolve 'Microsoft.AspNetCore.App.Runtime.linux-x64 (= 10.0.12)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+	/tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj(0,0): error NU1100: Unable to resolve 'Microsoft.AspNetCore.App.Runtime.linux-x64 (= 10.0.12)' for 'net10.0'. [/tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj]
+	RestoreTask: Generating MSBuild file /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/obj/Raqia.Kernel.csproj.nuget.g.props.
+	RestoreTask: Generating MSBuild file /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/obj/Raqia.Runtime.Contracts.csproj.nuget.g.props.
+	RestoreTask: Generating MSBuild file /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/obj/Raqia.Runtime.csproj.nuget.g.props.
+	RestoreTask: Writing assets file to disk. Path: /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/obj/project.assets.json
+	RestoreTask: Writing assets file to disk. Path: /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/obj/project.assets.json
+	RestoreTask: Writing assets file to disk. Path: /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/obj/project.assets.json
+	RestoreTask: Failed to restore /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj (in 313 ms).
+	RestoreTask: Failed to restore /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj (in 313 ms).
+	RestoreTask: Failed to restore /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 313 ms).
+	RestoreTask:   GET https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/index.json
+	RestoreTask:   GET https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/index.json
+	RestoreTask:   OK https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/index.json 25ms
+	RestoreTask:   OK https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/index.json 43ms
+	RestoreTask:   GET https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/10.0.12/microsoft.netcore.app.runtime.linux-x64.10.0.12.nupkg
+	RestoreTask:   GET https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/10.0.12/microsoft.aspnetcore.app.runtime.linux-x64.10.0.12.nupkg
+	RestoreTask:   OK https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/10.0.12/microsoft.aspnetcore.app.runtime.linux-x64.10.0.12.nupkg 9ms
+	RestoreTask:   OK https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/10.0.12/microsoft.netcore.app.runtime.linux-x64.10.0.12.nupkg 12ms
+	RestoreTask: Installed Microsoft.AspNetCore.App.Runtime.linux-x64 10.0.12 from https://api.nuget.org/v3/index.json to /tmp/md-002.YEUdKKvR/nuget/microsoft.aspnetcore.app.runtime.linux-x64/10.0.12 with content hash uNpe40GALY0lbi+mJAvycUP3M2E66E1HUyws0AkPbqGxzHTnT4vhPouK25o0XKPNrSdUbiND1O0to8T2uIftmw==.
+	RestoreTask: Installed Microsoft.NETCore.App.Runtime.linux-x64 10.0.12 from https://api.nuget.org/v3/index.json to /tmp/md-002.YEUdKKvR/nuget/microsoft.netcore.app.runtime.linux-x64/10.0.12 with content hash nrSdIt6h0T6FVd96Jeg3nJ/oc10sOObwW044h26QBiQQEi7ZG9UJ0WY+hoCy/fGlSLBGkfxCqVmRc+UbtP7eMg==.
+	RestoreTask:   GET https://api.nuget.org/v3/vulnerabilities/index.json
+	RestoreTask:   OK https://api.nuget.org/v3/vulnerabilities/index.json 7ms
+	RestoreTask:   GET https://api.nuget.org/v3-vulnerabilities/2026.11.30.23.39.07/vulnerability.base.json
+	RestoreTask:   GET https://api.nuget.org/v3-vulnerabilities/2026.11.30.23.39.07/2026.12.01.11.39.10/vulnerability.update.json
+	RestoreTask:   OK https://api.nuget.org/v3-vulnerabilities/2026.11.30.23.39.07/vulnerability.base.json 7ms
+	RestoreTask:   OK https://api.nuget.org/v3-vulnerabilities/2026.11.30.23.39.07/2026.12.01.11.39.10/vulnerability.update.json 7ms
+	RestoreTask: Writing assets file to disk. Path: /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/obj/project.assets.json
+	RestoreTask: Writing assets file to disk. Path: /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/obj/project.assets.json
+	RestoreTask: Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj (in 2.23 sec).
+	RestoreTask: Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/MythicDuel.App.csproj (in 2.23 sec).
+	RestoreTask: Writing assets file to disk. Path: /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/.godot/mono/temp/obj/project.assets.json
+	RestoreTask: Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj (in 2.25 sec).
+	RestoreTask:
+	RestoreTask: NuGet Config files used:
+	RestoreTask:     /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/nuget.config
+	RestoreTask:     /tmp/md-002.YEUdKKvR/dotnet-cli/.nuget/NuGet/NuGet.Config
+	RestoreTask:
+	RestoreTask: Feeds used:
+	RestoreTask:     https://api.nuget.org/v3/index.json
+Done building project "MythicDuel.Godot.csproj" -- FAILED.
+
+--- Explicitly seed the cache with the self-contained Linux runtime packs ---
+utc=2026-12-01T17:33:09Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=dotnet restore MythicDuel.Godot/MythicDuel.Godot.csproj -m:1 --runtime linux-x64 -p:SelfContained=true -p:Configuration=ExportRelease -s https://api.nuget.org/v3/index.json
+  Determining projects to restore...
+  Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.App/MythicDuel.App.csproj (in 458 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj (in 458 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Godot/MythicDuel.Godot.csproj (in 459 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/MythicDuel.Engine/MythicDuel.Engine.csproj (in 458 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 458 ms).
+  Restored /tmp/md-002.YEUdKKvR/consumer/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj (in 458 ms).
+exit=0
+
+--- Exporter attempt with cached packs in default sandbox ---
+utc=2026-12-01T17:33:41Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=timeout 120 unshare --user --map-current-user --net /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --export-release MD-002\ Linux\ Probe /tmp/md-002.YEUdKKvR/staged-preflight3/probe.x86_64
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Condition "_sock == -1" is true. Returning: FAILED
+   at: _inet_open (drivers/unix/net_socket_unix.cpp:288)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: listen (core/io/tcp_server.cpp:56)
+ERROR: System.Net.Sockets.SocketException (13): Permission denied
+   at System.Net.Sockets.Socket..ctor(AddressFamily addressFamily, SocketType socketType, ProtocolType protocolType)
+   at System.Net.Sockets.TcpListener..ctor(IPEndPoint localEP)
+   at GodotTools.Ides.MessagingServer..ctor(String editorExecutablePath, String projectMetadataDir, ILogger logger) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Ides/MessagingServer.cs:line 123
+   at GodotTools.Ides.GodotIdeManager.GetRunningOrNewServer() in /root/godot/modules/mono/editor/GodotTools/GodotTools/Ides/GodotIdeManager.cs:line 24
+   at GodotTools.Ides.GodotIdeManager._Ready() in /root/godot/modules/mono/editor/GodotTools/GodotTools/Ides/GodotIdeManager.cs:line 34
+   at Godot.Node.InvokeGodotClassMethod(godot_string_name& method, NativeVariantPtrArgs args, godot_variant& ret) in /root/godot/modules/mono/glue/GodotSharp/GodotSharp/Generated/GodotObjects/Node.cs:line 2660
+   at GodotTools.Ides.GodotIdeManager.InvokeGodotClassMethod(godot_string_name& method, NativeVariantPtrArgs args, godot_variant& ret) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Godot.SourceGenerators/Godot.SourceGenerators.ScriptMethodsGenerator/GodotTools.Ides.GodotIdeManager_ScriptMethods.generated.cs:line 90
+   at Godot.Bridge.CSharpInstanceBridge.Call(IntPtr godotObjectGCHandle, godot_string_name* method, godot_variant** args, Int32 argCount, godot_variant_call_error* refCallError, godot_variant* ret) in /root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:line 24
+   at: void Godot.NativeInterop.ExceptionUtils.LogException(System.Exception) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/NativeInterop/ExceptionUtils.cs:113)
+   C# backtrace (most recent call first):
+       [0] void Godot.GD.PushError(string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/GD.cs:366)
+       [1] void Godot.NativeInterop.ExceptionUtils.LogException(System.Exception) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/NativeInterop/ExceptionUtils.cs:113)
+       [2] Godot.NativeInterop.godot_bool Godot.Bridge.CSharpInstanceBridge.Call(nint, Godot.NativeInterop.godot_string_name*, Godot.NativeInterop.godot_variant**, int, Godot.NativeInterop.godot_variant_call_error*, Godot.NativeInterop.godot_variant*) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:24)
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] dotnet_publish_project | Started Publishing .NET project... (1 steps)
+[   0% ] dotnet_publish_project | Running dotnet publish
+[ DONE ] dotnet_publish_project
+
+ERROR: Export .NET Project: Failed to build project. Check MSBuild panel for details.
+   at: add_message (./editor/export/editor_export_platform.h:270)
+   C# backtrace (most recent call first):
+       [0] void Godot.EditorNativeCalls.godot_icall_3_490(nint, nint, int, string, string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/EditorNativeCalls.cs:145)
+       [1] void Godot.EditorExportPlatform.AddMessage(Godot.EditorExportPlatform+ExportMessageType, string, string) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlatform.cs:295)
+       [2] void GodotTools.Export.ExportPlugin.AddExceptionMessage(Godot.EditorExportPlatform, System.Exception) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:113)
+       [3] void GodotTools.Export.ExportPlugin._ExportBegin(System.String[], bool, string, uint) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:162)
+       [4] bool Godot.EditorExportPlugin.InvokeGodotClassMethod(Godot.NativeInterop.godot_string_name&, Godot.NativeInterop.NativeVariantPtrArgs, Godot.NativeInterop.godot_variant&) (/root/godot/modules/mono/glue/GodotSharp/GodotSharpEditor/Generated/GodotObjects/EditorExportPlugin.cs:722)
+       [5] bool GodotTools.Export.ExportPlugin.InvokeGodotClassMethod(Godot.NativeInterop.godot_string_name&, Godot.NativeInterop.NativeVariantPtrArgs, Godot.NativeInterop.godot_variant&) (/root/godot/modules/mono/editor/GodotTools/GodotTools/Godot.SourceGenerators/Godot.SourceGenerators.ScriptMethodsGenerator/GodotTools.Export.ExportPlugin_ScriptMethods.generated.cs:140)
+       [6] Godot.NativeInterop.godot_bool Godot.Bridge.CSharpInstanceBridge.Call(nint, Godot.NativeInterop.godot_string_name*, Godot.NativeInterop.godot_variant**, int, Godot.NativeInterop.godot_variant_call_error*, Godot.NativeInterop.godot_variant*) (/root/godot/modules/mono/glue/GodotSharp/GodotSharp/Core/Bridge/CSharpInstanceBridge.cs:24)
+System.InvalidOperationException: Failed to build project. Check MSBuild panel for details.
+   at GodotTools.Export.ExportPlugin._ExportBeginImpl(String[] features, Boolean isDebug, String path, Int64 flags) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:line 289
+   at GodotTools.Export.ExportPlugin._ExportBegin(String[] features, Boolean isDebug, String path, UInt32 flags) in /root/godot/modules/mono/editor/GodotTools/GodotTools/Export/ExportPlugin.cs:line 162
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/exported/133200997/export-4ac808a6583f6d34762ba16761a59413-Probe.scn
+[  50% ] savepack | Storing File: res://Probe/Probe.cs
+[  50% ] savepack | Storing File: res://Probe/Probe.tscn.remap
+[  50% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  50% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  50% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+
+WARNING: Project export for preset "MD-002 Linux Probe" completed with warnings.
+     at: _fs_changed (editor/editor_node.cpp:1422)
+ERROR: Condition "_sock == -1" is true. Returning: FAILED
+   at: _inet_open (drivers/unix/net_socket_unix.cpp:288)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: listen (core/io/tcp_server.cpp:56)
+exit=0
+
+--- Confined exporter MSBuild details ---
+Project "MythicDuel.Godot.csproj" (Restore target(s)):
+	Project "MythicDuel.Godot.csproj" (_IsProjectRestoreSupported target(s)):
+	Done building project "MythicDuel.Godot.csproj".
+	NuGetMessageTask: Determining projects to restore...
+	Project "MythicDuel.Godot.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+		Project "MythicDuel.App.csproj" (_GenerateRestoreProjectPathWalk target(s)):
+		Done building project "MythicDuel.App.csproj" -- FAILED.
+	Done building project "MythicDuel.Godot.csproj" -- FAILED.
+Done building project "MythicDuel.Godot.csproj" -- FAILED.
+
+--- Private loopback setup attempt with current-user mapping ---
+utc=2026-12-01T17:34:08Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=timeout 120 unshare --user --map-current-user --net bash -c ip\ link\ set\ lo\ up\ \&\&\ exec\ \"\$@\" _ /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --export-release MD-002\ Linux\ Probe /tmp/md-002.YEUdKKvR/staged-preflight4/probe.x86_64
+RTNETLINK answers: Operation not permitted
+exit=2
+
+--- Private namespace with namespace-root mapping and successful export ---
+utc=2026-12-01T17:34:19Z
+cwd=/tmp/md-002.YEUdKKvR/consumer
+command=timeout 120 unshare --user --map-root-user --net bash -c ip\ link\ set\ lo\ up\ \&\&\ export\ GODOT_SILENCE_ROOT_WARNING=1\ \&\&\ exec\ \"\$@\" _ /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --export-release MD-002\ Linux\ Probe /tmp/md-002.YEUdKKvR/staged-preflight5/probe.x86_64
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] dotnet_publish_project | Started Publishing .NET project... (1 steps)
+[   0% ] dotnet_publish_project | Running dotnet publish
+[ DONE ] dotnet_publish_project
+
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/exported/133200997/export-4ac808a6583f6d34762ba16761a59413-Probe.scn
+[  50% ] savepack | Storing File: res://Probe/Probe.cs
+[  50% ] savepack | Storing File: res://Probe/Probe.tscn.remap
+[  50% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  50% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  50% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+
+exit=0
+
+--- Whitespace check setup ---
+The confined whitespace verifier exited 1. Roslyn reported a local
+MSBuild connection SocketException (13), Permission denied. The approved
+retry of the candidate's scoped check is recorded below.
+
+--- Candidate process profile and access ---
+The assignment worktree and the disposable candidate clone were separate
+from the install and unrelated working directory. Git reported a clean
+candidate clone before import, and git diff showed no tracked changes after
+the runs. Godot generated the scratch solution, .godot and script UID files.
+The stage and runtime never read artifacts from the producer's scratch root.
+
+Editor import/export and named scene:
+  XDG_DATA_HOME=/tmp/md-002.YEUdKKvR/candidate-profile/data
+  XDG_CONFIG_HOME=/tmp/md-002.YEUdKKvR/candidate-profile/config
+  XDG_CACHE_HOME=/tmp/md-002.YEUdKKvR/candidate-profile/cache
+  XDG_RUNTIME_DIR=/tmp/md-002.YEUdKKvR/candidate-profile/runtime
+  TMPDIR=/tmp/md-002.YEUdKKvR/candidate-profile/runtime
+
+Relocated processes:
+  XDG_DATA_HOME=/tmp/md-002.YEUdKKvR/export-profile/data
+  XDG_CONFIG_HOME=/tmp/md-002.YEUdKKvR/export-profile/config
+  XDG_CACHE_HOME=/tmp/md-002.YEUdKKvR/export-profile/cache
+  XDG_RUNTIME_DIR=/tmp/md-002.YEUdKKvR/export-profile/runtime
+  TMPDIR=/tmp/md-002.YEUdKKvR/export-profile/runtime
+
+All three candidate desktop processes ran on the same direct Xvfb display.
+command=Xvfb -displayfd 3 -screen 0 1024x768x24 -nolisten tcp
+DISPLAY=:0 was allocated dynamically. The X11 process logs report the
+actual render driver. Dummy audio was used. The owned server was stopped
+on completion; the host desktop and profiles were outside the test.
+The isolated launch wrapper used in both export invocations follows.
+
+#!/usr/bin/env bash
+set -euo pipefail
+scratch=$1
+install=$2
+original_checkout=$3
+build_checkout=$4
+shift 4
+
+exec env -u DOTNET_ROOT -u DOTNET_ROOT_X64 -u DOTNET_CLI_HOME -u NUGET_PACKAGES \
+    setpriv --nnp --landlock-access fs \
+    --landlock-rule path-beneath:execute,read-file,read-dir:/usr \
+    --landlock-rule path-beneath:read-file,read-dir:/etc \
+    --landlock-rule path-beneath:read-file,read-dir,write-file:/dev \
+    --landlock-rule path-beneath:read-file,read-dir:/proc \
+    --landlock-rule path-beneath:read-file,read-dir:/sys \
+    --landlock-rule path-beneath:read-file,read-dir:/run \
+    --landlock-rule path-beneath:read-dir:/tmp/.X11-unix \
+    --landlock-rule "path-beneath:read-file,read-dir:$scratch/desktop-lib" \
+    --landlock-rule "path-beneath:read-file,read-dir,write-file,make-dir,make-reg,remove-file,truncate:$scratch/export-profile" \
+    --landlock-rule "path-beneath:read-dir:$PWD" \
+    --landlock-rule "path-beneath:execute,read-file,read-dir:$install" \
+    /bin/bash -euc '
+        for path in "$1" "$2"; do
+            for relative in MythicDuel.Godot/Probe/Probe.tscn Support/MD-002/ProbePackage/package.json; do
+                if cat -- "$path/$relative" >/dev/null; then
+                    printf "Source is unexpectedly readable: %s\n" "$path/$relative" >&2
+                    exit 2
+                fi
+            done
+        done
+        shift 2
+        exec "$@"
+    ' _ "$original_checkout" "$build_checkout" "$@"
+
+--- Clone the committed candidate ---
+utc=2026-12-01T17:35:43Z
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002
+command=git clone --no-local --single-branch --branch ruach/mythicduel-m0-md-002 /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002 /tmp/md-002.YEUdKKvR/candidate
+Cloning into '/tmp/md-002.YEUdKKvR/candidate'...
+exit=0
+
+--- Checkout the exact Foundation dependency in the candidate ---
+utc=2026-12-01T17:35:44Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=git -c protocol.file.allow=always -c submodule.raqia.url=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/vendor/raqia submodule update --init -- vendor/raqia
+Cloning into '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia'...
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+done.
+Submodule path 'vendor/raqia': checked out '82abe6517d02cb416cb4c0ff08cddeaf2dace26a'
+exit=0
+
+--- Confirm tested candidate ---
+utc=2026-12-01T17:35:44Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=git rev-parse HEAD
+c76483f36f8f6a5c4bcee681d386eb670fdc15e8
+exit=0
+
+--- Confirm Foundation pin ---
+utc=2026-12-01T17:35:44Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=git -C vendor/raqia rev-parse HEAD
+82abe6517d02cb416cb4c0ff08cddeaf2dace26a
+exit=0
+
+--- Check the clean candidate checkout ---
+utc=2026-12-01T17:35:44Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=git status --porcelain=v1
+exit=0
+
+--- Selected .NET SDK ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet --version
+10.0.401
+exit=0
+
+--- Selected kernel and architecture ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=uname -rm
+6.12.111+deb13-amd64 x86_64
+exit=0
+
+--- Selected Xvfb, Mesa and Landlock tooling ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dpkg-query -W xvfb util-linux libgl1-mesa-dri
+libgl1-mesa-dri:amd64	25.0.7-2+deb13u1
+util-linux	2.41.5-0+deb13u1
+xvfb	2:21.1.16-1.3+deb13u4
+exit=0
+
+--- Selected editor version ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --version
+4.7.2.stable.mono.official.ed1daf0bf
+exit=0
+
+--- Selected template version ---
+utc=2026-12-01T17:37:51Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=cat /tmp/md-002.YEUdKKvR/profile/data/godot/export_templates/4.7.2.stable.mono/version.txt
+4.7.2.stable.mono
+exit=0
+
+--- Editor and template identities ---
+utc=2026-12-01T17:37:48Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=sha256sum /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 /tmp/md-002.YEUdKKvR/tools/Godot_v4.7.2-stable_mono_export_templates.tpz /tmp/md-002.YEUdKKvR/profile/data/godot/export_templates/4.7.2.stable.mono/linux_release.x86_64
+fc1bd592b5e771c65d52968f99835b4f2b7fe7b7cbc141e202cb63e01c95ec4d  /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64
+92f8681e349ef1f90891b792da95e3b2b0bd1ed610b78018c58feb2d87e15a9d  /tmp/md-002.YEUdKKvR/tools/Godot_v4.7.2-stable_mono_export_templates.tpz
+d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc  /tmp/md-002.YEUdKKvR/profile/data/godot/export_templates/4.7.2.stable.mono/linux_release.x86_64
+exit=0
+
+--- MD-002D affected headless build ---
+utc=2026-12-01T17:36:00Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet build Support/MD-002D/HeadlessCheck/HeadlessCheck.csproj -m:1
+  Determining projects to restore...
+  Restored /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 154 ms).
+  Restored /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/MythicDuel.Engine.csproj (in 168 ms).
+  Restored /tmp/md-002.YEUdKKvR/candidate/MythicDuel.App/MythicDuel.App.csproj (in 168 ms).
+  Restored /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj (in 154 ms).
+  Restored /tmp/md-002.YEUdKKvR/candidate/Support/MD-002D/HeadlessCheck/HeadlessCheck.csproj (in 168 ms).
+  Restored /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj (in 168 ms).
+  Raqia.Kernel -> /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/MythicDuel.Engine.csproj]
+  MythicDuel.Engine -> /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-002.YEUdKKvR/candidate/MythicDuel.App/bin/Debug/net10.0/MythicDuel.App.dll
+  HeadlessCheck -> /tmp/md-002.YEUdKKvR/candidate/Support/MD-002D/HeadlessCheck/bin/Debug/net10.0/HeadlessCheck.dll
+
+Build succeeded.
+
+/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/MythicDuel.Engine.csproj]
+    1 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:16.48
+exit=0
+
+--- MD-002D affected headless process ---
+utc=2026-12-01T17:36:17Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet run --project Support/MD-002D/HeadlessCheck/HeadlessCheck.csproj --no-build
+Raqia headless check passed. Queued -> Committed. View 3 -> 7 (revision 0 -> 1). Closed.
+exit=0
+
+--- Candidate Godot managed build ---
+utc=2026-12-01T17:36:18Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet build MythicDuel.Godot/MythicDuel.Godot.csproj -m:1
+  Determining projects to restore...
+  Restored /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/MythicDuel.Godot.csproj (in 395 ms).
+  5 of 6 projects are up-to-date for restore.
+  Raqia.Kernel -> /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  MythicDuel.Engine -> /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-002.YEUdKKvR/candidate/MythicDuel.App/bin/Debug/net10.0/MythicDuel.App.dll
+  MythicDuel.Godot -> /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/.godot/mono/temp/bin/Debug/MythicDuel.Godot.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.91
+exit=0
+
+--- Candidate scratch solution generation ---
+utc=2026-12-01T17:36:23Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet new sln --name MythicDuel.Godot --output MythicDuel.Godot --format sln
+The template "Solution File" was created successfully.
+
+exit=0
+
+--- Candidate scratch solution project ---
+utc=2026-12-01T17:36:24Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet sln MythicDuel.Godot/MythicDuel.Godot.sln add MythicDuel.Godot/MythicDuel.Godot.csproj
+Project `MythicDuel.Godot.csproj` added to the solution.
+Project `../MythicDuel.App/MythicDuel.App.csproj` added to the solution.
+Project `../MythicDuel.Engine/MythicDuel.Engine.csproj` added to the solution.
+Project `../vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj` added to the solution.
+Project `../vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj` added to the solution.
+Project `../vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj` added to the solution.
+exit=0
+
+--- Staging script syntax ---
+utc=2026-12-01T17:36:25Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=bash -n Support/MD-002/stage-probe-export.sh
+exit=0
+
+--- Managed debug build identities ---
+utc=2026-12-01T17:36:25Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=sha256sum MythicDuel.Godot/.godot/mono/temp/bin/Debug/MythicDuel.Godot.dll Support/MD-002D/HeadlessCheck/bin/Debug/net10.0/HeadlessCheck.dll
+75067cdc53664711572f04e583104c3229b10741a2fd59d513b1bcd6569ad467  MythicDuel.Godot/.godot/mono/temp/bin/Debug/MythicDuel.Godot.dll
+a26bd85b50bd6b62eca6ef097e6286340024b08ff4e54ae4e4475d2ddf9632cb  Support/MD-002D/HeadlessCheck/bin/Debug/net10.0/HeadlessCheck.dll
+exit=0
+
+--- Scoped C# whitespace verification ---
+utc=2026-12-01T17:37:03Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=dotnet format whitespace MythicDuel.Godot/MythicDuel.Godot.csproj --no-restore --verify-no-changes --include /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/Probe/Probe.cs /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/Probe/ProbeSession.cs --verbosity diagnostic
+The dotnet runtime version is '10.0.12'.
+Formatting code files in workspace '/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/MythicDuel.Godot.csproj'.
+Loading workspace.
+Project MythicDuel.Godot is using configuration from '/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/.godot/mono/temp/obj/Debug/MythicDuel.Godot.GeneratedMSBuildEditorConfig.editorconfig'.
+Project MythicDuel.Godot is using configuration from '/home/metatron/.dotnet/sdk/10.0.401/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_default.globalconfig'.
+Project Raqia.Kernel is using configuration from '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia/.editorconfig'.
+Project Raqia.Kernel is using configuration from '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Kernel/obj/Debug/net10.0/Raqia.Kernel.GeneratedMSBuildEditorConfig.editorconfig'.
+Project Raqia.Kernel is using configuration from '/home/metatron/.dotnet/sdk/10.0.401/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_default.globalconfig'.
+Project Raqia.Runtime.Contracts is using configuration from '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia/.editorconfig'.
+Project Raqia.Runtime.Contracts is using configuration from '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime.Contracts/obj/Debug/net10.0/Raqia.Runtime.Contracts.GeneratedMSBuildEditorConfig.editorconfig'.
+Project Raqia.Runtime.Contracts is using configuration from '/home/metatron/.dotnet/sdk/10.0.401/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_default.globalconfig'.
+Project MythicDuel.Engine is using configuration from '/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Engine/obj/Debug/net10.0/MythicDuel.Engine.GeneratedMSBuildEditorConfig.editorconfig'.
+Project MythicDuel.Engine is using configuration from '/home/metatron/.dotnet/sdk/10.0.401/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_default.globalconfig'.
+Project Raqia.Runtime is using configuration from '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia/.editorconfig'.
+Project Raqia.Runtime is using configuration from '/tmp/md-002.YEUdKKvR/candidate/vendor/raqia/src/Raqia.Runtime/obj/Debug/net10.0/Raqia.Runtime.GeneratedMSBuildEditorConfig.editorconfig'.
+Project Raqia.Runtime is using configuration from '/home/metatron/.dotnet/sdk/10.0.401/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_default.globalconfig'.
+Project MythicDuel.App is using configuration from '/tmp/md-002.YEUdKKvR/candidate/MythicDuel.App/obj/Debug/net10.0/MythicDuel.App.GeneratedMSBuildEditorConfig.editorconfig'.
+Project MythicDuel.App is using configuration from '/home/metatron/.dotnet/sdk/10.0.401/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_default.globalconfig'.
+Complete in 3973ms.
+Determining formattable files.
+Skipping referenced project 'Raqia.Kernel'.
+Skipping referenced project 'Raqia.Runtime.Contracts'.
+Skipping referenced project 'MythicDuel.Engine'.
+Skipping referenced project 'Raqia.Runtime'.
+Skipping referenced project 'MythicDuel.App'.
+Complete in 9ms.
+Running formatters.
+Complete in 4ms.
+Formatted 0 of 5 files.
+Format complete in 3986ms.
+exit=0
+
+--- Candidate import with private loopback ---
+utc=2026-12-01T17:36:53Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=timeout 90 unshare --user --map-root-user --net bash -c ip\ link\ set\ lo\ up\ \&\&\ export\ GODOT_SILENCE_ROOT_WARNING=1\ \&\&\ exec\ \"\$@\" _ /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --import
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registering global classes... (2 steps)
+[   0% ] update_scripts_classes |
+[  33% ] update_scripts_classes |
+[ DONE ] update_scripts_classes
+
+[   0% ] loading_editor_layout | Started Loading editor (5 steps)
+[   0% ] loading_editor_layout | Loading editor layout...
+[  16% ] loading_editor_layout | Loading docks...
+[ DONE ] loading_editor_layout
+
+exit=0
+
+--- Candidate graphical named-scene process ---
+utc=2026-12-01T17:36:58Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=timeout 35 /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --display-driver x11 --audio-driver Dummy --path MythicDuel.Godot --scene res://Probe/Probe.tscn
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+MD-002 host=editor display=X11 runtime=.NET 10.0.12 cwd=/tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot executable=/opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64
+MD-002 disk package=mythicduel.probe@1.0.0 manifest=/tmp/md-002.YEUdKKvR/candidate/Support/MD-002/ProbePackage/package.json definition=/tmp/md-002.YEUdKKvR/candidate/Support/MD-002/ProbePackage/definitions/counter-bonus.json amount=4 composition=AD89C838C74C2F959F39FC4708D5462268C442B33C9C40EBB3A291C5ACDFE034
+MD-002 created session=1 seed=7 state=Paused action=probe.add-package-value
+MD-002 admission status=Queued key=probe.controller/apply-bonus sequence=1
+MD-002 advance accepted=True state=Paused commit=Committed key=probe.controller/apply-bonus sequence=1 world_revision=1 fact=probe.counter-added committed_total=7
+MD-002 view step=0->1 revision=0->1 total=3->7 old_view=3 close=Closed
+MD-002 PASS
+exit=0
+
+--- Candidate release template export ---
+utc=2026-12-01T17:36:59Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=timeout 120 unshare --user --map-root-user --net bash -c ip\ link\ set\ lo\ up\ \&\&\ export\ GODOT_SILENCE_ROOT_WARNING=1\ \&\&\ exec\ \"\$@\" _ /opt/dev/pralice/.tools/godot/4.7.2/Godot_v4.7.2-stable_mono_linux_x86_64/Godot_v4.7.2-stable_mono_linux.x86_64 --headless --lsp-port 0 --dap-port 0 --path MythicDuel.Godot --export-release MD-002\ Linux\ Probe /tmp/md-002.YEUdKKvR/staged/probe.x86_64
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] dotnet_publish_project | Started Publishing .NET project... (1 steps)
+[   0% ] dotnet_publish_project | Running dotnet publish
+[ DONE ] dotnet_publish_project
+
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/exported/133200997/export-4ac808a6583f6d34762ba16761a59413-Probe.scn
+[  50% ] savepack | Storing File: res://Probe/Probe.cs
+[  50% ] savepack | Storing File: res://Probe/Probe.tscn.remap
+[  50% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  50% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  50% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+
+exit=0
+
+--- Stage the physical package and startup configuration ---
+utc=2026-12-01T17:37:15Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=Support/MD-002/stage-probe-export.sh /tmp/md-002.YEUdKKvR/staged/probe.x86_64
+Staged /tmp/md-002.YEUdKKvR/staged/content/fixture/package.json and /tmp/md-002.YEUdKKvR/staged/override.cfg
+exit=0
+
+--- Copy the complete staged app ---
+utc=2026-12-01T17:37:16Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=cp -a /tmp/md-002.YEUdKKvR/staged /tmp/md-002.YEUdKKvR/relocated
+exit=0
+
+--- Compare the copy before either launch ---
+utc=2026-12-01T17:37:16Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=diff -qr /tmp/md-002.YEUdKKvR/staged /tmp/md-002.YEUdKKvR/relocated
+exit=0
+
+--- Export architecture ---
+utc=2026-12-01T17:39:04Z
+cwd=/tmp/md-002.YEUdKKvR/relocated
+command=file probe.x86_64 data_MythicDuel.Godot_linuxbsd_x86_64/libhostfxr.so
+probe.x86_64:                                        ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 5.15.0, stripped
+data_MythicDuel.Godot_linuxbsd_x86_64/libhostfxr.so: ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, BuildID[sha1]=45fe3138e9a45e16e273503e211fe12a331671ab, stripped
+exit=0
+
+--- Export self-contained runtime configuration ---
+utc=2026-12-01T17:39:04Z
+cwd=/tmp/md-002.YEUdKKvR/relocated
+command=cat data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.runtimeconfig.json
+{
+  "runtimeOptions": {
+    "tfm": "net10.0",
+    "includedFrameworks": [
+      {
+        "name": "Microsoft.NETCore.App",
+        "version": "10.0.12"
+      }
+    ],
+    "configProperties": {
+      "System.Reflection.Metadata.MetadataUpdater.IsSupported": false,
+      "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false
+    }
+  }
+}exit=0
+
+--- Executable and data identities before edit ---
+utc=2026-12-01T17:37:16Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=describe Before
+Before
+device=2049 inode=153709 size=73672920 executable=/tmp/md-002.YEUdKKvR/relocated/probe.x86_64
+d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc  /tmp/md-002.YEUdKKvR/relocated/probe.x86_64
+46764259fa3396201d2487ced802cdedf15e23295cea9a0fedbe87f719bfaab9  /tmp/md-002.YEUdKKvR/relocated/probe.pck
+4939119b905be3e30686b1466da818bea6132b98e6d2410b9ab194bd0b06816e  /tmp/md-002.YEUdKKvR/relocated/override.cfg
+adb5cbd48ee5521f6dd15821df194de980b086eb21dddedf288f437c6f4363e4  /tmp/md-002.YEUdKKvR/relocated/content/fixture/package.json
+5b663670c4d08f502fa857d1a873be73a4bed6691206299c3bc83652bb891f5f  /tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json
+96bace184d1d19c5c1d41794ba45428c6e499691f3dee418a223a9f1f00bcb6a  /tmp/md-002.YEUdKKvR/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.dll
+65ff57a9cfefe65cdfabda42e6b5eb786ed6a37ed974ff786215ccfb5d8788ea  /tmp/md-002.YEUdKKvR/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Runtime.dll
+2420322efa34abb54e37f27ec39060cf90e3bb135fae5f91c644aac1216d8f1d  /tmp/md-002.YEUdKKvR/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/libhostfxr.so
+exit=0
+
+--- Candidate graphical relocated export with the original definition ---
+utc=2026-12-01T17:37:16Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=timeout 35 /tmp/md-002.YEUdKKvR/run-isolated-export.sh /tmp/md-002.YEUdKKvR /tmp/md-002.YEUdKKvR/relocated /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002 /tmp/md-002.YEUdKKvR/candidate /tmp/md-002.YEUdKKvR/relocated/probe.x86_64 --display-driver x11 --audio-driver Dummy
+cat: /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/MythicDuel.Godot/Probe/Probe.tscn: Permission denied
+cat: /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/Support/MD-002/ProbePackage/package.json: Permission denied
+cat: /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/Probe/Probe.tscn: Permission denied
+cat: /tmp/md-002.YEUdKKvR/candidate/Support/MD-002/ProbePackage/package.json: Permission denied
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+MD-002 host=export display=X11 runtime=.NET 10.0.12 cwd=/tmp/md-002.YEUdKKvR/relocated executable=/tmp/md-002.YEUdKKvR/relocated/probe.x86_64
+MD-002 disk package=mythicduel.probe@1.0.0 manifest=/tmp/md-002.YEUdKKvR/relocated/content/fixture/package.json definition=/tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json amount=4 composition=AD89C838C74C2F959F39FC4708D5462268C442B33C9C40EBB3A291C5ACDFE034
+MD-002 created session=1 seed=7 state=Paused action=probe.add-package-value
+MD-002 admission status=Queued key=probe.controller/apply-bonus sequence=1
+MD-002 advance accepted=True state=Paused commit=Committed key=probe.controller/apply-bonus sequence=1 world_revision=1 fact=probe.counter-added committed_total=7
+MD-002 view step=0->1 revision=0->1 total=3->7 old_view=3 close=Closed
+MD-002 PASS
+exit=0
+
+--- Change only the amount field in the copied definition ---
+utc=2026-12-01T17:37:17Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=python3 - /tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json
+/tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json: "amount": 4 -> "amount": 11
+exit=0
+
+--- Candidate graphical relocated export with the edited definition ---
+utc=2026-12-01T17:37:17Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=timeout 35 /tmp/md-002.YEUdKKvR/run-isolated-export.sh /tmp/md-002.YEUdKKvR /tmp/md-002.YEUdKKvR/relocated /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002 /tmp/md-002.YEUdKKvR/candidate /tmp/md-002.YEUdKKvR/relocated/probe.x86_64 --display-driver x11 --audio-driver Dummy
+cat: /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/MythicDuel.Godot/Probe/Probe.tscn: Permission denied
+cat: /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/Support/MD-002/ProbePackage/package.json: Permission denied
+cat: /tmp/md-002.YEUdKKvR/candidate/MythicDuel.Godot/Probe/Probe.tscn: Permission denied
+cat: /tmp/md-002.YEUdKKvR/candidate/Support/MD-002/ProbePackage/package.json: Permission denied
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+MD-002 host=export display=X11 runtime=.NET 10.0.12 cwd=/tmp/md-002.YEUdKKvR/relocated executable=/tmp/md-002.YEUdKKvR/relocated/probe.x86_64
+MD-002 disk package=mythicduel.probe@1.0.0 manifest=/tmp/md-002.YEUdKKvR/relocated/content/fixture/package.json definition=/tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json amount=11 composition=C85364EF54549FA60DB26A92DB6AAB64733FC2F78EE9555D84214E24EE762142
+MD-002 created session=1 seed=7 state=Paused action=probe.add-package-value
+MD-002 admission status=Queued key=probe.controller/apply-bonus sequence=1
+MD-002 advance accepted=True state=Paused commit=Committed key=probe.controller/apply-bonus sequence=1 world_revision=1 fact=probe.counter-added committed_total=14
+MD-002 view step=0->1 revision=0->1 total=3->14 old_view=3 close=Closed
+MD-002 PASS
+exit=0
+
+--- Executable and data identities after edit ---
+utc=2026-12-01T17:37:19Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=describe After
+After
+device=2049 inode=153709 size=73672920 executable=/tmp/md-002.YEUdKKvR/relocated/probe.x86_64
+d776f83ae09d82cfa1295fb3d70ad7ab8a77fe66a4cc4f9d42244fae3665d8cc  /tmp/md-002.YEUdKKvR/relocated/probe.x86_64
+46764259fa3396201d2487ced802cdedf15e23295cea9a0fedbe87f719bfaab9  /tmp/md-002.YEUdKKvR/relocated/probe.pck
+4939119b905be3e30686b1466da818bea6132b98e6d2410b9ab194bd0b06816e  /tmp/md-002.YEUdKKvR/relocated/override.cfg
+adb5cbd48ee5521f6dd15821df194de980b086eb21dddedf288f437c6f4363e4  /tmp/md-002.YEUdKKvR/relocated/content/fixture/package.json
+936ecce368f2d9cd15eaa1116b609d131a9f24c19c941e3526ce2ac5fb33e949  /tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json
+96bace184d1d19c5c1d41794ba45428c6e499691f3dee418a223a9f1f00bcb6a  /tmp/md-002.YEUdKKvR/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/MythicDuel.Godot.dll
+65ff57a9cfefe65cdfabda42e6b5eb786ed6a37ed974ff786215ccfb5d8788ea  /tmp/md-002.YEUdKKvR/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/Raqia.Runtime.dll
+2420322efa34abb54e37f27ec39060cf90e3bb135fae5f91c644aac1216d8f1d  /tmp/md-002.YEUdKKvR/relocated/data_MythicDuel.Godot_linuxbsd_x86_64/libhostfxr.so
+exit=0
+
+--- Complete 204-file digest comparison, exit 1 means the expected difference ---
+utc=2026-12-01T17:37:19Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=diff -u /tmp/md-002.YEUdKKvR/logs/install-before.sha256 /tmp/md-002.YEUdKKvR/logs/install-after.sha256
+--- /tmp/md-002.YEUdKKvR/logs/install-before.sha256	2026-12-01 17:37:16.675355111 +0000
++++ /tmp/md-002.YEUdKKvR/logs/install-after.sha256	2026-12-01 17:37:19.179439934 +0000
+@@ -1,4 +1,4 @@
+-5b663670c4d08f502fa857d1a873be73a4bed6691206299c3bc83652bb891f5f  ./content/fixture/definitions/counter-bonus.json
++936ecce368f2d9cd15eaa1116b609d131a9f24c19c941e3526ce2ac5fb33e949  ./content/fixture/definitions/counter-bonus.json
+ adb5cbd48ee5521f6dd15821df194de980b086eb21dddedf288f437c6f4363e4  ./content/fixture/package.json
+ 2afe2686aacfefac36da6601b59aeb05e560f06e4970cd5036100acd2ca4249d  ./data_MythicDuel.Godot_linuxbsd_x86_64/GodotSharp.dll
+ 97a53bfcb115cc6d1e21113834d3aa19367bc65b38e5e5035f101348693afcf5  ./data_MythicDuel.Godot_linuxbsd_x86_64/Microsoft.CSharp.dll
+exit=1
+
+--- Independent assertions on all three runtime logs and the artifact inventory ---
+utc=2026-12-01T17:37:19Z
+cwd=/tmp/md-002.YEUdKKvR/unrelated
+command=verify_contract
+MD-002 disk package=mythicduel.probe@1.0.0 manifest=/tmp/md-002.YEUdKKvR/candidate/Support/MD-002/ProbePackage/package.json definition=/tmp/md-002.YEUdKKvR/candidate/Support/MD-002/ProbePackage/definitions/counter-bonus.json amount=4 composition=AD89C838C74C2F959F39FC4708D5462268C442B33C9C40EBB3A291C5ACDFE034
+MD-002 admission status=Queued key=probe.controller/apply-bonus sequence=1
+MD-002 advance accepted=True state=Paused commit=Committed key=probe.controller/apply-bonus sequence=1 world_revision=1 fact=probe.counter-added committed_total=7
+MD-002 view step=0->1 revision=0->1 total=3->7 old_view=3 close=Closed
+MD-002 PASS
+MD-002 disk package=mythicduel.probe@1.0.0 manifest=/tmp/md-002.YEUdKKvR/relocated/content/fixture/package.json definition=/tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json amount=4 composition=AD89C838C74C2F959F39FC4708D5462268C442B33C9C40EBB3A291C5ACDFE034
+MD-002 admission status=Queued key=probe.controller/apply-bonus sequence=1
+MD-002 advance accepted=True state=Paused commit=Committed key=probe.controller/apply-bonus sequence=1 world_revision=1 fact=probe.counter-added committed_total=7
+MD-002 view step=0->1 revision=0->1 total=3->7 old_view=3 close=Closed
+MD-002 PASS
+MD-002 disk package=mythicduel.probe@1.0.0 manifest=/tmp/md-002.YEUdKKvR/relocated/content/fixture/package.json definition=/tmp/md-002.YEUdKKvR/relocated/content/fixture/definitions/counter-bonus.json amount=11 composition=C85364EF54549FA60DB26A92DB6AAB64733FC2F78EE9555D84214E24EE762142
+MD-002 admission status=Queued key=probe.controller/apply-bonus sequence=1
+MD-002 advance accepted=True state=Paused commit=Committed key=probe.controller/apply-bonus sequence=1 world_revision=1 fact=probe.counter-added committed_total=14
+MD-002 view step=0->1 revision=0->1 total=3->14 old_view=3 close=Closed
+MD-002 PASS
+Only the copied definition differs across 204 installed files.
+exit=0
+
+--- Stage rejects an incomplete export ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=Support/MD-002/stage-probe-export.sh /tmp/md-002.YEUdKKvR/staged-preflight/probe.x86_64
+Expected the PCK and self-contained Linux .NET payload beside /tmp/md-002.YEUdKKvR/staged-preflight/probe.x86_64
+exit=1
+
+--- Stage refuses to overwrite an existing install ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=Support/MD-002/stage-probe-export.sh /tmp/md-002.YEUdKKvR/staged/probe.x86_64
+Startup configuration already exists at /tmp/md-002.YEUdKKvR/staged/override.cfg
+exit=1
+
+--- Initial staged definition remained identical to source ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=cmp Support/MD-002/ProbePackage/definitions/counter-bonus.json /tmp/md-002.YEUdKKvR/staged/content/fixture/definitions/counter-bonus.json
+exit=0
+
+--- Candidate tracked files after exercise ---
+utc=2026-12-01T17:37:47Z
+cwd=/tmp/md-002.YEUdKKvR/candidate
+command=git diff --exit-code
+exit=0
+
+--- Reference evidence reuse basis ---
+utc=2026-12-01T17:39:04Z
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002
+command=git diff --exit-code b8bb98de6bac27eaaf7b0cc3fa35d94ed3158fb3..c76483f36f8f6a5c4bcee681d386eb670fdc15e8 -- MythicDuel.slnx MythicDuel.Core MythicDuel.Engine.Sim MythicDuel.Engine.Tests MythicDuel.Engine MythicDuel.Sim MythicDuel.Tests MythicDuel.App Support/MD-002D vendor/raqia global.json config/RUN_COMMANDS.md MythicDuel.Godot/project.godot MythicDuel.Godot/MythicDuel.Godot.csproj
+exit=0
+
+--- Unchanged committed brief ---
+utc=2026-12-01T17:39:04Z
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002
+command=bash -o pipefail -c git\ show\ c76483f36f8f6a5c4bcee681d386eb670fdc15e8:assignments/adoption-campaign/M0/MD-002.md\ \|\ sha256sum
+4ed33bcaab55d89e255deaeb7783e2d48bc91eeffe9698fae6308f7b3e184275  -
+exit=0
+
+--- Reference checks inherited from producer, not repeated ---
+source=b8bb98de6bac27eaaf7b0cc3fa35d94ed3158fb3
+evidence=5df328d627a3a8a60e5ca6e0fd7a9fc2594d609a:reports/adoption-campaign/M0/MD-002D-verification.txt
+cwd=/tmp/md-002d.AITyaIea/consumer
+command=dotnet build MythicDuel.slnx -m:1
+exit=0
+command=dotnet test MythicDuel.slnx -m:1
+exit=0 (77 POC and 7 V2 tests passed)
+command=dotnet run --project MythicDuel.Sim --no-build -- --mode single --seed 123 --deck-red red-hunter-evolution --deck-iron iron-hyena-aggro --out /tmp/md-002d.AITyaIea/poc/single
+exit=0 (Red win in 24 turns)
+command=dotnet run --project MythicDuel.Sim --no-build -- --mode batch --games 100 --seed 123 --deck-red red-hunter-evolution --deck-iron iron-hyena-aggro --out /tmp/md-002d.AITyaIea/poc/batch
+exit=0 (74 Red wins, 26 Iron wins, zero timeouts)
+
+The candidate desktop suite returned exit 0. The fixture-play and save
+exchange checks are assigned to MD-008.
+
+--- Pinned handoff validator ---
+utc=2026-12-01T17:40:34Z
+cwd=/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002
+command=bun .agents/skills/ruach-handoff/scripts/validate.ts reports/adoption-campaign/M0/MD-002.md --repo .
+{"schema_version":1,"ok":true,"report":"/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002/reports/adoption-campaign/M0/MD-002.md","repo":"/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-002","revisions":[{"path":"/source_baseline","resolved":"b8bb98de6bac27eaaf7b0cc3fa35d94ed3158fb3"},{"path":"/candidate_revision","resolved":"c76483f36f8f6a5c4bcee681d386eb670fdc15e8"},{"path":"/tested_revision","resolved":"c76483f36f8f6a5c4bcee681d386eb670fdc15e8"}],"diagnostics":[]}
+exit=0
