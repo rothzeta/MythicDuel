@@ -1,0 +1,14 @@
+Original run and independent live rejection probe
+parent cwd=/tmp/md-007d.TMgckGzE/work argv=/home/metatron/.dotnet/dotnet /tmp/md-007d.TMgckGzE/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll verify /tmp/md-007d.TMgckGzE/parent-package /tmp/md-007d.TMgckGzE/child-package /tmp/md-007d.TMgckGzE/work /tmp/md-007d.TMgckGzE/saves
+process pid=351 cwd=/tmp/md-007d.TMgckGzE/work package=/tmp/md-007d.TMgckGzE/parent-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.TMgckGzE/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=BD2C03046DE88B824BD48A0C2C44B7E658218BD6104C5FA243BF53AC6573203A target=net10.0
+Both disk boundaries matched uninterrupted control for all three replies.
+parent exit=0 run=/tmp/md-007d.TMgckGzE source=0d957dbde82c41b1fb9782cc1e1a7aee51ea1e14
+pid=83 authoritative=BD2C03046DE88B824BD48A0C2C44B7E658218BD6104C5FA243BF53AC6573203A package=/tmp/md-007d.TMgckGzE/parent-package
+Turn 2 Seat2 S2-C0002 cost=2 Offerings=1 offered=false rejected=CostUnavailable.
+Turn 4 Seat2 S2-C0008 cost=1 Offerings=0 offered=false rejected=CostUnavailable.
+Turn 4 legal Smith cost 2 changed Hand 5 -> 4 and Offerings 2 -> 0.
+Turn 5 legal two-Offering Play changed Hand 5 -> 4 at balance 3 -> 1.
+1056717cc8daeefe8821cfa0c010abe7ea2798c54fdcc5727fd7226d3123338c  /tmp/md-007d.TMgckGzE/trace.txt
+3987652fcb1d685d8b189154e9b8723550e245eb8689d33bc8d7f38ce83256dd  /tmp/md-007d.TMgckGzE/saves/pending.json
+b14a257c6b1e4a0b377906630dfc0c66d3ffc227f1e3cfeb31c22262400d2c59  /tmp/md007d-fix1-probe.XsSgyDwE/original-repro.txt
