@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "mythicduel.probe",
+  "version": "1.0.0",
+  "requires": {},
+  "contracts": {
+    "mythicduel.probe-counter": "1.0.0"
+  },
+  "definitions": [
+    "definitions/counter-bonus.json"
+  ]
+}
