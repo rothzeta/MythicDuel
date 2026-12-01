@@ -179,7 +179,14 @@ CheckAttacks(spent, [], allTargets);
 Reject("Spent budget", spent, Seat1, new("d-12"), shrineAttack, FixtureCombatRejection.NoAssaultsRemaining);
 Console.WriteLine("Declaration controls: wrong, missing, off-Battlefield and broken targets, opposing/exhausted/new attackers and spent budget preserve the input.");
 
-var reversed = Prepare() with { ActiveSeat = Seat2, Decision = new(Seat2, 12) };
+var reversed = Prepare() with { Turn = 5, ActiveSeat = Seat2, Decision = new(Seat2, 12) };
+var seat2Side = reversed.For(Seat2);
+var seat2Being = Being(reversed, a);
+reversed = reversed.WithSeat(reversed.For(Seat1) with { PersonalTurn = 2, MaximumOfferings = 2 })
+    .WithSeat(seat2Side with
+    {
+        Battlefield = seat2Side.Battlefield.Replace(seat2Being, seat2Being with { EnteredOnTurn = 4 }),
+    });
 var seat2Attack = new FixtureAction.DeclareAttack(a, new FixtureAttackTarget.Being(x));
 var seat2Expected = reversed with
 {
