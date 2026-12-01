@@ -1,5 +1,6 @@
 using System.Collections.Immutable;
 using MythicDuel.Engine.FixtureContracts;
+using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
 using Raqia.Runtime.Contracts.Projections;
 using Raqia.Runtime.Projections;
@@ -24,7 +25,7 @@ internal static class FixtureProjection
     {
         var required = position.Decision?.Actor;
         var decision = position.Decision is { } current && required == viewer
-            ? new FixtureDecision(current.Token, FixturePlay.Candidates(setup, position, viewer))
+            ? new FixtureDecision(current.Token, FixtureTurnActions.Candidates(setup, position, viewer))
             : null;
         var pending = position.PendingAttack is { } attack
             ? new FixturePendingAttack(attack.Attacker, attack.Shrine)

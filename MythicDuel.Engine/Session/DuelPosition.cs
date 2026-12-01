@@ -55,6 +55,13 @@ public sealed record DuelPosition(
         _ => throw new ArgumentOutOfRangeException(nameof(seat)),
     };
 
+    public DuelPosition WithSeat(DuelSeat seat) => seat.Seat switch
+    {
+        FixtureSeat.Seat1 => this with { Seats = Seats.SetItem(0, seat) },
+        FixtureSeat.Seat2 => this with { Seats = Seats.SetItem(1, seat) },
+        _ => throw new ArgumentOutOfRangeException(nameof(seat)),
+    };
+
     public static FixtureSeat Opponent(FixtureSeat seat) => seat switch
     {
         FixtureSeat.Seat1 => FixtureSeat.Seat2,

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mythicduel.fixture",
+  "version": "1.0.0",
+  "requires": {},
+  "contracts": {
+    "mythicduel.fixture-setup": "1.0.0"
+  },
+  "definitions": ["duel.json"]
+}

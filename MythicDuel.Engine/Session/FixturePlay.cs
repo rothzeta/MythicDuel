@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 using MythicDuel.Engine.FixtureContracts;
+using MythicDuel.Engine.FixtureTurns;
 using Raqia.Runtime.Contracts;
 using Raqia.Runtime.Contracts.Actions;
 using Raqia.Runtime.Contracts.Commands;
@@ -90,12 +91,10 @@ public sealed class FixturePlay(DuelOwner owner, FixtureSetup setup) : ICommandH
         }
 
         var position = draft.Read(owner);
-        if (position.Decision is not { } decision || command.Actor != ActorFor(decision.Actor))
-            return Reject(WrongActor, "The actor does not own the current decision.");
-        if (decision.Token.Value != payload.Token)
-            return Reject(StaleDecision, "The fixture decision has changed.");
+        if (FixtureTurnRules.CheckDecision(position, command.Actor, payload.Token) is { } rejection)
+            return PreparationResult.Rejected(rejection);
 
-        var side = position.For(decision.Actor);
+        var side = position.For(position.ActiveSeat);
         var card = side.Hand.FirstOrDefault(card => card.Id.Value == payload.Card);
         if (!IsMain(position.Window) || card is null)
             return Reject(IllegalChoice, "The chosen card cannot be played in the current window.");
@@ -108,10 +107,8 @@ public sealed class FixturePlay(DuelOwner owner, FixtureSetup setup) : ICommandH
             Battlefield = side.Battlefield.Add(new(card, position.Turn, 0, false)),
         };
         var fact = new DuelPlayFact(draft.AllocateId(FactIds).Value, side.Seat, card.Id, card.Definition);
-        draft.Propose(owner, position with
+        draft.Propose(owner, FixtureTurnRules.OpenDecision(position.WithSeat(changed), position.Window, side.Seat) with
         {
-            Seats = position.Seats.SetItem((int)side.Seat - 1, changed),
-            Decision = decision with { Version = checked(decision.Version + 1) },
             LastPlay = fact,
         });
         draft.Record(new(FactSchema, FixtureEncoding.Encode(fact)));

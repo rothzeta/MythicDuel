@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using System.Globalization;
 using System.Text.Json;
 using MythicDuel.Engine.FixtureContracts;
+using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Ids;
 using Raqia.Runtime.Contracts;
 
@@ -43,10 +44,8 @@ public sealed record FixtureSetup(ImmutableArray<DuelBeingDefinition> Beings, Du
 
     public CanonicalPayload Encode() => FixtureEncoding.Encode(this);
 
-    // This prepared Main1 position is the initialization seam for MD-004.
-    public DuelPosition CreatePosition() => new(1, FixtureSeat.Seat1, FixtureWindow.Main1,
-        [CreateSeat(FixtureSeat.Seat1), CreateSeat(FixtureSeat.Seat2)],
-        new(FixtureSeat.Seat1, 1), null, null, null);
+    public DuelPosition CreatePosition() =>
+        FixtureTurnRules.Start(CreateSeat(FixtureSeat.Seat1), CreateSeat(FixtureSeat.Seat2));
 
     public static FixtureShrineId ShrineId(FixtureSeat seat, int index) =>
         new(FormattableString.Invariant($"S{(int)seat}-{index}"));
@@ -60,11 +59,9 @@ public sealed record FixtureSetup(ImmutableArray<DuelBeingDefinition> Beings, Du
         var cards = Loadout(seat).Cards.Select((definition, index) =>
             new DuelCard(CardId(seat, index), definition, seat))
             .ToImmutableArray();
-        var turns = seat == FixtureSeat.Seat1 ? 1 : 0;
         ImmutableArray<DuelShrine> shrines = [.. Enumerable.Range(1, ShrineCount)
             .Select(index => new DuelShrine(ShrineId(seat, index), 0))];
-        return new(seat, turns, turns, turns, 0,
-            [.. cards.Skip(HandLimit)], [.. cards.Take(HandLimit)], [], [], [], shrines);
+        return new(seat, 0, 0, 0, 0, cards, [], [], [], [], shrines);
     }
 
     private void Check()

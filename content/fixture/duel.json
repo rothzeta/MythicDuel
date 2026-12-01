@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "kind": "mythicduel.fixture-setup",
+  "id": "duel",
+  "setup": {
+    "beings": [
+      { "id": { "value": "fixture.lookout" }, "name": "Fixture Lookout", "attack": 2, "vitality": 1, "offeringCost": 1 },
+      { "id": { "value": "fixture.raider" }, "name": "Fixture Raider", "attack": 3, "vitality": 2, "offeringCost": 1 },
+      { "id": { "value": "fixture.warden" }, "name": "Fixture Warden", "attack": 1, "vitality": 4, "offeringCost": 2 },
+      { "id": { "value": "fixture.smith" }, "name": "Fixture Smith", "attack": 2, "vitality": 3, "offeringCost": 2 }
+    ],
+    "seat1": {
+      "faction": { "value": "fixture" },
+      "deck": { "value": "fixture-mirror" },
+      "cards": [
+        { "value": "fixture.raider" },
+        { "value": "fixture.warden" },
+        { "value": "fixture.lookout" },
+        { "value": "fixture.smith" },
+        { "value": "fixture.lookout" },
+        { "value": "fixture.warden" },
+        { "value": "fixture.raider" },
+        { "value": "fixture.lookout" },
+        { "value": "fixture.smith" },
+        { "value": "fixture.raider" },
+        { "value": "fixture.warden" },
+        { "value": "fixture.smith" }
+      ]
+    },
+    "seat2": {
+      "faction": { "value": "fixture" },
+      "deck": { "value": "fixture-mirror" },
+      "cards": [
+        { "value": "fixture.raider" },
+        { "value": "fixture.warden" },
+        { "value": "fixture.lookout" },
+        { "value": "fixture.smith" },
+        { "value": "fixture.lookout" },
+        { "value": "fixture.warden" },
+        { "value": "fixture.raider" },
+        { "value": "fixture.lookout" },
+        { "value": "fixture.smith" },
+        { "value": "fixture.raider" },
+        { "value": "fixture.warden" },
+        { "value": "fixture.smith" }
+      ]
+    }
+  }
+}

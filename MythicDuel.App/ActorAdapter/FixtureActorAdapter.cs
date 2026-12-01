@@ -1,4 +1,5 @@
 using MythicDuel.Engine.FixtureContracts;
+using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
 using Raqia.Runtime.Contracts;
 using Raqia.Runtime.Contracts.Commands;
@@ -29,7 +30,7 @@ internal sealed class FixtureActorAdapter(
         if (IsClosed)
             return new FixtureCommandFeedback.Rejected(submission.Key, FixtureRejection.SessionClosed);
 
-        return FixturePlay.TryEncode(submission, out var request)
+        return FixturePlay.TryEncode(submission, out var request) || FixtureTurnActions.TryEncode(submission, out request)
             ? Translate(commands.Submit(request))
             : new FixtureCommandFeedback.Rejected(submission.Key, FixtureRejection.InvalidSubmission);
     }

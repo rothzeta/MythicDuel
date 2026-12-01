@@ -47,6 +47,10 @@ public sealed class FixtureSessionHost : IFixtureHost, IDisposable
     public FixtureStepResult Step(int workLimit)
     {
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(workLimit);
+        if (seat1.Refresh().Window == FixtureWindow.Terminal)
+            return FixtureStepResult.DuelComplete;
+
+        // A complete Foundation step reaches the next stable decision in this fixture.
         var result = session.Control.Advance();
         if (!result.Accepted)
             throw new InvalidOperationException(result.Refusal?.Detail ?? "Fixture step failed.");

@@ -1,4 +1,5 @@
 using MythicDuel.Engine.FixtureContracts;
+using MythicDuel.Engine.FixtureTurns;
 using Raqia.Kernel;
 using Raqia.Runtime.Contracts;
 using Raqia.Runtime.Contracts.Operations;
@@ -54,9 +55,9 @@ public sealed class DuelOwner(FixtureSetup setup) : IStateOwner<DuelPosition>
             state.Seats[0]?.Seat != FixtureSeat.Seat1 || state.Seats[1]?.Seat != FixtureSeat.Seat2)
             return "Expected a valid turn and the two ordered duel seats.";
 
-        if (state.Seats.Any(seat => !ValidSeat(seat, state.Turn)) ||
-            (long)state.Seats[0].PersonalTurn + state.Seats[1].PersonalTurn != state.Turn ||
-            state.For(state.ActiveSeat).PersonalTurn == 0)
+        if (state.ActiveSeat != FixtureTurnRules.SeatForTurn(state.Turn) ||
+            state.Seats.Any(seat => !ValidSeat(seat, state.Turn) ||
+                seat.PersonalTurn != FixtureTurnRules.PersonalTurnsThrough(state.Turn, seat.Seat)))
             return "Invalid resources, zones or personal turn.";
 
         var cards = state.Seats.SelectMany(seat => seat.Deck.Concat(seat.Hand)

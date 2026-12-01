@@ -5,6 +5,7 @@ using System.Text.Json;
 using MythicDuel.App.ActorAdapter;
 using MythicDuel.App.FixtureHostContract;
 using MythicDuel.Engine.FixtureContracts;
+using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
 using Raqia.Kernel;
 using Raqia.Runtime.Commands;
@@ -104,8 +105,17 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
             ? new SessionOperations(options!.Seed, [OwnerState.Register(owner, owner.CreatePosition())], random)
             : RestoreOperations(owner, checkpoint, random);
         var completedStep = checkpoint?.Execution.Step ?? default;
+        var decisionBoundary = operations.Revision;
+        var handlers = FixtureTurnActions.Handlers(owner).Add(new FixturePlay(owner, Setup))
+            .Select(handler => new PublishedDecisionHandler(handler, () => decisionBoundary));
         var services = new SessionServices(
-            (stage, step) => { if (stage == StepStage.StableBoundary) completedStep = step; },
+            (stage, step) =>
+            {
+                if (stage == StepStage.CommandBatch)
+                    decisionBoundary = operations.Revision;
+                if (stage == StepStage.StableBoundary)
+                    completedStep = step;
+            },
             (_, _) => throw new InvalidOperationException("The fixture has no scheduled domain system."),
             () =>
             {
@@ -116,16 +126,24 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
             },
             (_, _) => throw new InvalidOperationException("The fixture command provider is required."),
             _ => throw new InvalidOperationException("The fixture projection provider is required."),
-            actor => new PlayCatalog(actor, () => owner.Decode(operations.Capture().Owners.Single().Data), Setup))
+            actor => new FixtureCatalog(actor, CurrentPosition, Setup))
         {
             Operations = operations,
-            Commands = new([new FixturePlay(owner, Setup)], (_, reason) => reason,
-                (actor, issuer, _) => IsFixtureBinding(actor, issuer)
-                    ? null
-                    : new("duel.invalid-issuer", "The command issuer does not match the fixture seat.")),
+            Commands = new(handlers, (_, reason) => reason, ValidateAdmission),
             Projection = FixtureProjection.Create(owner, Setup),
         };
         return new(services, []);
+
+        DuelPosition CurrentPosition() => DuelPositionCodec.Decode(operations.Capture().Owners.Single().Data);
+
+        Reason? ValidateAdmission(ActorId actor, IssuerId issuer, CommandRequest _)
+        {
+            if (!IsFixtureBinding(actor, issuer))
+                return new("duel.invalid-issuer", "The command issuer does not match the fixture seat.");
+            return CurrentPosition().Window == FixtureWindow.Terminal
+                ? new(FixturePlay.IllegalChoice, "The fixture duel is complete.")
+                : null;
+        }
     }
 
     private static SessionOperations RestoreOperations(DuelOwner owner, Checkpoint checkpoint, Pcg32RandomProvider random)
@@ -172,6 +190,9 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
             DuelPositionCodec.Schema.Value,
             FixturePlay.ActionId.Value,
             FormattableString.Invariant($"action-v{FixturePlay.PayloadVersion}"),
+            FixtureTurnActions.AdvanceId.Value,
+            FixtureTurnActions.RetainId.Value,
+            FormattableString.Invariant($"turn-actions-v{FixtureTurnActions.PayloadVersion}"),
             FixtureProjection.Key.Id.Value,
             FormattableString.Invariant($"projection-v{FixtureProjection.Key.SchemaVersion}"),
             new Pcg32RandomProvider().Algorithm.ToString(),
@@ -184,19 +205,27 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
     private static string NormalizeDirectory(string directory) =>
         Path.TrimEndingDirectorySeparator(Path.GetFullPath(directory));
 
-    private sealed class PlayCatalog(ActorId actor, Func<DuelPosition> position, FixtureSetup setup) : IActionCatalog
+    private sealed class FixtureCatalog(ActorId actor, Func<DuelPosition> position, FixtureSetup setup) : IActionCatalog
     {
         public ActorId Actor => actor;
 
-        public ImmutableArray<ActionDescriptor> Actions => [FixturePlay.Descriptor];
+        public ImmutableArray<ActionDescriptor> Actions => FixtureTurnActions.Descriptors;
 
         public ActionAvailability? Evaluate(ActionId action)
         {
-            if (action != FixturePlay.ActionId)
+            if (!Actions.Any(descriptor => descriptor.Id == action))
                 return null;
 
             var seat = actor == FixturePlay.ActorFor(FixtureSeat.Seat1) ? FixtureSeat.Seat1 : FixtureSeat.Seat2;
-            return new(action, !FixturePlay.Candidates(setup, position(), seat).IsEmpty, []);
+            var candidates = FixtureTurnActions.Candidates(setup, position(), seat);
+            var available = candidates.Any(candidate => candidate.Action switch
+            {
+                FixtureAction.Play => action == FixturePlay.ActionId,
+                FixtureAction.Advance => action == FixtureTurnActions.AdvanceId,
+                FixtureAction.RetainOne or FixtureAction.RetainNone => action == FixtureTurnActions.RetainId,
+                _ => false,
+            });
+            return new(action, available, []);
         }
     }
 }

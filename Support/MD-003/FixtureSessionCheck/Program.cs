@@ -35,7 +35,8 @@ internal static class Program
                 new(new FixtureAction.Play(new("S1-C0001")), new(1, 0, 0)),
                 new(new FixtureAction.Play(new("S1-C0003")), default),
                 new(new FixtureAction.Play(new("S1-C0005")), default),
-            ]), "Expected the complete ordered list of affordable Plays.");
+                new(new FixtureAction.Advance(), default),
+            ]), "Expected the ordered affordable Plays followed by Advance.");
         Require(seat2.Refresh() is { Viewer: Second, RequiredActor: First, Decision: null } defender &&
             heldView.Hand.All(card => card.Id.Value.StartsWith("S1-", StringComparison.Ordinal)) &&
             defender.Hand.All(card => card.Id.Value.StartsWith("S2-", StringComparison.Ordinal)) &&
