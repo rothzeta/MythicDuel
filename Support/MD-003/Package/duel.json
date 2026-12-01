@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "mythicduel.fixture-setup",
+  "id": "duel",
+  "setup": {
+    "beings": [
+      { "id": { "value": "hunter" }, "name": "Hunter", "attack": 2, "vitality": 1, "offeringCost": 1 },
+      { "id": { "value": "guardian" }, "name": "Guardian", "attack": 1, "vitality": 4, "offeringCost": 2 },
+      { "id": { "value": "scout" }, "name": "Scout", "attack": 1, "vitality": 1, "offeringCost": 0 }
+    ],
+    "seat1": {
+      "faction": { "value": "fixture" },
+      "deck": { "value": "check" },
+      "cards": [
+        { "value": "hunter" },
+        { "value": "guardian" },
+        { "value": "scout" },
+        { "value": "guardian" },
+        { "value": "scout" },
+        { "value": "scout" },
+        { "value": "hunter" }
+      ]
+    },
+    "seat2": {
+      "faction": { "value": "fixture" },
+      "deck": { "value": "check" },
+      "cards": [
+        { "value": "hunter" },
+        { "value": "guardian" },
+        { "value": "scout" },
+        { "value": "guardian" },
+        { "value": "scout" },
+        { "value": "scout" },
+        { "value": "hunter" }
+      ]
+    }
+  }
+}
