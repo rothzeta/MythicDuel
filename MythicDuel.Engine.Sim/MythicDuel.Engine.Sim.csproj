@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
+    <ProjectReference Include="..\MythicDuel.App\MythicDuel.App.csproj" />
     <ProjectReference Include="..\MythicDuel.Engine\MythicDuel.Engine.csproj" />
   </ItemGroup>
 

@@ -51,6 +51,12 @@ class Program
 {
     static void Main(string[] args)
     {
+        if (args is ["--mode", "fixture", ..])
+        {
+            Environment.ExitCode = LiveFixture.FixtureConsole.RunAsync(args[2..]).GetAwaiter().GetResult();
+            return;
+        }
+
         var options = new SimulationOptions();
         var isBatch = false;
         var outDir = "reports_v2";
