@@ -1,0 +1,24 @@
+  Determining projects to restore...
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/Support/MD-007D/FixtureDefenseCheck.csproj (in 156 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/Support/MD-006T/MD-006T.csproj (in 157 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/vendor/raqia/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 146 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/vendor/raqia/src/Raqia.Runtime/Raqia.Runtime.csproj (in 158 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/MythicDuel.Engine/MythicDuel.Engine.csproj (in 159 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/MythicDuel.App/MythicDuel.App.csproj (in 157 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/vendor/raqia/src/Raqia.Kernel/Raqia.Kernel.csproj (in 11 ms).
+  Raqia.Kernel -> /tmp/md-007d.hI5XjQ3g/build/bin/Raqia.Kernel/debug/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/md-007d.hI5XjQ3g/build/bin/Raqia.Runtime.Contracts/debug/Raqia.Runtime.Contracts.dll
+/opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/MythicDuel.Engine/MythicDuel.Engine.csproj]
+  MythicDuel.Engine -> /tmp/md-007d.hI5XjQ3g/build/bin/MythicDuel.Engine/debug/MythicDuel.Engine.dll
+  Raqia.Runtime -> /tmp/md-007d.hI5XjQ3g/build/bin/Raqia.Runtime/debug/Raqia.Runtime.dll
+  MythicDuel.App -> /tmp/md-007d.hI5XjQ3g/build/bin/MythicDuel.App/debug/MythicDuel.App.dll
+  MD-006T -> /tmp/md-007d.hI5XjQ3g/build/bin/MD-006T/debug/MD-006T.dll
+  FixtureDefenseCheck -> /tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+
+Build succeeded.
+
+/opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/opt/dev/MythicDuel-worktrees/mythicduel-m1-md-007d/MythicDuel.Engine/MythicDuel.Engine.csproj]
+    1 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:24.35

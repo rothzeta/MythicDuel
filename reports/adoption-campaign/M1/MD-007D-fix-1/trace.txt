@@ -1,0 +1,1408 @@
+parent cwd=/tmp/md-007d.hI5XjQ3g/work argv=/home/metatron/.dotnet/dotnet /tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll verify /tmp/md-007d.hI5XjQ3g/parent-package /tmp/md-007d.hI5XjQ3g/child-package /tmp/md-007d.hI5XjQ3g/work /tmp/md-007d.hI5XjQ3g/saves
+process pid=354 cwd=/tmp/md-007d.hI5XjQ3g/work package=/tmp/md-007d.hI5XjQ3g/parent-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+control block-a
+live history seed=123; physical cards=24
+seat1 mythicduel.seat1/command-1 mythicduel.fixture-play {"token":"d-1","card":"S1-C0001"} Queued->Committed seq=1 rev=1 queued=667833a68b8fc3f1febf6b6dafd3c84e3bc9b21bb5fa5bc52ddd7f8f06def2bf terminal=70332cdf1af825405a3c26236e489bbd00a20d19bede11801650717ae4842b1c
+paid turn=1 seat=Seat1 card=S1-C0001/fixture.raider cost=1 offerings=1->0 hand=5->4
+seat1 mythicduel.seat1/command-2 mythicduel.fixture-advance {"token":"d-2"} Queued->Committed seq=2 rev=2 queued=9c8f3809e6aa146a96c545fae4336d086cf302a5997c84643c997a686e57be95 terminal=230c9fa199f7ba6b0454ade1b38fb934684b51c35a678adbbed661c1bbe8ee7c
+seat1 mythicduel.seat1/command-3 mythicduel.fixture-advance {"token":"d-3"} Queued->Committed seq=3 rev=3 queued=8c1d89c4f64ab2e18b362a5e1211b43807538c3f4a9e6f8433b0ecf66db60502 terminal=7db4ebe5029ee575bd893f15cbd58660fa24e00132e3ba1b2084301e9482dbf3
+seat1 mythicduel.seat1/command-4 mythicduel.fixture-advance {"token":"d-4"} Queued->Committed seq=4 rev=4 queued=9f02f2b13273b13a0f3d90c527435f5acdc3df2d21abd8d13f4bb64f8043ed5e terminal=195112bceea56ce75a1f4ad049450ba71d3b87f52873cd06f69fdf564896dd53
+turn 1 before Retain Seat1 offerings=0/1 hand=[S1-C0002,S1-C0003,S1-C0004,S1-C0005] deck=[S1-C0006,S1-C0007,S1-C0008,S1-C0009,S1-C0010,S1-C0011,S1-C0012] discard=[] battlefield=[S1-C0001@1:exhausted]
+seat1 mythicduel.seat1/command-5 mythicduel.fixture-retain {"token":"d-5","card":"S1-C0003"} Queued->Committed seq=5 rev=5 queued=a4aa0757c013581c179565846f7e2271d8c7710b5a88e57689ec66ec9e7b5bcd terminal=4b7a7d64d361e7f1e6e4092a01a6baf2fc39212de57efb879d1bccc4c921806d
+seat2 mythicduel.seat2/command-1 mythicduel.fixture-advance {"token":"d-6"} Queued->Committed seq=6 rev=6 queued=d3f6345ffc7c0b4ee226731193104bb5adf47f074c4cc02ab0cc9751cad1f098 terminal=9c7548a8765c9709dbc240adac876f8bba93bfa1998362dddbd930cb56d5d07e
+seat2 mythicduel.seat2/command-2 mythicduel.fixture-advance {"token":"d-7"} Queued->Committed seq=7 rev=7 queued=2a034121670310c1a0f4b71a1b5824f9c738bd0c914996cc2c068a9b3fcdaa35 terminal=84f4330232d7963d25866afde77edda5b0e301d2da9def4219ef95348803fa10
+seat2 mythicduel.seat2/command-3 mythicduel.fixture-advance {"token":"d-8"} Queued->Committed seq=8 rev=8 queued=55e5baf52970485b691d5580cefc8fbc6e631e5d460eb51f9c23731ea996d92b terminal=4b11c4f7180a7491f4813501475c79c907c282142188cdc65264ff716eb69036
+turn 2 before Retain Seat2 offerings=1/1 hand=[S2-C0001,S2-C0002,S2-C0003,S2-C0004,S2-C0005] deck=[S2-C0006,S2-C0007,S2-C0008,S2-C0009,S2-C0010,S2-C0011,S2-C0012] discard=[] battlefield=[]
+seat2 mythicduel.seat2/command-4 mythicduel.fixture-retain {"token":"d-9","card":"S2-C0002"} Queued->Committed seq=9 rev=9 queued=4c303b690096b1310d7d4d48595f6fc3cb3c3dd762f66115c4e8275281dc19d7 terminal=163e64ba3f9b69267e375c6ebc51aec89cd88d7b60fe5fd68b98118760729b7b
+seat1 mythicduel.seat1/command-6 mythicduel.fixture-play {"token":"d-10","card":"S1-C0003"} Queued->Committed seq=10 rev=10 queued=a606b1a4dbb1d94b002c239acfa7a1e43e35734c51d04ea17c42d5be376d0e35 terminal=25538eab3cdd003e262ee43892491838dbe36f9174a4aeb872a3d609c34b527c
+paid turn=3 seat=Seat1 card=S1-C0003/fixture.lookout cost=1 offerings=2->1 hand=5->4
+seat1 mythicduel.seat1/command-7 mythicduel.fixture-advance {"token":"d-11"} Queued->Committed seq=11 rev=11 queued=9b9e6a7fffc8a8277b26f2d2932dc0ffbb486a0b00e1ab98d009419abbbe550d terminal=63d7bbd493c803c2e00d5e4164d93f71a3ab3c399d4c39328615e1ba09b7ac45
+seat1 mythicduel.seat1/command-8 mythicduel.fixture-advance {"token":"d-12"} Queued->Committed seq=12 rev=12 queued=ad28410d5429c1034c48ca790a7306335cbb4b5634b506abd2283dda9f5c316e terminal=4850bc1eb8f4b5b222b264d30092db2bc08da9b24690a702677c16c8f7568041
+seat1 mythicduel.seat1/command-9 mythicduel.fixture-advance {"token":"d-13"} Queued->Committed seq=13 rev=13 queued=4cc16d9538bdd2153695330fcc068c8d6b292be4cb7f981459a708b2e8cf237a terminal=b865f1d7e94efa980a6cd247bc3e4dec2f5a40fe2bc706ae1cf095ffe2f52647
+turn 3 before Retain Seat1 offerings=1/2 hand=[S1-C0006,S1-C0007,S1-C0008,S1-C0009] deck=[S1-C0010,S1-C0011,S1-C0012] discard=[S1-C0002,S1-C0004,S1-C0005] battlefield=[S1-C0001@1:ready,S1-C0003@3:exhausted]
+seat1 mythicduel.seat1/command-10 mythicduel.fixture-retain {"token":"d-14","card":"S1-C0007"} Queued->Committed seq=14 rev=14 queued=b852061f84c89f0b207e9a329832e52a9ceedbd4bb4be4d1c00e90c8eacfc3e7 terminal=304d278cb203bc459b757bd7c7330ab8038b000d2d03a44c3b5da5c0611669a7
+seat2 mythicduel.seat2/command-5 mythicduel.fixture-play {"token":"d-15","card":"S2-C0002"} Queued->Committed seq=15 rev=15 queued=a0702495bc6aead7665633d536f283662af4243bbc6b8ab28308846f09f4ae80 terminal=63b02cb582a78380fa66ec039d93f42e2caccd69a950f75ead5db2c9e885fbd3
+paid turn=4 seat=Seat2 card=S2-C0002/fixture.warden cost=2 offerings=2->0 hand=5->4
+seat2 mythicduel.seat2/command-6 mythicduel.fixture-advance {"token":"d-16"} Queued->Committed seq=16 rev=16 queued=a1739ad5a950097bb83d6d6b3fe59acf022d2fe8e7ad71790005cd96a7c958a3 terminal=ae862f74271ed7f7f253f8ebea28eef4343c4bfe7d2944cd80c767f51f7b1961
+seat2 mythicduel.seat2/command-7 mythicduel.fixture-advance {"token":"d-17"} Queued->Committed seq=17 rev=17 queued=6e6418c3ada3bca738fba6d0bf6f647a60064052b41f38bbd6d1f28c5974a362 terminal=e181d1990f529fd21dc8b31d978fc8fdd6ee636c7945eead2b14155d202b6ba9
+seat2 mythicduel.seat2/command-8 mythicduel.fixture-advance {"token":"d-18"} Queued->Committed seq=18 rev=18 queued=18ffb4dfec0ccca510f1104956ca3676fa0a6fce9465f7f6592d80c116a917d2 terminal=76c81865b5ce17efd82bb092b9a29977c34ed02a974b152bd587df894ce9df8c
+turn 4 before Retain Seat2 offerings=0/2 hand=[S2-C0006,S2-C0007,S2-C0008,S2-C0009] deck=[S2-C0010,S2-C0011,S2-C0012] discard=[S2-C0001,S2-C0003,S2-C0004,S2-C0005] battlefield=[S2-C0002@4:exhausted]
+seat2 mythicduel.seat2/command-9 mythicduel.fixture-retain {"token":"d-19","card":"S2-C0009"} Queued->Committed seq=19 rev=19 queued=b79037d1a2ad5fe82c16decbf452c435d228e98a65ea1653e5589c9adf53a9e9 terminal=94f774b38be0dcfbb2d056ce173ce631b6bc76b86aae049a27355f66ab606ca0
+seat2 mythicduel.seat2/command-10 mythicduel.fixture-play {"token":"d-20","card":"S2-C0009"} Queued->Committed seq=20 rev=20 queued=7b93c2281f4312c19ec18080a6983d4c824c6a4afda632cf85518ce133d2c632 terminal=a33524a313634cf1981a6ccdaa8e1778aed8cb5e8945783328c5dd95c4373190
+paid turn=5 seat=Seat2 card=S2-C0009/fixture.smith cost=2 offerings=3->1 hand=5->4
+seat2 mythicduel.seat2/command-11 mythicduel.fixture-advance {"token":"d-21"} Queued->Committed seq=21 rev=21 queued=1d88cd4b120a9429e498abb7be72dd44b0eb0e2d334929eafaedb127db7f355c terminal=31192af25c255d7cb5b3c5c7c846576033a9123a7a78780c7965c4ab256a3408
+seat2 mythicduel.seat2/command-12 mythicduel.fixture-advance {"token":"d-22"} Queued->Committed seq=22 rev=22 queued=99c05574f11383b78f18792f4ecadc28b8834f67da60149d4cd562c16e28fde6 terminal=f38e04decc2f1210018b1cad58302dd3fca6b41b1721f864be11b11a91284293
+seat2 mythicduel.seat2/command-13 mythicduel.fixture-advance {"token":"d-23"} Queued->Committed seq=23 rev=23 queued=c39a0b9cb09ffebc3368bdc68f65e5a9f9738a1baeb074e099d147731e151728 terminal=d9ba39c2ae1b9327c0784716470996fced8879cb076540703c770af8f476f4de
+turn 5 before Retain Seat2 offerings=1/3 hand=[S2-C0010,S2-C0011,S2-C0012,S2-C0007] deck=[S2-C0006,S2-C0005,S2-C0003,S2-C0001,S2-C0008,S2-C0004] discard=[] battlefield=[S2-C0002@4:ready,S2-C0009@5:exhausted]
+seat2 mythicduel.seat2/command-14 mythicduel.fixture-retain {"token":"d-24","card":"S2-C0010"} Queued->Committed seq=24 rev=24 queued=06527a22a0024a4d2d8c0c149cdd12ae30da8f4ecf2f69036bbda3ac7beeef6c terminal=56824788bd14c6f733ef50a09469f8ee910dcdd6ced7976626f05b7db4ddfe4c
+seat1 mythicduel.seat1/command-11 mythicduel.fixture-advance {"token":"d-25"} Queued->Committed seq=25 rev=25 queued=82901b4d62f4cc53cba8130017621329cb99f303bf9d4d50ed013bceb729f349 terminal=4eec4b47caee8a267d34b1883c741fce11aa457cbc2bf1a5bd0f73e135ba10e1
+seat1 mythicduel.seat1/command-12 mythicduel.fixture-advance {"token":"d-26"} Queued->Committed seq=26 rev=26 queued=233f6701bd470e93fc5ca1f253db2b73c59cb20075902083f50cbf2154d58086 terminal=60d3556db21aaf805f872c75965c5f2081c25826083eddf5a91520ee8fec3fa4
+seat1 mythicduel.seat1/command-13 mythicduel.fixture-advance {"token":"d-27"} Queued->Committed seq=27 rev=27 queued=e0ebfa41893a36726e5f6d6177b1947a72b0fe71d3ac94de5dafcda10ce91c41 terminal=58a0b95f0cfed4f275798dca6dd2bbdfe24cdc4e8579db20bbeaec924fcaf588
+turn 6 before Retain Seat1 offerings=3/3 hand=[S1-C0007,S1-C0010,S1-C0011,S1-C0012,S1-C0008] deck=[S1-C0002,S1-C0009,S1-C0005,S1-C0004,S1-C0006] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-14 mythicduel.fixture-retain {"token":"d-28","card":"S1-C0007"} Queued->Committed seq=28 rev=28 queued=eba013bd85e16bd149de380f33d7f7c4f1e9ac2e548bb61d441ec35979734f06 terminal=fc59ddd3da495e42c8e6b4619e485fc8725d5497b19eb76be31f920785d868a1
+seat2 mythicduel.seat2/command-15 mythicduel.fixture-play {"token":"d-29","card":"S2-C0005"} Queued->Committed seq=29 rev=29 queued=b8ab5731165eeb42979ec3969d06922afa4bb2831bdcee8697c4a0aac155c819 terminal=d229cf82b09f27a37e851e0f6f18282ec36279a850d9282eab64b636c4817891
+paid turn=7 seat=Seat2 card=S2-C0005/fixture.lookout cost=1 offerings=4->3 hand=5->4
+seat2 mythicduel.seat2/command-16 mythicduel.fixture-advance {"token":"d-30"} Queued->Committed seq=30 rev=30 queued=4ca34c70de577f7df1e81259b8e838de23ee2dd16d27d1ee02cac6a8e69b6d50 terminal=738082f546cd5b9a75f1aac4769034027f1d4297580975fb6166f68d3b453785
+seat2 mythicduel.seat2/command-17 mythicduel.fixture-advance {"token":"d-31"} Queued->Committed seq=31 rev=31 queued=f6a560afae620d2fc26dec79fc31fa8feea6b7dfa12374bcaac017640cb29299 terminal=c6cdd5fad8d3b0542ab94f511a9affa31ac271a66792a88bf0a02997a2721a8e
+seat2 mythicduel.seat2/command-18 mythicduel.fixture-advance {"token":"d-32"} Queued->Committed seq=32 rev=32 queued=d3282589637544f326377b23b03ea611a505e760a7e6b5fef802008e68a05f23 terminal=919df3d9f289b9d825adbe4a7c9ec73ab4424db9bd819127aed452d6bc624c9b
+turn 7 before Retain Seat2 offerings=3/4 hand=[S2-C0010,S2-C0006,S2-C0003,S2-C0001] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat2 mythicduel.seat2/command-19 mythicduel.fixture-retain {"token":"d-33","card":"S2-C0010"} Queued->Committed seq=33 rev=33 queued=c38502e06cc19693429ccde05f6e37d459daa9da6e7bf8191903d4bcdefc9440 terminal=4eea4e8a2c17133e38e471f1688d4ff67b1d46f475ba957f3fadfd156268a1fc
+seat1 mythicduel.seat1/command-15 mythicduel.fixture-advance {"token":"d-34"} Queued->Committed seq=34 rev=34 queued=5f2db15fd09df341d9bd7f0b7c55e65ef24e6f4b037735d65a495e1c8c12f3c2 terminal=47c2342451aa53673456e9a478a2b8b4ae2c31451a6d897401e222ddbc80bd7a
+seat1 mythicduel.seat1/command-16 mythicduel.fixture-advance {"token":"d-35"} Queued->Committed seq=35 rev=35 queued=04e3366464d1face16a481cd17a04ab83966a11183491ba15f8f79c264d938be terminal=5385271b1dc6e4fe6403152cd6e3981ab05e83fabc677ca5673cbf16a9748d72
+seat1 mythicduel.seat1/command-17 mythicduel.fixture-advance {"token":"d-36"} Queued->Committed seq=36 rev=36 queued=fd61a33867da6c31e6599a1241801ebd3f702b65020b4ad202a832b2c07ca006 terminal=efed612ba277227d80fbbfd7c4c31a41b9ccdaf70fca28ca465138b7985cb2dd
+turn 8 before Retain Seat1 offerings=4/4 hand=[S1-C0007,S1-C0002,S1-C0009,S1-C0005,S1-C0004] deck=[S1-C0006] discard=[S1-C0010,S1-C0011,S1-C0012,S1-C0008] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-18 mythicduel.fixture-retain {"token":"d-37","card":"S1-C0007"} Queued->Committed seq=37 rev=37 queued=be7abcd71b0a71aa9398ee4b4915aae3643fbfc2521e1fb5cb4e4c3c675f93eb terminal=3c9ed014658e372a830f1bfbfc18f05d28f8f3d8f15925e9c67ebaa47547e0c9
+seat1 mythicduel.seat1/command-19 mythicduel.fixture-advance {"token":"d-38"} Queued->Committed seq=38 rev=38 queued=f808e1989163041559205f5d6eefbb717bab686d8cd458a9d6452bb8586f5501 terminal=74d610a2e2c8f9a7e7bc02b15f1aae07f430b337cd5e2a10f518ae1890b4ee36
+before declaration Seat1 offerings=5/5 hand=[S1-C0007,S1-C0006,S1-C0010,S1-C0009,S1-C0002] deck=[S1-C0004,S1-C0008,S1-C0005,S1-C0012,S1-C0011] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+before declaration Seat2 offerings=3/4 hand=[S2-C0010] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007,S2-C0006,S2-C0003,S2-C0001] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat1 mythicduel.seat1/command-20 mythicduel.fixture-attack {"token":"d-39","attacker":"S1-C0001","target":{"kind":"shrine","id":{"value":"S2-1"}}} Queued->Committed seq=39 rev=39 queued=60d357e10ac8e41f4fc581616a4abf095c97e7fa95019e7c55f9271113628811 terminal=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending.json step=39 revision=39 queued=0 bytes=19054 save=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+block-a-queued.json step=39 revision=39 queued=1 bytes=19693 save=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+idle admitted defense step=39 revision=39 queued=1 bytes=19693 save=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0002"} Queued->Committed seq=40 rev=40 queued=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 terminal=b076d6e519d991a3ef4471342836448027403d4a6058a935a2261d72e96098a9
+resolved defense step=40 revision=40 queued=0 bytes=19649 save=b076d6e519d991a3ef4471342836448027403d4a6058a935a2261d72e96098a9 owner=97a2de96e5372fe3f3ccd98c91363d1a4f4b3e9fad63d0140315c988ab290a45 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=6170e9443a8ead935c130a64e27bae37705de306b8fac4debf6428de0d4e7278 terminal=e61213424039dc5749d0dfb1ef8226ccc1c705afd62bc8f4494a62331df83a37
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=b5a04464a5a665f9bad438ce38114f2e24c0de3ab80ece0f257671060b581db8 terminal=112bbb65e4c79af121e92fe44ba764d49df2b5418ba518647ff4df068bd9cf02
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=fe6775a11552ecb0aeb5385f8b60588b6b1a1bbabda9d730fb5b60cde6b99b61 terminal=f0043d95c41bf31cfead07bf53ffd704aaa7a2523f9b1f76f6476fd4454deb25
+recycled Discard step=43 revision=43 queued=0 bytes=20452 save=f0043d95c41bf31cfead07bf53ffd704aaa7a2523f9b1f76f6476fd4454deb25 owner=971624f69ea1617f57080c04d286d5a5031c69ec918ae930b23831fb74be6057 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0001] deck=[S2-C0012,S2-C0011,S2-C0006,S2-C0007]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=bde2a783912e4756343ca73ec3b0965c32531a98a8743ed487ad566078977840 terminal=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d
+next defender command step=44 revision=44 queued=0 bytes=21012 save=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d owner=1700f846915b19266e7841212c468c304be962848ef2599c8c1faf08236508e5 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+block-a-future.json step=44 revision=44 queued=0 bytes=21012 save=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d owner=1700f846915b19266e7841212c468c304be962848ef2599c8c1faf08236508e5 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child cwd=/tmp/md-007d.hI5XjQ3g/work/block-a-pending argv=["/home/metatron/.dotnet/dotnet","/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll","resume","pending","block-a","/tmp/md-007d.hI5XjQ3g/child-package","/tmp/md-007d.hI5XjQ3g/saves/pending.json","/tmp/md-007d.hI5XjQ3g/saves/block-a-pending-resumed.json"]
+process pid=363 cwd=/tmp/md-007d.hI5XjQ3g/work/block-a-pending package=/tmp/md-007d.hI5XjQ3g/child-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+restored step=39 revision=39 queued=0 bytes=19054 save=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+idle admitted defense step=39 revision=39 queued=1 bytes=19693 save=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0002"} Queued->Committed seq=40 rev=40 queued=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 terminal=b076d6e519d991a3ef4471342836448027403d4a6058a935a2261d72e96098a9
+resolved defense step=40 revision=40 queued=0 bytes=19649 save=b076d6e519d991a3ef4471342836448027403d4a6058a935a2261d72e96098a9 owner=97a2de96e5372fe3f3ccd98c91363d1a4f4b3e9fad63d0140315c988ab290a45 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=6170e9443a8ead935c130a64e27bae37705de306b8fac4debf6428de0d4e7278 terminal=e61213424039dc5749d0dfb1ef8226ccc1c705afd62bc8f4494a62331df83a37
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=b5a04464a5a665f9bad438ce38114f2e24c0de3ab80ece0f257671060b581db8 terminal=112bbb65e4c79af121e92fe44ba764d49df2b5418ba518647ff4df068bd9cf02
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=fe6775a11552ecb0aeb5385f8b60588b6b1a1bbabda9d730fb5b60cde6b99b61 terminal=f0043d95c41bf31cfead07bf53ffd704aaa7a2523f9b1f76f6476fd4454deb25
+recycled Discard step=43 revision=43 queued=0 bytes=20452 save=f0043d95c41bf31cfead07bf53ffd704aaa7a2523f9b1f76f6476fd4454deb25 owner=971624f69ea1617f57080c04d286d5a5031c69ec918ae930b23831fb74be6057 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0001] deck=[S2-C0012,S2-C0011,S2-C0006,S2-C0007]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=bde2a783912e4756343ca73ec3b0965c32531a98a8743ed487ad566078977840 terminal=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d
+next defender command step=44 revision=44 queued=0 bytes=21012 save=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d owner=1700f846915b19266e7841212c468c304be962848ef2599c8c1faf08236508e5 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+block-a-pending-resumed.json step=44 revision=44 queued=0 bytes=21012 save=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d owner=1700f846915b19266e7841212c468c304be962848ef2599c8c1faf08236508e5 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child block-a/pending pid=363 exit=0
+child cwd=/tmp/md-007d.hI5XjQ3g/work/block-a-queued argv=["/home/metatron/.dotnet/dotnet","/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll","resume","queued","block-a","/tmp/md-007d.hI5XjQ3g/child-package","/tmp/md-007d.hI5XjQ3g/saves/block-a-queued.json","/tmp/md-007d.hI5XjQ3g/saves/block-a-queued-resumed.json"]
+process pid=377 cwd=/tmp/md-007d.hI5XjQ3g/work/block-a-queued package=/tmp/md-007d.hI5XjQ3g/child-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+restored step=39 revision=39 queued=1 bytes=19693 save=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+idle admitted defense step=39 revision=39 queued=1 bytes=19693 save=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0002"} Queued->Committed seq=40 rev=40 queued=996982bc39f040bab18b553074de494b75d670d1a88dc222d612729f68c623b3 terminal=b076d6e519d991a3ef4471342836448027403d4a6058a935a2261d72e96098a9
+resolved defense step=40 revision=40 queued=0 bytes=19649 save=b076d6e519d991a3ef4471342836448027403d4a6058a935a2261d72e96098a9 owner=97a2de96e5372fe3f3ccd98c91363d1a4f4b3e9fad63d0140315c988ab290a45 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=6170e9443a8ead935c130a64e27bae37705de306b8fac4debf6428de0d4e7278 terminal=e61213424039dc5749d0dfb1ef8226ccc1c705afd62bc8f4494a62331df83a37
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=b5a04464a5a665f9bad438ce38114f2e24c0de3ab80ece0f257671060b581db8 terminal=112bbb65e4c79af121e92fe44ba764d49df2b5418ba518647ff4df068bd9cf02
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=fe6775a11552ecb0aeb5385f8b60588b6b1a1bbabda9d730fb5b60cde6b99b61 terminal=f0043d95c41bf31cfead07bf53ffd704aaa7a2523f9b1f76f6476fd4454deb25
+recycled Discard step=43 revision=43 queued=0 bytes=20452 save=f0043d95c41bf31cfead07bf53ffd704aaa7a2523f9b1f76f6476fd4454deb25 owner=971624f69ea1617f57080c04d286d5a5031c69ec918ae930b23831fb74be6057 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0001] deck=[S2-C0012,S2-C0011,S2-C0006,S2-C0007]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=bde2a783912e4756343ca73ec3b0965c32531a98a8743ed487ad566078977840 terminal=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d
+next defender command step=44 revision=44 queued=0 bytes=21012 save=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d owner=1700f846915b19266e7841212c468c304be962848ef2599c8c1faf08236508e5 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+block-a-queued-resumed.json step=44 revision=44 queued=0 bytes=21012 save=c8116bddaf7c0219a83a64139faae1dc5f83e2346f1e0ead252f5902e9c6bf1d owner=1700f846915b19266e7841212c468c304be962848ef2599c8c1faf08236508e5 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0002"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":1,"totalDamage":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child block-a/queued pid=377 exit=0
+control block-b
+live history seed=123; physical cards=24
+seat1 mythicduel.seat1/command-1 mythicduel.fixture-play {"token":"d-1","card":"S1-C0001"} Queued->Committed seq=1 rev=1 queued=667833a68b8fc3f1febf6b6dafd3c84e3bc9b21bb5fa5bc52ddd7f8f06def2bf terminal=70332cdf1af825405a3c26236e489bbd00a20d19bede11801650717ae4842b1c
+paid turn=1 seat=Seat1 card=S1-C0001/fixture.raider cost=1 offerings=1->0 hand=5->4
+seat1 mythicduel.seat1/command-2 mythicduel.fixture-advance {"token":"d-2"} Queued->Committed seq=2 rev=2 queued=9c8f3809e6aa146a96c545fae4336d086cf302a5997c84643c997a686e57be95 terminal=230c9fa199f7ba6b0454ade1b38fb934684b51c35a678adbbed661c1bbe8ee7c
+seat1 mythicduel.seat1/command-3 mythicduel.fixture-advance {"token":"d-3"} Queued->Committed seq=3 rev=3 queued=8c1d89c4f64ab2e18b362a5e1211b43807538c3f4a9e6f8433b0ecf66db60502 terminal=7db4ebe5029ee575bd893f15cbd58660fa24e00132e3ba1b2084301e9482dbf3
+seat1 mythicduel.seat1/command-4 mythicduel.fixture-advance {"token":"d-4"} Queued->Committed seq=4 rev=4 queued=9f02f2b13273b13a0f3d90c527435f5acdc3df2d21abd8d13f4bb64f8043ed5e terminal=195112bceea56ce75a1f4ad049450ba71d3b87f52873cd06f69fdf564896dd53
+turn 1 before Retain Seat1 offerings=0/1 hand=[S1-C0002,S1-C0003,S1-C0004,S1-C0005] deck=[S1-C0006,S1-C0007,S1-C0008,S1-C0009,S1-C0010,S1-C0011,S1-C0012] discard=[] battlefield=[S1-C0001@1:exhausted]
+seat1 mythicduel.seat1/command-5 mythicduel.fixture-retain {"token":"d-5","card":"S1-C0003"} Queued->Committed seq=5 rev=5 queued=a4aa0757c013581c179565846f7e2271d8c7710b5a88e57689ec66ec9e7b5bcd terminal=4b7a7d64d361e7f1e6e4092a01a6baf2fc39212de57efb879d1bccc4c921806d
+seat2 mythicduel.seat2/command-1 mythicduel.fixture-advance {"token":"d-6"} Queued->Committed seq=6 rev=6 queued=d3f6345ffc7c0b4ee226731193104bb5adf47f074c4cc02ab0cc9751cad1f098 terminal=9c7548a8765c9709dbc240adac876f8bba93bfa1998362dddbd930cb56d5d07e
+seat2 mythicduel.seat2/command-2 mythicduel.fixture-advance {"token":"d-7"} Queued->Committed seq=7 rev=7 queued=2a034121670310c1a0f4b71a1b5824f9c738bd0c914996cc2c068a9b3fcdaa35 terminal=84f4330232d7963d25866afde77edda5b0e301d2da9def4219ef95348803fa10
+seat2 mythicduel.seat2/command-3 mythicduel.fixture-advance {"token":"d-8"} Queued->Committed seq=8 rev=8 queued=55e5baf52970485b691d5580cefc8fbc6e631e5d460eb51f9c23731ea996d92b terminal=4b11c4f7180a7491f4813501475c79c907c282142188cdc65264ff716eb69036
+turn 2 before Retain Seat2 offerings=1/1 hand=[S2-C0001,S2-C0002,S2-C0003,S2-C0004,S2-C0005] deck=[S2-C0006,S2-C0007,S2-C0008,S2-C0009,S2-C0010,S2-C0011,S2-C0012] discard=[] battlefield=[]
+seat2 mythicduel.seat2/command-4 mythicduel.fixture-retain {"token":"d-9","card":"S2-C0002"} Queued->Committed seq=9 rev=9 queued=4c303b690096b1310d7d4d48595f6fc3cb3c3dd762f66115c4e8275281dc19d7 terminal=163e64ba3f9b69267e375c6ebc51aec89cd88d7b60fe5fd68b98118760729b7b
+seat1 mythicduel.seat1/command-6 mythicduel.fixture-play {"token":"d-10","card":"S1-C0003"} Queued->Committed seq=10 rev=10 queued=a606b1a4dbb1d94b002c239acfa7a1e43e35734c51d04ea17c42d5be376d0e35 terminal=25538eab3cdd003e262ee43892491838dbe36f9174a4aeb872a3d609c34b527c
+paid turn=3 seat=Seat1 card=S1-C0003/fixture.lookout cost=1 offerings=2->1 hand=5->4
+seat1 mythicduel.seat1/command-7 mythicduel.fixture-advance {"token":"d-11"} Queued->Committed seq=11 rev=11 queued=9b9e6a7fffc8a8277b26f2d2932dc0ffbb486a0b00e1ab98d009419abbbe550d terminal=63d7bbd493c803c2e00d5e4164d93f71a3ab3c399d4c39328615e1ba09b7ac45
+seat1 mythicduel.seat1/command-8 mythicduel.fixture-advance {"token":"d-12"} Queued->Committed seq=12 rev=12 queued=ad28410d5429c1034c48ca790a7306335cbb4b5634b506abd2283dda9f5c316e terminal=4850bc1eb8f4b5b222b264d30092db2bc08da9b24690a702677c16c8f7568041
+seat1 mythicduel.seat1/command-9 mythicduel.fixture-advance {"token":"d-13"} Queued->Committed seq=13 rev=13 queued=4cc16d9538bdd2153695330fcc068c8d6b292be4cb7f981459a708b2e8cf237a terminal=b865f1d7e94efa980a6cd247bc3e4dec2f5a40fe2bc706ae1cf095ffe2f52647
+turn 3 before Retain Seat1 offerings=1/2 hand=[S1-C0006,S1-C0007,S1-C0008,S1-C0009] deck=[S1-C0010,S1-C0011,S1-C0012] discard=[S1-C0002,S1-C0004,S1-C0005] battlefield=[S1-C0001@1:ready,S1-C0003@3:exhausted]
+seat1 mythicduel.seat1/command-10 mythicduel.fixture-retain {"token":"d-14","card":"S1-C0007"} Queued->Committed seq=14 rev=14 queued=b852061f84c89f0b207e9a329832e52a9ceedbd4bb4be4d1c00e90c8eacfc3e7 terminal=304d278cb203bc459b757bd7c7330ab8038b000d2d03a44c3b5da5c0611669a7
+seat2 mythicduel.seat2/command-5 mythicduel.fixture-play {"token":"d-15","card":"S2-C0002"} Queued->Committed seq=15 rev=15 queued=a0702495bc6aead7665633d536f283662af4243bbc6b8ab28308846f09f4ae80 terminal=63b02cb582a78380fa66ec039d93f42e2caccd69a950f75ead5db2c9e885fbd3
+paid turn=4 seat=Seat2 card=S2-C0002/fixture.warden cost=2 offerings=2->0 hand=5->4
+seat2 mythicduel.seat2/command-6 mythicduel.fixture-advance {"token":"d-16"} Queued->Committed seq=16 rev=16 queued=a1739ad5a950097bb83d6d6b3fe59acf022d2fe8e7ad71790005cd96a7c958a3 terminal=ae862f74271ed7f7f253f8ebea28eef4343c4bfe7d2944cd80c767f51f7b1961
+seat2 mythicduel.seat2/command-7 mythicduel.fixture-advance {"token":"d-17"} Queued->Committed seq=17 rev=17 queued=6e6418c3ada3bca738fba6d0bf6f647a60064052b41f38bbd6d1f28c5974a362 terminal=e181d1990f529fd21dc8b31d978fc8fdd6ee636c7945eead2b14155d202b6ba9
+seat2 mythicduel.seat2/command-8 mythicduel.fixture-advance {"token":"d-18"} Queued->Committed seq=18 rev=18 queued=18ffb4dfec0ccca510f1104956ca3676fa0a6fce9465f7f6592d80c116a917d2 terminal=76c81865b5ce17efd82bb092b9a29977c34ed02a974b152bd587df894ce9df8c
+turn 4 before Retain Seat2 offerings=0/2 hand=[S2-C0006,S2-C0007,S2-C0008,S2-C0009] deck=[S2-C0010,S2-C0011,S2-C0012] discard=[S2-C0001,S2-C0003,S2-C0004,S2-C0005] battlefield=[S2-C0002@4:exhausted]
+seat2 mythicduel.seat2/command-9 mythicduel.fixture-retain {"token":"d-19","card":"S2-C0009"} Queued->Committed seq=19 rev=19 queued=b79037d1a2ad5fe82c16decbf452c435d228e98a65ea1653e5589c9adf53a9e9 terminal=94f774b38be0dcfbb2d056ce173ce631b6bc76b86aae049a27355f66ab606ca0
+seat2 mythicduel.seat2/command-10 mythicduel.fixture-play {"token":"d-20","card":"S2-C0009"} Queued->Committed seq=20 rev=20 queued=7b93c2281f4312c19ec18080a6983d4c824c6a4afda632cf85518ce133d2c632 terminal=a33524a313634cf1981a6ccdaa8e1778aed8cb5e8945783328c5dd95c4373190
+paid turn=5 seat=Seat2 card=S2-C0009/fixture.smith cost=2 offerings=3->1 hand=5->4
+seat2 mythicduel.seat2/command-11 mythicduel.fixture-advance {"token":"d-21"} Queued->Committed seq=21 rev=21 queued=1d88cd4b120a9429e498abb7be72dd44b0eb0e2d334929eafaedb127db7f355c terminal=31192af25c255d7cb5b3c5c7c846576033a9123a7a78780c7965c4ab256a3408
+seat2 mythicduel.seat2/command-12 mythicduel.fixture-advance {"token":"d-22"} Queued->Committed seq=22 rev=22 queued=99c05574f11383b78f18792f4ecadc28b8834f67da60149d4cd562c16e28fde6 terminal=f38e04decc2f1210018b1cad58302dd3fca6b41b1721f864be11b11a91284293
+seat2 mythicduel.seat2/command-13 mythicduel.fixture-advance {"token":"d-23"} Queued->Committed seq=23 rev=23 queued=c39a0b9cb09ffebc3368bdc68f65e5a9f9738a1baeb074e099d147731e151728 terminal=d9ba39c2ae1b9327c0784716470996fced8879cb076540703c770af8f476f4de
+turn 5 before Retain Seat2 offerings=1/3 hand=[S2-C0010,S2-C0011,S2-C0012,S2-C0007] deck=[S2-C0006,S2-C0005,S2-C0003,S2-C0001,S2-C0008,S2-C0004] discard=[] battlefield=[S2-C0002@4:ready,S2-C0009@5:exhausted]
+seat2 mythicduel.seat2/command-14 mythicduel.fixture-retain {"token":"d-24","card":"S2-C0010"} Queued->Committed seq=24 rev=24 queued=06527a22a0024a4d2d8c0c149cdd12ae30da8f4ecf2f69036bbda3ac7beeef6c terminal=56824788bd14c6f733ef50a09469f8ee910dcdd6ced7976626f05b7db4ddfe4c
+seat1 mythicduel.seat1/command-11 mythicduel.fixture-advance {"token":"d-25"} Queued->Committed seq=25 rev=25 queued=82901b4d62f4cc53cba8130017621329cb99f303bf9d4d50ed013bceb729f349 terminal=4eec4b47caee8a267d34b1883c741fce11aa457cbc2bf1a5bd0f73e135ba10e1
+seat1 mythicduel.seat1/command-12 mythicduel.fixture-advance {"token":"d-26"} Queued->Committed seq=26 rev=26 queued=233f6701bd470e93fc5ca1f253db2b73c59cb20075902083f50cbf2154d58086 terminal=60d3556db21aaf805f872c75965c5f2081c25826083eddf5a91520ee8fec3fa4
+seat1 mythicduel.seat1/command-13 mythicduel.fixture-advance {"token":"d-27"} Queued->Committed seq=27 rev=27 queued=e0ebfa41893a36726e5f6d6177b1947a72b0fe71d3ac94de5dafcda10ce91c41 terminal=58a0b95f0cfed4f275798dca6dd2bbdfe24cdc4e8579db20bbeaec924fcaf588
+turn 6 before Retain Seat1 offerings=3/3 hand=[S1-C0007,S1-C0010,S1-C0011,S1-C0012,S1-C0008] deck=[S1-C0002,S1-C0009,S1-C0005,S1-C0004,S1-C0006] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-14 mythicduel.fixture-retain {"token":"d-28","card":"S1-C0007"} Queued->Committed seq=28 rev=28 queued=eba013bd85e16bd149de380f33d7f7c4f1e9ac2e548bb61d441ec35979734f06 terminal=fc59ddd3da495e42c8e6b4619e485fc8725d5497b19eb76be31f920785d868a1
+seat2 mythicduel.seat2/command-15 mythicduel.fixture-play {"token":"d-29","card":"S2-C0005"} Queued->Committed seq=29 rev=29 queued=b8ab5731165eeb42979ec3969d06922afa4bb2831bdcee8697c4a0aac155c819 terminal=d229cf82b09f27a37e851e0f6f18282ec36279a850d9282eab64b636c4817891
+paid turn=7 seat=Seat2 card=S2-C0005/fixture.lookout cost=1 offerings=4->3 hand=5->4
+seat2 mythicduel.seat2/command-16 mythicduel.fixture-advance {"token":"d-30"} Queued->Committed seq=30 rev=30 queued=4ca34c70de577f7df1e81259b8e838de23ee2dd16d27d1ee02cac6a8e69b6d50 terminal=738082f546cd5b9a75f1aac4769034027f1d4297580975fb6166f68d3b453785
+seat2 mythicduel.seat2/command-17 mythicduel.fixture-advance {"token":"d-31"} Queued->Committed seq=31 rev=31 queued=f6a560afae620d2fc26dec79fc31fa8feea6b7dfa12374bcaac017640cb29299 terminal=c6cdd5fad8d3b0542ab94f511a9affa31ac271a66792a88bf0a02997a2721a8e
+seat2 mythicduel.seat2/command-18 mythicduel.fixture-advance {"token":"d-32"} Queued->Committed seq=32 rev=32 queued=d3282589637544f326377b23b03ea611a505e760a7e6b5fef802008e68a05f23 terminal=919df3d9f289b9d825adbe4a7c9ec73ab4424db9bd819127aed452d6bc624c9b
+turn 7 before Retain Seat2 offerings=3/4 hand=[S2-C0010,S2-C0006,S2-C0003,S2-C0001] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat2 mythicduel.seat2/command-19 mythicduel.fixture-retain {"token":"d-33","card":"S2-C0010"} Queued->Committed seq=33 rev=33 queued=c38502e06cc19693429ccde05f6e37d459daa9da6e7bf8191903d4bcdefc9440 terminal=4eea4e8a2c17133e38e471f1688d4ff67b1d46f475ba957f3fadfd156268a1fc
+seat1 mythicduel.seat1/command-15 mythicduel.fixture-advance {"token":"d-34"} Queued->Committed seq=34 rev=34 queued=5f2db15fd09df341d9bd7f0b7c55e65ef24e6f4b037735d65a495e1c8c12f3c2 terminal=47c2342451aa53673456e9a478a2b8b4ae2c31451a6d897401e222ddbc80bd7a
+seat1 mythicduel.seat1/command-16 mythicduel.fixture-advance {"token":"d-35"} Queued->Committed seq=35 rev=35 queued=04e3366464d1face16a481cd17a04ab83966a11183491ba15f8f79c264d938be terminal=5385271b1dc6e4fe6403152cd6e3981ab05e83fabc677ca5673cbf16a9748d72
+seat1 mythicduel.seat1/command-17 mythicduel.fixture-advance {"token":"d-36"} Queued->Committed seq=36 rev=36 queued=fd61a33867da6c31e6599a1241801ebd3f702b65020b4ad202a832b2c07ca006 terminal=efed612ba277227d80fbbfd7c4c31a41b9ccdaf70fca28ca465138b7985cb2dd
+turn 8 before Retain Seat1 offerings=4/4 hand=[S1-C0007,S1-C0002,S1-C0009,S1-C0005,S1-C0004] deck=[S1-C0006] discard=[S1-C0010,S1-C0011,S1-C0012,S1-C0008] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-18 mythicduel.fixture-retain {"token":"d-37","card":"S1-C0007"} Queued->Committed seq=37 rev=37 queued=be7abcd71b0a71aa9398ee4b4915aae3643fbfc2521e1fb5cb4e4c3c675f93eb terminal=3c9ed014658e372a830f1bfbfc18f05d28f8f3d8f15925e9c67ebaa47547e0c9
+seat1 mythicduel.seat1/command-19 mythicduel.fixture-advance {"token":"d-38"} Queued->Committed seq=38 rev=38 queued=f808e1989163041559205f5d6eefbb717bab686d8cd458a9d6452bb8586f5501 terminal=74d610a2e2c8f9a7e7bc02b15f1aae07f430b337cd5e2a10f518ae1890b4ee36
+before declaration Seat1 offerings=5/5 hand=[S1-C0007,S1-C0006,S1-C0010,S1-C0009,S1-C0002] deck=[S1-C0004,S1-C0008,S1-C0005,S1-C0012,S1-C0011] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+before declaration Seat2 offerings=3/4 hand=[S2-C0010] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007,S2-C0006,S2-C0003,S2-C0001] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat1 mythicduel.seat1/command-20 mythicduel.fixture-attack {"token":"d-39","attacker":"S1-C0001","target":{"kind":"shrine","id":{"value":"S2-1"}}} Queued->Committed seq=39 rev=39 queued=60d357e10ac8e41f4fc581616a4abf095c97e7fa95019e7c55f9271113628811 terminal=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+block-b-queued.json step=39 revision=39 queued=1 bytes=19693 save=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+idle admitted defense step=39 revision=39 queued=1 bytes=19693 save=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0009"} Queued->Committed seq=40 rev=40 queued=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 terminal=654f0756976450c209be72942e2f741a1583e2ff4df3b84a66bc1440b8796914
+resolved defense step=40 revision=40 queued=0 bytes=19963 save=654f0756976450c209be72942e2f741a1583e2ff4df3b84a66bc1440b8796914 owner=bba5b6ae00b86aa7c64454302432d3050a9464306a75ecc618fb31a23a5793fe rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=efcc0bbf91502a1a8f340048805ea88629b4fa8725a83485d2c624b68f88327f terminal=93718d04fbda41efe7d04f01428962c72a1e3d9d7198e66b9cf780b1d7b2e677
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=f7a106dc87d80d3f596ec4d71bf6a54a65838b91046ad70feb893b4c6dbbb0a0 terminal=73c03b0d4ac612bec511f102a4151ecd05cfcf7fd07df82657d0feeeb6d94d19
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=e07f754e6b391e9101da4336996a04dee53a55df81d795cf8699d8b78dbe3694 terminal=5d1ea0c6c2678b5ef6285c7e6c32a49c9bb78ca4d50b102ac390f856572f430c
+recycled Discard step=43 revision=43 queued=0 bytes=20589 save=5d1ea0c6c2678b5ef6285c7e6c32a49c9bb78ca4d50b102ac390f856572f430c owner=edf9bbfa51cfb9a370d2296f55d7a35f98ab4e36c26c49f764885ca746db7f20 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0009] deck=[S2-C0011,S2-C0006,S2-C0012,S2-C0007,S2-C0001]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=438f18ad9d2dffd58e0c680c5009cbdabe59351cca48a862e6615822a797d94c terminal=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e
+next defender command step=44 revision=44 queued=0 bytes=21149 save=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+block-b-future.json step=44 revision=44 queued=0 bytes=21149 save=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child cwd=/tmp/md-007d.hI5XjQ3g/work/block-b-pending argv=["/home/metatron/.dotnet/dotnet","/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll","resume","pending","block-b","/tmp/md-007d.hI5XjQ3g/child-package","/tmp/md-007d.hI5XjQ3g/saves/pending.json","/tmp/md-007d.hI5XjQ3g/saves/block-b-pending-resumed.json"]
+process pid=385 cwd=/tmp/md-007d.hI5XjQ3g/work/block-b-pending package=/tmp/md-007d.hI5XjQ3g/child-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+restored step=39 revision=39 queued=0 bytes=19054 save=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+idle admitted defense step=39 revision=39 queued=1 bytes=19693 save=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0009"} Queued->Committed seq=40 rev=40 queued=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 terminal=654f0756976450c209be72942e2f741a1583e2ff4df3b84a66bc1440b8796914
+resolved defense step=40 revision=40 queued=0 bytes=19963 save=654f0756976450c209be72942e2f741a1583e2ff4df3b84a66bc1440b8796914 owner=bba5b6ae00b86aa7c64454302432d3050a9464306a75ecc618fb31a23a5793fe rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=efcc0bbf91502a1a8f340048805ea88629b4fa8725a83485d2c624b68f88327f terminal=93718d04fbda41efe7d04f01428962c72a1e3d9d7198e66b9cf780b1d7b2e677
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=f7a106dc87d80d3f596ec4d71bf6a54a65838b91046ad70feb893b4c6dbbb0a0 terminal=73c03b0d4ac612bec511f102a4151ecd05cfcf7fd07df82657d0feeeb6d94d19
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=e07f754e6b391e9101da4336996a04dee53a55df81d795cf8699d8b78dbe3694 terminal=5d1ea0c6c2678b5ef6285c7e6c32a49c9bb78ca4d50b102ac390f856572f430c
+recycled Discard step=43 revision=43 queued=0 bytes=20589 save=5d1ea0c6c2678b5ef6285c7e6c32a49c9bb78ca4d50b102ac390f856572f430c owner=edf9bbfa51cfb9a370d2296f55d7a35f98ab4e36c26c49f764885ca746db7f20 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0009] deck=[S2-C0011,S2-C0006,S2-C0012,S2-C0007,S2-C0001]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=438f18ad9d2dffd58e0c680c5009cbdabe59351cca48a862e6615822a797d94c terminal=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e
+next defender command step=44 revision=44 queued=0 bytes=21149 save=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+block-b-pending-resumed.json step=44 revision=44 queued=0 bytes=21149 save=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child block-b/pending pid=385 exit=0
+child cwd=/tmp/md-007d.hI5XjQ3g/work/block-b-queued argv=["/home/metatron/.dotnet/dotnet","/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll","resume","queued","block-b","/tmp/md-007d.hI5XjQ3g/child-package","/tmp/md-007d.hI5XjQ3g/saves/block-b-queued.json","/tmp/md-007d.hI5XjQ3g/saves/block-b-queued-resumed.json"]
+process pid=393 cwd=/tmp/md-007d.hI5XjQ3g/work/block-b-queued package=/tmp/md-007d.hI5XjQ3g/child-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+restored step=39 revision=39 queued=1 bytes=19693 save=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+idle admitted defense step=39 revision=39 queued=1 bytes=19693 save=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":"S2-C0009"} Queued->Committed seq=40 rev=40 queued=b72c9dfcde9b29320f6ef1c40ad65001b0b26b9d26838ecdf81279ed62d3f9e3 terminal=654f0756976450c209be72942e2f741a1583e2ff4df3b84a66bc1440b8796914
+resolved defense step=40 revision=40 queued=0 bytes=19963 save=654f0756976450c209be72942e2f741a1583e2ff4df3b84a66bc1440b8796914 owner=bba5b6ae00b86aa7c64454302432d3050a9464306a75ecc618fb31a23a5793fe rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=efcc0bbf91502a1a8f340048805ea88629b4fa8725a83485d2c624b68f88327f terminal=93718d04fbda41efe7d04f01428962c72a1e3d9d7198e66b9cf780b1d7b2e677
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=f7a106dc87d80d3f596ec4d71bf6a54a65838b91046ad70feb893b4c6dbbb0a0 terminal=73c03b0d4ac612bec511f102a4151ecd05cfcf7fd07df82657d0feeeb6d94d19
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=e07f754e6b391e9101da4336996a04dee53a55df81d795cf8699d8b78dbe3694 terminal=5d1ea0c6c2678b5ef6285c7e6c32a49c9bb78ca4d50b102ac390f856572f430c
+recycled Discard step=43 revision=43 queued=0 bytes=20589 save=5d1ea0c6c2678b5ef6285c7e6c32a49c9bb78ca4d50b102ac390f856572f430c owner=edf9bbfa51cfb9a370d2296f55d7a35f98ab4e36c26c49f764885ca746db7f20 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0009] deck=[S2-C0011,S2-C0006,S2-C0012,S2-C0007,S2-C0001]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=438f18ad9d2dffd58e0c680c5009cbdabe59351cca48a862e6615822a797d94c terminal=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e
+next defender command step=44 revision=44 queued=0 bytes=21149 save=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+block-b-queued-resumed.json step=44 revision=44 queued=0 bytes=21149 save=cebabbba67b980dba171734fc4b77898f4a60b969031af95b5b7e1f9c462d50e owner=c75a8428734f0e727fec39dcaf795da125f46575ce671c2cef8d676c79775b29 rng=mythicduel.duel/pcg32/1 state=615488713269403447 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S2-C0009"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-damaged","being":{"value":"S1-C0001"},"amount":2,"totalDamage":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S2-C0009"},"owner":2}
+  fact mythicduel.fixture-combat-v1 {"kind":"being-discarded","being":{"value":"S1-C0001"},"owner":1}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child block-b/queued pid=393 exit=0
+control pass
+live history seed=123; physical cards=24
+seat1 mythicduel.seat1/command-1 mythicduel.fixture-play {"token":"d-1","card":"S1-C0001"} Queued->Committed seq=1 rev=1 queued=667833a68b8fc3f1febf6b6dafd3c84e3bc9b21bb5fa5bc52ddd7f8f06def2bf terminal=70332cdf1af825405a3c26236e489bbd00a20d19bede11801650717ae4842b1c
+paid turn=1 seat=Seat1 card=S1-C0001/fixture.raider cost=1 offerings=1->0 hand=5->4
+seat1 mythicduel.seat1/command-2 mythicduel.fixture-advance {"token":"d-2"} Queued->Committed seq=2 rev=2 queued=9c8f3809e6aa146a96c545fae4336d086cf302a5997c84643c997a686e57be95 terminal=230c9fa199f7ba6b0454ade1b38fb934684b51c35a678adbbed661c1bbe8ee7c
+seat1 mythicduel.seat1/command-3 mythicduel.fixture-advance {"token":"d-3"} Queued->Committed seq=3 rev=3 queued=8c1d89c4f64ab2e18b362a5e1211b43807538c3f4a9e6f8433b0ecf66db60502 terminal=7db4ebe5029ee575bd893f15cbd58660fa24e00132e3ba1b2084301e9482dbf3
+seat1 mythicduel.seat1/command-4 mythicduel.fixture-advance {"token":"d-4"} Queued->Committed seq=4 rev=4 queued=9f02f2b13273b13a0f3d90c527435f5acdc3df2d21abd8d13f4bb64f8043ed5e terminal=195112bceea56ce75a1f4ad049450ba71d3b87f52873cd06f69fdf564896dd53
+turn 1 before Retain Seat1 offerings=0/1 hand=[S1-C0002,S1-C0003,S1-C0004,S1-C0005] deck=[S1-C0006,S1-C0007,S1-C0008,S1-C0009,S1-C0010,S1-C0011,S1-C0012] discard=[] battlefield=[S1-C0001@1:exhausted]
+seat1 mythicduel.seat1/command-5 mythicduel.fixture-retain {"token":"d-5","card":"S1-C0003"} Queued->Committed seq=5 rev=5 queued=a4aa0757c013581c179565846f7e2271d8c7710b5a88e57689ec66ec9e7b5bcd terminal=4b7a7d64d361e7f1e6e4092a01a6baf2fc39212de57efb879d1bccc4c921806d
+seat2 mythicduel.seat2/command-1 mythicduel.fixture-advance {"token":"d-6"} Queued->Committed seq=6 rev=6 queued=d3f6345ffc7c0b4ee226731193104bb5adf47f074c4cc02ab0cc9751cad1f098 terminal=9c7548a8765c9709dbc240adac876f8bba93bfa1998362dddbd930cb56d5d07e
+seat2 mythicduel.seat2/command-2 mythicduel.fixture-advance {"token":"d-7"} Queued->Committed seq=7 rev=7 queued=2a034121670310c1a0f4b71a1b5824f9c738bd0c914996cc2c068a9b3fcdaa35 terminal=84f4330232d7963d25866afde77edda5b0e301d2da9def4219ef95348803fa10
+seat2 mythicduel.seat2/command-3 mythicduel.fixture-advance {"token":"d-8"} Queued->Committed seq=8 rev=8 queued=55e5baf52970485b691d5580cefc8fbc6e631e5d460eb51f9c23731ea996d92b terminal=4b11c4f7180a7491f4813501475c79c907c282142188cdc65264ff716eb69036
+turn 2 before Retain Seat2 offerings=1/1 hand=[S2-C0001,S2-C0002,S2-C0003,S2-C0004,S2-C0005] deck=[S2-C0006,S2-C0007,S2-C0008,S2-C0009,S2-C0010,S2-C0011,S2-C0012] discard=[] battlefield=[]
+seat2 mythicduel.seat2/command-4 mythicduel.fixture-retain {"token":"d-9","card":"S2-C0002"} Queued->Committed seq=9 rev=9 queued=4c303b690096b1310d7d4d48595f6fc3cb3c3dd762f66115c4e8275281dc19d7 terminal=163e64ba3f9b69267e375c6ebc51aec89cd88d7b60fe5fd68b98118760729b7b
+seat1 mythicduel.seat1/command-6 mythicduel.fixture-play {"token":"d-10","card":"S1-C0003"} Queued->Committed seq=10 rev=10 queued=a606b1a4dbb1d94b002c239acfa7a1e43e35734c51d04ea17c42d5be376d0e35 terminal=25538eab3cdd003e262ee43892491838dbe36f9174a4aeb872a3d609c34b527c
+paid turn=3 seat=Seat1 card=S1-C0003/fixture.lookout cost=1 offerings=2->1 hand=5->4
+seat1 mythicduel.seat1/command-7 mythicduel.fixture-advance {"token":"d-11"} Queued->Committed seq=11 rev=11 queued=9b9e6a7fffc8a8277b26f2d2932dc0ffbb486a0b00e1ab98d009419abbbe550d terminal=63d7bbd493c803c2e00d5e4164d93f71a3ab3c399d4c39328615e1ba09b7ac45
+seat1 mythicduel.seat1/command-8 mythicduel.fixture-advance {"token":"d-12"} Queued->Committed seq=12 rev=12 queued=ad28410d5429c1034c48ca790a7306335cbb4b5634b506abd2283dda9f5c316e terminal=4850bc1eb8f4b5b222b264d30092db2bc08da9b24690a702677c16c8f7568041
+seat1 mythicduel.seat1/command-9 mythicduel.fixture-advance {"token":"d-13"} Queued->Committed seq=13 rev=13 queued=4cc16d9538bdd2153695330fcc068c8d6b292be4cb7f981459a708b2e8cf237a terminal=b865f1d7e94efa980a6cd247bc3e4dec2f5a40fe2bc706ae1cf095ffe2f52647
+turn 3 before Retain Seat1 offerings=1/2 hand=[S1-C0006,S1-C0007,S1-C0008,S1-C0009] deck=[S1-C0010,S1-C0011,S1-C0012] discard=[S1-C0002,S1-C0004,S1-C0005] battlefield=[S1-C0001@1:ready,S1-C0003@3:exhausted]
+seat1 mythicduel.seat1/command-10 mythicduel.fixture-retain {"token":"d-14","card":"S1-C0007"} Queued->Committed seq=14 rev=14 queued=b852061f84c89f0b207e9a329832e52a9ceedbd4bb4be4d1c00e90c8eacfc3e7 terminal=304d278cb203bc459b757bd7c7330ab8038b000d2d03a44c3b5da5c0611669a7
+seat2 mythicduel.seat2/command-5 mythicduel.fixture-play {"token":"d-15","card":"S2-C0002"} Queued->Committed seq=15 rev=15 queued=a0702495bc6aead7665633d536f283662af4243bbc6b8ab28308846f09f4ae80 terminal=63b02cb582a78380fa66ec039d93f42e2caccd69a950f75ead5db2c9e885fbd3
+paid turn=4 seat=Seat2 card=S2-C0002/fixture.warden cost=2 offerings=2->0 hand=5->4
+seat2 mythicduel.seat2/command-6 mythicduel.fixture-advance {"token":"d-16"} Queued->Committed seq=16 rev=16 queued=a1739ad5a950097bb83d6d6b3fe59acf022d2fe8e7ad71790005cd96a7c958a3 terminal=ae862f74271ed7f7f253f8ebea28eef4343c4bfe7d2944cd80c767f51f7b1961
+seat2 mythicduel.seat2/command-7 mythicduel.fixture-advance {"token":"d-17"} Queued->Committed seq=17 rev=17 queued=6e6418c3ada3bca738fba6d0bf6f647a60064052b41f38bbd6d1f28c5974a362 terminal=e181d1990f529fd21dc8b31d978fc8fdd6ee636c7945eead2b14155d202b6ba9
+seat2 mythicduel.seat2/command-8 mythicduel.fixture-advance {"token":"d-18"} Queued->Committed seq=18 rev=18 queued=18ffb4dfec0ccca510f1104956ca3676fa0a6fce9465f7f6592d80c116a917d2 terminal=76c81865b5ce17efd82bb092b9a29977c34ed02a974b152bd587df894ce9df8c
+turn 4 before Retain Seat2 offerings=0/2 hand=[S2-C0006,S2-C0007,S2-C0008,S2-C0009] deck=[S2-C0010,S2-C0011,S2-C0012] discard=[S2-C0001,S2-C0003,S2-C0004,S2-C0005] battlefield=[S2-C0002@4:exhausted]
+seat2 mythicduel.seat2/command-9 mythicduel.fixture-retain {"token":"d-19","card":"S2-C0009"} Queued->Committed seq=19 rev=19 queued=b79037d1a2ad5fe82c16decbf452c435d228e98a65ea1653e5589c9adf53a9e9 terminal=94f774b38be0dcfbb2d056ce173ce631b6bc76b86aae049a27355f66ab606ca0
+seat2 mythicduel.seat2/command-10 mythicduel.fixture-play {"token":"d-20","card":"S2-C0009"} Queued->Committed seq=20 rev=20 queued=7b93c2281f4312c19ec18080a6983d4c824c6a4afda632cf85518ce133d2c632 terminal=a33524a313634cf1981a6ccdaa8e1778aed8cb5e8945783328c5dd95c4373190
+paid turn=5 seat=Seat2 card=S2-C0009/fixture.smith cost=2 offerings=3->1 hand=5->4
+seat2 mythicduel.seat2/command-11 mythicduel.fixture-advance {"token":"d-21"} Queued->Committed seq=21 rev=21 queued=1d88cd4b120a9429e498abb7be72dd44b0eb0e2d334929eafaedb127db7f355c terminal=31192af25c255d7cb5b3c5c7c846576033a9123a7a78780c7965c4ab256a3408
+seat2 mythicduel.seat2/command-12 mythicduel.fixture-advance {"token":"d-22"} Queued->Committed seq=22 rev=22 queued=99c05574f11383b78f18792f4ecadc28b8834f67da60149d4cd562c16e28fde6 terminal=f38e04decc2f1210018b1cad58302dd3fca6b41b1721f864be11b11a91284293
+seat2 mythicduel.seat2/command-13 mythicduel.fixture-advance {"token":"d-23"} Queued->Committed seq=23 rev=23 queued=c39a0b9cb09ffebc3368bdc68f65e5a9f9738a1baeb074e099d147731e151728 terminal=d9ba39c2ae1b9327c0784716470996fced8879cb076540703c770af8f476f4de
+turn 5 before Retain Seat2 offerings=1/3 hand=[S2-C0010,S2-C0011,S2-C0012,S2-C0007] deck=[S2-C0006,S2-C0005,S2-C0003,S2-C0001,S2-C0008,S2-C0004] discard=[] battlefield=[S2-C0002@4:ready,S2-C0009@5:exhausted]
+seat2 mythicduel.seat2/command-14 mythicduel.fixture-retain {"token":"d-24","card":"S2-C0010"} Queued->Committed seq=24 rev=24 queued=06527a22a0024a4d2d8c0c149cdd12ae30da8f4ecf2f69036bbda3ac7beeef6c terminal=56824788bd14c6f733ef50a09469f8ee910dcdd6ced7976626f05b7db4ddfe4c
+seat1 mythicduel.seat1/command-11 mythicduel.fixture-advance {"token":"d-25"} Queued->Committed seq=25 rev=25 queued=82901b4d62f4cc53cba8130017621329cb99f303bf9d4d50ed013bceb729f349 terminal=4eec4b47caee8a267d34b1883c741fce11aa457cbc2bf1a5bd0f73e135ba10e1
+seat1 mythicduel.seat1/command-12 mythicduel.fixture-advance {"token":"d-26"} Queued->Committed seq=26 rev=26 queued=233f6701bd470e93fc5ca1f253db2b73c59cb20075902083f50cbf2154d58086 terminal=60d3556db21aaf805f872c75965c5f2081c25826083eddf5a91520ee8fec3fa4
+seat1 mythicduel.seat1/command-13 mythicduel.fixture-advance {"token":"d-27"} Queued->Committed seq=27 rev=27 queued=e0ebfa41893a36726e5f6d6177b1947a72b0fe71d3ac94de5dafcda10ce91c41 terminal=58a0b95f0cfed4f275798dca6dd2bbdfe24cdc4e8579db20bbeaec924fcaf588
+turn 6 before Retain Seat1 offerings=3/3 hand=[S1-C0007,S1-C0010,S1-C0011,S1-C0012,S1-C0008] deck=[S1-C0002,S1-C0009,S1-C0005,S1-C0004,S1-C0006] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-14 mythicduel.fixture-retain {"token":"d-28","card":"S1-C0007"} Queued->Committed seq=28 rev=28 queued=eba013bd85e16bd149de380f33d7f7c4f1e9ac2e548bb61d441ec35979734f06 terminal=fc59ddd3da495e42c8e6b4619e485fc8725d5497b19eb76be31f920785d868a1
+seat2 mythicduel.seat2/command-15 mythicduel.fixture-play {"token":"d-29","card":"S2-C0005"} Queued->Committed seq=29 rev=29 queued=b8ab5731165eeb42979ec3969d06922afa4bb2831bdcee8697c4a0aac155c819 terminal=d229cf82b09f27a37e851e0f6f18282ec36279a850d9282eab64b636c4817891
+paid turn=7 seat=Seat2 card=S2-C0005/fixture.lookout cost=1 offerings=4->3 hand=5->4
+seat2 mythicduel.seat2/command-16 mythicduel.fixture-advance {"token":"d-30"} Queued->Committed seq=30 rev=30 queued=4ca34c70de577f7df1e81259b8e838de23ee2dd16d27d1ee02cac6a8e69b6d50 terminal=738082f546cd5b9a75f1aac4769034027f1d4297580975fb6166f68d3b453785
+seat2 mythicduel.seat2/command-17 mythicduel.fixture-advance {"token":"d-31"} Queued->Committed seq=31 rev=31 queued=f6a560afae620d2fc26dec79fc31fa8feea6b7dfa12374bcaac017640cb29299 terminal=c6cdd5fad8d3b0542ab94f511a9affa31ac271a66792a88bf0a02997a2721a8e
+seat2 mythicduel.seat2/command-18 mythicduel.fixture-advance {"token":"d-32"} Queued->Committed seq=32 rev=32 queued=d3282589637544f326377b23b03ea611a505e760a7e6b5fef802008e68a05f23 terminal=919df3d9f289b9d825adbe4a7c9ec73ab4424db9bd819127aed452d6bc624c9b
+turn 7 before Retain Seat2 offerings=3/4 hand=[S2-C0010,S2-C0006,S2-C0003,S2-C0001] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat2 mythicduel.seat2/command-19 mythicduel.fixture-retain {"token":"d-33","card":"S2-C0010"} Queued->Committed seq=33 rev=33 queued=c38502e06cc19693429ccde05f6e37d459daa9da6e7bf8191903d4bcdefc9440 terminal=4eea4e8a2c17133e38e471f1688d4ff67b1d46f475ba957f3fadfd156268a1fc
+seat1 mythicduel.seat1/command-15 mythicduel.fixture-advance {"token":"d-34"} Queued->Committed seq=34 rev=34 queued=5f2db15fd09df341d9bd7f0b7c55e65ef24e6f4b037735d65a495e1c8c12f3c2 terminal=47c2342451aa53673456e9a478a2b8b4ae2c31451a6d897401e222ddbc80bd7a
+seat1 mythicduel.seat1/command-16 mythicduel.fixture-advance {"token":"d-35"} Queued->Committed seq=35 rev=35 queued=04e3366464d1face16a481cd17a04ab83966a11183491ba15f8f79c264d938be terminal=5385271b1dc6e4fe6403152cd6e3981ab05e83fabc677ca5673cbf16a9748d72
+seat1 mythicduel.seat1/command-17 mythicduel.fixture-advance {"token":"d-36"} Queued->Committed seq=36 rev=36 queued=fd61a33867da6c31e6599a1241801ebd3f702b65020b4ad202a832b2c07ca006 terminal=efed612ba277227d80fbbfd7c4c31a41b9ccdaf70fca28ca465138b7985cb2dd
+turn 8 before Retain Seat1 offerings=4/4 hand=[S1-C0007,S1-C0002,S1-C0009,S1-C0005,S1-C0004] deck=[S1-C0006] discard=[S1-C0010,S1-C0011,S1-C0012,S1-C0008] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-18 mythicduel.fixture-retain {"token":"d-37","card":"S1-C0007"} Queued->Committed seq=37 rev=37 queued=be7abcd71b0a71aa9398ee4b4915aae3643fbfc2521e1fb5cb4e4c3c675f93eb terminal=3c9ed014658e372a830f1bfbfc18f05d28f8f3d8f15925e9c67ebaa47547e0c9
+seat1 mythicduel.seat1/command-19 mythicduel.fixture-advance {"token":"d-38"} Queued->Committed seq=38 rev=38 queued=f808e1989163041559205f5d6eefbb717bab686d8cd458a9d6452bb8586f5501 terminal=74d610a2e2c8f9a7e7bc02b15f1aae07f430b337cd5e2a10f518ae1890b4ee36
+before declaration Seat1 offerings=5/5 hand=[S1-C0007,S1-C0006,S1-C0010,S1-C0009,S1-C0002] deck=[S1-C0004,S1-C0008,S1-C0005,S1-C0012,S1-C0011] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+before declaration Seat2 offerings=3/4 hand=[S2-C0010] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007,S2-C0006,S2-C0003,S2-C0001] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat1 mythicduel.seat1/command-20 mythicduel.fixture-attack {"token":"d-39","attacker":"S1-C0001","target":{"kind":"shrine","id":{"value":"S2-1"}}} Queued->Committed seq=39 rev=39 queued=60d357e10ac8e41f4fc581616a4abf095c97e7fa95019e7c55f9271113628811 terminal=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+pass-queued.json step=39 revision=39 queued=1 bytes=19677 save=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+idle admitted defense step=39 revision=39 queued=1 bytes=19677 save=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":null} Queued->Committed seq=40 rev=40 queued=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da terminal=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f
+resolved defense step=40 revision=40 queued=0 bytes=19364 save=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f owner=a4b4b38511f9421e7f46650bfa46140cd6c6ca5878b109b95d8f0634cd4b4658 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=2efc9a5c1bfc4008e453aa0c9e6d3795ee291c37a8024627e20cff88e12b0df8 terminal=5cd4b872b7b9cb3774a158350461d708bdb8a5706ee602079f0dce8315417c51
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=01aca3dbd018738a74262a40fc1dbf84474b719ac058880afe533c00edb7e92f terminal=66059264b54ec06d60a7dc3240837629aa555ab0f515dacd0c9f6f55c7c93ce4
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=ce70f560a5d1b53753e8cba49ac01299d3e7d177ebbac2209b2c42a66ac6267e terminal=b4eb2503b04427e88676ec7dd31fa658723c91aeb9ccf3ecd89f6cd03ae5c7df
+recycled Discard step=43 revision=43 queued=0 bytes=20279 save=b4eb2503b04427e88676ec7dd31fa658723c91aeb9ccf3ecd89f6cd03ae5c7df owner=506010ae1c485f4d9fde9837eb48a23fc84e1f7d6b4d94d0ba44fb0cba4d9623 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0001] deck=[S2-C0012,S2-C0011,S2-C0006,S2-C0007]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=8cd62c7d6d17dac96b568662211a0569126774be7de23b8cb84bd626d0cf5d9a terminal=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9
+next defender command step=44 revision=44 queued=0 bytes=20839 save=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+pass-future.json step=44 revision=44 queued=0 bytes=20839 save=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child cwd=/tmp/md-007d.hI5XjQ3g/work/pass-pending argv=["/home/metatron/.dotnet/dotnet","/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll","resume","pending","pass","/tmp/md-007d.hI5XjQ3g/child-package","/tmp/md-007d.hI5XjQ3g/saves/pending.json","/tmp/md-007d.hI5XjQ3g/saves/pass-pending-resumed.json"]
+process pid=401 cwd=/tmp/md-007d.hI5XjQ3g/work/pass-pending package=/tmp/md-007d.hI5XjQ3g/child-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+restored step=39 revision=39 queued=0 bytes=19054 save=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1 owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+idle admitted defense step=39 revision=39 queued=1 bytes=19677 save=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":null} Queued->Committed seq=40 rev=40 queued=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da terminal=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f
+resolved defense step=40 revision=40 queued=0 bytes=19364 save=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f owner=a4b4b38511f9421e7f46650bfa46140cd6c6ca5878b109b95d8f0634cd4b4658 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=2efc9a5c1bfc4008e453aa0c9e6d3795ee291c37a8024627e20cff88e12b0df8 terminal=5cd4b872b7b9cb3774a158350461d708bdb8a5706ee602079f0dce8315417c51
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=01aca3dbd018738a74262a40fc1dbf84474b719ac058880afe533c00edb7e92f terminal=66059264b54ec06d60a7dc3240837629aa555ab0f515dacd0c9f6f55c7c93ce4
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=ce70f560a5d1b53753e8cba49ac01299d3e7d177ebbac2209b2c42a66ac6267e terminal=b4eb2503b04427e88676ec7dd31fa658723c91aeb9ccf3ecd89f6cd03ae5c7df
+recycled Discard step=43 revision=43 queued=0 bytes=20279 save=b4eb2503b04427e88676ec7dd31fa658723c91aeb9ccf3ecd89f6cd03ae5c7df owner=506010ae1c485f4d9fde9837eb48a23fc84e1f7d6b4d94d0ba44fb0cba4d9623 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0001] deck=[S2-C0012,S2-C0011,S2-C0006,S2-C0007]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=8cd62c7d6d17dac96b568662211a0569126774be7de23b8cb84bd626d0cf5d9a terminal=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9
+next defender command step=44 revision=44 queued=0 bytes=20839 save=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+pass-pending-resumed.json step=44 revision=44 queued=0 bytes=20839 save=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child pass/pending pid=401 exit=0
+child cwd=/tmp/md-007d.hI5XjQ3g/work/pass-queued argv=["/home/metatron/.dotnet/dotnet","/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll","resume","queued","pass","/tmp/md-007d.hI5XjQ3g/child-package","/tmp/md-007d.hI5XjQ3g/saves/pass-queued.json","/tmp/md-007d.hI5XjQ3g/saves/pass-queued-resumed.json"]
+process pid=409 cwd=/tmp/md-007d.hI5XjQ3g/work/pass-queued package=/tmp/md-007d.hI5XjQ3g/child-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+restored step=39 revision=39 queued=1 bytes=19677 save=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=Queued
+idle admitted defense step=39 revision=39 queued=1 bytes=19677 save=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da owner=59f2ed71c27f2825a49b8ec945bceb2a7c3973824a1271ae325670466a8b29e1 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":null} Queued->Committed seq=40 rev=40 queued=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da terminal=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f
+resolved defense step=40 revision=40 queued=0 bytes=19364 save=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f owner=a4b4b38511f9421e7f46650bfa46140cd6c6ca5878b109b95d8f0634cd4b4658 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+seat1 mythicduel.seat1/command-21 mythicduel.fixture-advance {"token":"d-41"} Queued->Committed seq=41 rev=41 queued=2efc9a5c1bfc4008e453aa0c9e6d3795ee291c37a8024627e20cff88e12b0df8 terminal=5cd4b872b7b9cb3774a158350461d708bdb8a5706ee602079f0dce8315417c51
+seat1 mythicduel.seat1/command-22 mythicduel.fixture-advance {"token":"d-42"} Queued->Committed seq=42 rev=42 queued=01aca3dbd018738a74262a40fc1dbf84474b719ac058880afe533c00edb7e92f terminal=66059264b54ec06d60a7dc3240837629aa555ab0f515dacd0c9f6f55c7c93ce4
+seat1 mythicduel.seat1/command-23 mythicduel.fixture-retain {"token":"d-43","card":"S1-C0007"} Queued->Committed seq=43 rev=43 queued=ce70f560a5d1b53753e8cba49ac01299d3e7d177ebbac2209b2c42a66ac6267e terminal=b4eb2503b04427e88676ec7dd31fa658723c91aeb9ccf3ecd89f6cd03ae5c7df
+recycled Discard step=43 revision=43 queued=0 bytes=20279 save=b4eb2503b04427e88676ec7dd31fa658723c91aeb9ccf3ecd89f6cd03ae5c7df owner=506010ae1c485f4d9fde9837eb48a23fc84e1f7d6b4d94d0ba44fb0cba4d9623 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+Seat2 draw hand=[S2-C0010,S2-C0008,S2-C0004,S2-C0003,S2-C0001] deck=[S2-C0012,S2-C0011,S2-C0006,S2-C0007]
+seat2 mythicduel.seat2/command-21 mythicduel.fixture-play {"token":"d-44","card":"S2-C0010"} Queued->Committed seq=44 rev=44 queued=8cd62c7d6d17dac96b568662211a0569126774be7de23b8cb84bd626d0cf5d9a terminal=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9
+next defender command step=44 revision=44 queued=0 bytes=20839 save=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+pass-queued-resumed.json step=44 revision=44 queued=0 bytes=20839 save=54828ca35fd335b759b6fbffc48cf675821cd2ccd82864edd833dcf9f7ae86c9 owner=9ebecc7de9bab66631f9b2ecae4c9657e738cbab11e1e27d586c9313797f2702 rng=mythicduel.duel/pcg32/1 state=2403951599378468072 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+  fact mythicduel.fixture-turn-started-v1 {"turn":10,"seat":2,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":6,"seat":2,"card":{"value":"S2-C0010"},"definition":{"value":"fixture.raider"}}
+child pass/queued pid=409 exit=0
+live history seed=123; physical cards=24
+seat1 mythicduel.seat1/command-1 mythicduel.fixture-play {"token":"d-1","card":"S1-C0001"} Queued->Committed seq=1 rev=1 queued=667833a68b8fc3f1febf6b6dafd3c84e3bc9b21bb5fa5bc52ddd7f8f06def2bf terminal=70332cdf1af825405a3c26236e489bbd00a20d19bede11801650717ae4842b1c
+paid turn=1 seat=Seat1 card=S1-C0001/fixture.raider cost=1 offerings=1->0 hand=5->4
+seat1 mythicduel.seat1/command-2 mythicduel.fixture-advance {"token":"d-2"} Queued->Committed seq=2 rev=2 queued=9c8f3809e6aa146a96c545fae4336d086cf302a5997c84643c997a686e57be95 terminal=230c9fa199f7ba6b0454ade1b38fb934684b51c35a678adbbed661c1bbe8ee7c
+seat1 mythicduel.seat1/command-3 mythicduel.fixture-advance {"token":"d-3"} Queued->Committed seq=3 rev=3 queued=8c1d89c4f64ab2e18b362a5e1211b43807538c3f4a9e6f8433b0ecf66db60502 terminal=7db4ebe5029ee575bd893f15cbd58660fa24e00132e3ba1b2084301e9482dbf3
+seat1 mythicduel.seat1/command-4 mythicduel.fixture-advance {"token":"d-4"} Queued->Committed seq=4 rev=4 queued=9f02f2b13273b13a0f3d90c527435f5acdc3df2d21abd8d13f4bb64f8043ed5e terminal=195112bceea56ce75a1f4ad049450ba71d3b87f52873cd06f69fdf564896dd53
+turn 1 before Retain Seat1 offerings=0/1 hand=[S1-C0002,S1-C0003,S1-C0004,S1-C0005] deck=[S1-C0006,S1-C0007,S1-C0008,S1-C0009,S1-C0010,S1-C0011,S1-C0012] discard=[] battlefield=[S1-C0001@1:exhausted]
+seat1 mythicduel.seat1/command-5 mythicduel.fixture-retain {"token":"d-5","card":"S1-C0003"} Queued->Committed seq=5 rev=5 queued=a4aa0757c013581c179565846f7e2271d8c7710b5a88e57689ec66ec9e7b5bcd terminal=4b7a7d64d361e7f1e6e4092a01a6baf2fc39212de57efb879d1bccc4c921806d
+seat2 mythicduel.seat2/command-1 mythicduel.fixture-advance {"token":"d-6"} Queued->Committed seq=6 rev=6 queued=d3f6345ffc7c0b4ee226731193104bb5adf47f074c4cc02ab0cc9751cad1f098 terminal=9c7548a8765c9709dbc240adac876f8bba93bfa1998362dddbd930cb56d5d07e
+seat2 mythicduel.seat2/command-2 mythicduel.fixture-advance {"token":"d-7"} Queued->Committed seq=7 rev=7 queued=2a034121670310c1a0f4b71a1b5824f9c738bd0c914996cc2c068a9b3fcdaa35 terminal=84f4330232d7963d25866afde77edda5b0e301d2da9def4219ef95348803fa10
+seat2 mythicduel.seat2/command-3 mythicduel.fixture-advance {"token":"d-8"} Queued->Committed seq=8 rev=8 queued=55e5baf52970485b691d5580cefc8fbc6e631e5d460eb51f9c23731ea996d92b terminal=4b11c4f7180a7491f4813501475c79c907c282142188cdc65264ff716eb69036
+turn 2 before Retain Seat2 offerings=1/1 hand=[S2-C0001,S2-C0002,S2-C0003,S2-C0004,S2-C0005] deck=[S2-C0006,S2-C0007,S2-C0008,S2-C0009,S2-C0010,S2-C0011,S2-C0012] discard=[] battlefield=[]
+seat2 mythicduel.seat2/command-4 mythicduel.fixture-retain {"token":"d-9","card":"S2-C0002"} Queued->Committed seq=9 rev=9 queued=4c303b690096b1310d7d4d48595f6fc3cb3c3dd762f66115c4e8275281dc19d7 terminal=163e64ba3f9b69267e375c6ebc51aec89cd88d7b60fe5fd68b98118760729b7b
+seat1 mythicduel.seat1/command-6 mythicduel.fixture-play {"token":"d-10","card":"S1-C0003"} Queued->Committed seq=10 rev=10 queued=a606b1a4dbb1d94b002c239acfa7a1e43e35734c51d04ea17c42d5be376d0e35 terminal=25538eab3cdd003e262ee43892491838dbe36f9174a4aeb872a3d609c34b527c
+paid turn=3 seat=Seat1 card=S1-C0003/fixture.lookout cost=1 offerings=2->1 hand=5->4
+seat1 mythicduel.seat1/command-7 mythicduel.fixture-advance {"token":"d-11"} Queued->Committed seq=11 rev=11 queued=9b9e6a7fffc8a8277b26f2d2932dc0ffbb486a0b00e1ab98d009419abbbe550d terminal=63d7bbd493c803c2e00d5e4164d93f71a3ab3c399d4c39328615e1ba09b7ac45
+seat1 mythicduel.seat1/command-8 mythicduel.fixture-advance {"token":"d-12"} Queued->Committed seq=12 rev=12 queued=ad28410d5429c1034c48ca790a7306335cbb4b5634b506abd2283dda9f5c316e terminal=4850bc1eb8f4b5b222b264d30092db2bc08da9b24690a702677c16c8f7568041
+seat1 mythicduel.seat1/command-9 mythicduel.fixture-advance {"token":"d-13"} Queued->Committed seq=13 rev=13 queued=4cc16d9538bdd2153695330fcc068c8d6b292be4cb7f981459a708b2e8cf237a terminal=b865f1d7e94efa980a6cd247bc3e4dec2f5a40fe2bc706ae1cf095ffe2f52647
+turn 3 before Retain Seat1 offerings=1/2 hand=[S1-C0006,S1-C0007,S1-C0008,S1-C0009] deck=[S1-C0010,S1-C0011,S1-C0012] discard=[S1-C0002,S1-C0004,S1-C0005] battlefield=[S1-C0001@1:ready,S1-C0003@3:exhausted]
+seat1 mythicduel.seat1/command-10 mythicduel.fixture-retain {"token":"d-14","card":"S1-C0007"} Queued->Committed seq=14 rev=14 queued=b852061f84c89f0b207e9a329832e52a9ceedbd4bb4be4d1c00e90c8eacfc3e7 terminal=304d278cb203bc459b757bd7c7330ab8038b000d2d03a44c3b5da5c0611669a7
+seat2 mythicduel.seat2/command-5 mythicduel.fixture-play {"token":"d-15","card":"S2-C0002"} Queued->Committed seq=15 rev=15 queued=a0702495bc6aead7665633d536f283662af4243bbc6b8ab28308846f09f4ae80 terminal=63b02cb582a78380fa66ec039d93f42e2caccd69a950f75ead5db2c9e885fbd3
+paid turn=4 seat=Seat2 card=S2-C0002/fixture.warden cost=2 offerings=2->0 hand=5->4
+seat2 mythicduel.seat2/command-6 mythicduel.fixture-advance {"token":"d-16"} Queued->Committed seq=16 rev=16 queued=a1739ad5a950097bb83d6d6b3fe59acf022d2fe8e7ad71790005cd96a7c958a3 terminal=ae862f74271ed7f7f253f8ebea28eef4343c4bfe7d2944cd80c767f51f7b1961
+seat2 mythicduel.seat2/command-7 mythicduel.fixture-advance {"token":"d-17"} Queued->Committed seq=17 rev=17 queued=6e6418c3ada3bca738fba6d0bf6f647a60064052b41f38bbd6d1f28c5974a362 terminal=e181d1990f529fd21dc8b31d978fc8fdd6ee636c7945eead2b14155d202b6ba9
+seat2 mythicduel.seat2/command-8 mythicduel.fixture-advance {"token":"d-18"} Queued->Committed seq=18 rev=18 queued=18ffb4dfec0ccca510f1104956ca3676fa0a6fce9465f7f6592d80c116a917d2 terminal=76c81865b5ce17efd82bb092b9a29977c34ed02a974b152bd587df894ce9df8c
+turn 4 before Retain Seat2 offerings=0/2 hand=[S2-C0006,S2-C0007,S2-C0008,S2-C0009] deck=[S2-C0010,S2-C0011,S2-C0012] discard=[S2-C0001,S2-C0003,S2-C0004,S2-C0005] battlefield=[S2-C0002@4:exhausted]
+seat2 mythicduel.seat2/command-9 mythicduel.fixture-retain {"token":"d-19","card":"S2-C0009"} Queued->Committed seq=19 rev=19 queued=b79037d1a2ad5fe82c16decbf452c435d228e98a65ea1653e5589c9adf53a9e9 terminal=94f774b38be0dcfbb2d056ce173ce631b6bc76b86aae049a27355f66ab606ca0
+seat2 mythicduel.seat2/command-10 mythicduel.fixture-play {"token":"d-20","card":"S2-C0009"} Queued->Committed seq=20 rev=20 queued=7b93c2281f4312c19ec18080a6983d4c824c6a4afda632cf85518ce133d2c632 terminal=a33524a313634cf1981a6ccdaa8e1778aed8cb5e8945783328c5dd95c4373190
+paid turn=5 seat=Seat2 card=S2-C0009/fixture.smith cost=2 offerings=3->1 hand=5->4
+seat2 mythicduel.seat2/command-11 mythicduel.fixture-advance {"token":"d-21"} Queued->Committed seq=21 rev=21 queued=1d88cd4b120a9429e498abb7be72dd44b0eb0e2d334929eafaedb127db7f355c terminal=31192af25c255d7cb5b3c5c7c846576033a9123a7a78780c7965c4ab256a3408
+seat2 mythicduel.seat2/command-12 mythicduel.fixture-advance {"token":"d-22"} Queued->Committed seq=22 rev=22 queued=99c05574f11383b78f18792f4ecadc28b8834f67da60149d4cd562c16e28fde6 terminal=f38e04decc2f1210018b1cad58302dd3fca6b41b1721f864be11b11a91284293
+seat2 mythicduel.seat2/command-13 mythicduel.fixture-advance {"token":"d-23"} Queued->Committed seq=23 rev=23 queued=c39a0b9cb09ffebc3368bdc68f65e5a9f9738a1baeb074e099d147731e151728 terminal=d9ba39c2ae1b9327c0784716470996fced8879cb076540703c770af8f476f4de
+turn 5 before Retain Seat2 offerings=1/3 hand=[S2-C0010,S2-C0011,S2-C0012,S2-C0007] deck=[S2-C0006,S2-C0005,S2-C0003,S2-C0001,S2-C0008,S2-C0004] discard=[] battlefield=[S2-C0002@4:ready,S2-C0009@5:exhausted]
+seat2 mythicduel.seat2/command-14 mythicduel.fixture-retain {"token":"d-24","card":"S2-C0010"} Queued->Committed seq=24 rev=24 queued=06527a22a0024a4d2d8c0c149cdd12ae30da8f4ecf2f69036bbda3ac7beeef6c terminal=56824788bd14c6f733ef50a09469f8ee910dcdd6ced7976626f05b7db4ddfe4c
+seat1 mythicduel.seat1/command-11 mythicduel.fixture-advance {"token":"d-25"} Queued->Committed seq=25 rev=25 queued=82901b4d62f4cc53cba8130017621329cb99f303bf9d4d50ed013bceb729f349 terminal=4eec4b47caee8a267d34b1883c741fce11aa457cbc2bf1a5bd0f73e135ba10e1
+seat1 mythicduel.seat1/command-12 mythicduel.fixture-advance {"token":"d-26"} Queued->Committed seq=26 rev=26 queued=233f6701bd470e93fc5ca1f253db2b73c59cb20075902083f50cbf2154d58086 terminal=60d3556db21aaf805f872c75965c5f2081c25826083eddf5a91520ee8fec3fa4
+seat1 mythicduel.seat1/command-13 mythicduel.fixture-advance {"token":"d-27"} Queued->Committed seq=27 rev=27 queued=e0ebfa41893a36726e5f6d6177b1947a72b0fe71d3ac94de5dafcda10ce91c41 terminal=58a0b95f0cfed4f275798dca6dd2bbdfe24cdc4e8579db20bbeaec924fcaf588
+turn 6 before Retain Seat1 offerings=3/3 hand=[S1-C0007,S1-C0010,S1-C0011,S1-C0012,S1-C0008] deck=[S1-C0002,S1-C0009,S1-C0005,S1-C0004,S1-C0006] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-14 mythicduel.fixture-retain {"token":"d-28","card":"S1-C0007"} Queued->Committed seq=28 rev=28 queued=eba013bd85e16bd149de380f33d7f7c4f1e9ac2e548bb61d441ec35979734f06 terminal=fc59ddd3da495e42c8e6b4619e485fc8725d5497b19eb76be31f920785d868a1
+seat2 mythicduel.seat2/command-15 mythicduel.fixture-play {"token":"d-29","card":"S2-C0005"} Queued->Committed seq=29 rev=29 queued=b8ab5731165eeb42979ec3969d06922afa4bb2831bdcee8697c4a0aac155c819 terminal=d229cf82b09f27a37e851e0f6f18282ec36279a850d9282eab64b636c4817891
+paid turn=7 seat=Seat2 card=S2-C0005/fixture.lookout cost=1 offerings=4->3 hand=5->4
+seat2 mythicduel.seat2/command-16 mythicduel.fixture-advance {"token":"d-30"} Queued->Committed seq=30 rev=30 queued=4ca34c70de577f7df1e81259b8e838de23ee2dd16d27d1ee02cac6a8e69b6d50 terminal=738082f546cd5b9a75f1aac4769034027f1d4297580975fb6166f68d3b453785
+seat2 mythicduel.seat2/command-17 mythicduel.fixture-advance {"token":"d-31"} Queued->Committed seq=31 rev=31 queued=f6a560afae620d2fc26dec79fc31fa8feea6b7dfa12374bcaac017640cb29299 terminal=c6cdd5fad8d3b0542ab94f511a9affa31ac271a66792a88bf0a02997a2721a8e
+seat2 mythicduel.seat2/command-18 mythicduel.fixture-advance {"token":"d-32"} Queued->Committed seq=32 rev=32 queued=d3282589637544f326377b23b03ea611a505e760a7e6b5fef802008e68a05f23 terminal=919df3d9f289b9d825adbe4a7c9ec73ab4424db9bd819127aed452d6bc624c9b
+turn 7 before Retain Seat2 offerings=3/4 hand=[S2-C0010,S2-C0006,S2-C0003,S2-C0001] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat2 mythicduel.seat2/command-19 mythicduel.fixture-retain {"token":"d-33","card":"S2-C0010"} Queued->Committed seq=33 rev=33 queued=c38502e06cc19693429ccde05f6e37d459daa9da6e7bf8191903d4bcdefc9440 terminal=4eea4e8a2c17133e38e471f1688d4ff67b1d46f475ba957f3fadfd156268a1fc
+seat1 mythicduel.seat1/command-15 mythicduel.fixture-advance {"token":"d-34"} Queued->Committed seq=34 rev=34 queued=5f2db15fd09df341d9bd7f0b7c55e65ef24e6f4b037735d65a495e1c8c12f3c2 terminal=47c2342451aa53673456e9a478a2b8b4ae2c31451a6d897401e222ddbc80bd7a
+seat1 mythicduel.seat1/command-16 mythicduel.fixture-advance {"token":"d-35"} Queued->Committed seq=35 rev=35 queued=04e3366464d1face16a481cd17a04ab83966a11183491ba15f8f79c264d938be terminal=5385271b1dc6e4fe6403152cd6e3981ab05e83fabc677ca5673cbf16a9748d72
+seat1 mythicduel.seat1/command-17 mythicduel.fixture-advance {"token":"d-36"} Queued->Committed seq=36 rev=36 queued=fd61a33867da6c31e6599a1241801ebd3f702b65020b4ad202a832b2c07ca006 terminal=efed612ba277227d80fbbfd7c4c31a41b9ccdaf70fca28ca465138b7985cb2dd
+turn 8 before Retain Seat1 offerings=4/4 hand=[S1-C0007,S1-C0002,S1-C0009,S1-C0005,S1-C0004] deck=[S1-C0006] discard=[S1-C0010,S1-C0011,S1-C0012,S1-C0008] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+seat1 mythicduel.seat1/command-18 mythicduel.fixture-retain {"token":"d-37","card":"S1-C0007"} Queued->Committed seq=37 rev=37 queued=be7abcd71b0a71aa9398ee4b4915aae3643fbfc2521e1fb5cb4e4c3c675f93eb terminal=3c9ed014658e372a830f1bfbfc18f05d28f8f3d8f15925e9c67ebaa47547e0c9
+seat1 mythicduel.seat1/command-19 mythicduel.fixture-advance {"token":"d-38"} Queued->Committed seq=38 rev=38 queued=f808e1989163041559205f5d6eefbb717bab686d8cd458a9d6452bb8586f5501 terminal=74d610a2e2c8f9a7e7bc02b15f1aae07f430b337cd5e2a10f518ae1890b4ee36
+before declaration Seat1 offerings=5/5 hand=[S1-C0007,S1-C0006,S1-C0010,S1-C0009,S1-C0002] deck=[S1-C0004,S1-C0008,S1-C0005,S1-C0012,S1-C0011] discard=[] battlefield=[S1-C0001@1:ready,S1-C0003@3:ready]
+before declaration Seat2 offerings=3/4 hand=[S2-C0010] deck=[S2-C0008,S2-C0004] discard=[S2-C0011,S2-C0012,S2-C0007,S2-C0006,S2-C0003,S2-C0001] battlefield=[S2-C0002@4:ready,S2-C0009@5:ready,S2-C0005@7:exhausted]
+seat1 mythicduel.seat1/command-20 mythicduel.fixture-attack {"token":"d-39","attacker":"S1-C0001","target":{"kind":"shrine","id":{"value":"S2-1"}}} Queued->Committed seq=39 rev=39 queued=60d357e10ac8e41f4fc581616a4abf095c97e7fa95019e7c55f9271113628811 terminal=9ed34e3d4f6f7d5f879ad53c5fd58974aa8d3b86ff0e11145e25417b0fbf56d1
+pending Seat2 d-40 S1-C0001->S2-1 Block(S2-C0002), Block(S2-C0009), Pass; Seat2 command-19=Committed command-20=unused
+impossible-shrine.json step=39 revision=39 queued=0 bytes=19062 save=802c071abaee7f2eebaf6b4f083152001179da739386b1ec4c5d91d877cb54c7 owner=5590b90b6cb8af2b7b4b775c109b2a875a6e674405911277b46a707147f87723 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+semantic refusal: session.candidate-failed: The decision, attack or result does not match the window. (Parameter 'state')
+seat2 mythicduel.seat2/command-20 mythicduel.fixture-defend {"token":"d-40","blocker":null} Queued->Committed seq=40 rev=40 queued=44e144e614eaf487fbee7e608b5bd940f8fa1811534b97c26e1f3924aa14e0da terminal=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f
+incumbent after original Pass step=40 revision=40 queued=0 bytes=19364 save=e51127efff329aa7124b2ed05e1af67243350251818291d4fcb9f8bb74e2255f owner=a4b4b38511f9421e7f46650bfa46140cd6c6ca5878b109b95d8f0634cd4b4658 rng=mythicduel.duel/pcg32/1 state=15647975878713081657 increment=1948300085656060527
+  fact mythicduel.fixture-played-v1 {"id":1,"seat":1,"card":{"value":"S1-C0001"},"definition":{"value":"fixture.raider"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":2,"seat":2,"offerings":1,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":3,"seat":1,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":2,"seat":1,"card":{"value":"S1-C0003"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":4,"seat":2,"offerings":2,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":3,"seat":2,"card":{"value":"S2-C0002"},"definition":{"value":"fixture.warden"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":5,"seat":2,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":4,"seat":2,"card":{"value":"S2-C0009"},"definition":{"value":"fixture.smith"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":6,"seat":1,"offerings":3,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":7,"seat":2,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-played-v1 {"id":5,"seat":2,"card":{"value":"S2-C0005"},"definition":{"value":"fixture.lookout"}}
+  fact mythicduel.fixture-turn-started-v1 {"turn":8,"seat":1,"offerings":4,"handCount":5}
+  fact mythicduel.fixture-turn-started-v1 {"turn":9,"seat":1,"offerings":5,"handCount":5}
+  fact mythicduel.fixture-combat-v1 {"kind":"attack-declared","seat":1,"attacker":{"value":"S1-C0001"},"target":{"kind":"shrine","id":{"value":"S2-1"}}}
+  fact mythicduel.fixture-combat-v1 {"kind":"shrine-damaged","shrine":{"value":"S2-1"},"amount":3,"totalDamage":3}
+incumbent id=4 retained and original d-40 Pass committed.
+process pid=354 cwd=/tmp/md-007d.hI5XjQ3g/work package=/tmp/md-007d.hI5XjQ3g/parent-package dotnet=/home/metatron/.dotnet/dotnet assembly=/tmp/md-007d.hI5XjQ3g/build/bin/FixtureDefenseCheck/debug/FixtureDefenseCheck.dll
+composition=963084ED9AD302C0CB37620F8EFA9CC19B27C3581AA72724780B14C48284A97F target=net10.0
+runtime=.NET 10.0.12 arch=X64 os=Debian GNU/Linux 13 (trixie)
+dotnet=55117d7d1f27537ee6e7a81b8b9f84f0b50c8cbd2d1d1e21684c31db1518230a
+MythicDuel.App.dll fa2e7b17b81625f9d9a7f04f813742fd992efef728c5bcb9883208330211ac2c
+MythicDuel.Engine.dll f046270fb6676994f69271a1eaab443e784391597b952a9e1627e9db807daf38
+Raqia.Runtime.dll aa462f8e6ac565d3f1f540cb282127acb9abf43b780c43ec5c1f87c742c6cd86
+Raqia.Runtime.Contracts.dll 041cdf4479fe0f24a498d7b0ecdcbe1f9c3e4fe63683981c1239c94acb153822
+Raqia.Kernel.dll 3bf308bd0afd4e771ac0b3b6c42d46227edd37213b463b76f6e7836abb7d5703
+FixtureDefenseCheck.dll 4489fa1aa03e7bc64c834f4a5b98bb7863cc166a2efc2bb3352186f63fcf0cb3
+System.Private.CoreLib.dll 26304a2985357b9ee277f273667fcd9c892edae3ee6eba76f739033e95eb39b3
+README.md 1f3773a4da1cb1071f717fa426d943d64de2f89d1555a862b86869c1a4062f25
+duel.json d3b3b96ddd4451873590055570cdcbcbab760dc2bbcc70bdd483601a6e9175cb
+package.json 1db3facd334234e0725b9a3a5125ccd009d85d642ded4068051273aee40fd4d5
+Both disk boundaries matched uninterrupted control for all three replies.
+parent exit=0 run=/tmp/md-007d.hI5XjQ3g source=cfdd9e03622f6821ad174b72b1dbe5bbb5b67dc1
