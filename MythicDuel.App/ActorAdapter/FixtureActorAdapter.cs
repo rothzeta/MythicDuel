@@ -1,3 +1,4 @@
+using System.Collections.Immutable;
 using MythicDuel.Engine.FixtureCombat.Resolution;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.FixtureTurns;
@@ -23,7 +24,23 @@ internal sealed class FixtureActorAdapter(
     {
         var retained = reader.Read(FixtureProjection.Key)
             ?? throw new InvalidOperationException("The actor has no retained fixture view.");
-        return retained.Value with { Revision = new(checked((ulong)retained.ViewRevision)) };
+        var captured = control.RequestCheckpoint();
+        var checkpoint = captured.Checkpoint
+            ?? throw new InvalidOperationException(captured.Refusal?.Detail ?? "Actor refresh requires an idle fixture boundary.");
+
+        // Admission is visible to this issuer before the next retained publication.
+        var queued = checkpoint.PendingCommands
+            .Where(command => command.Actor == commands.Actor && command.Key.Issuer == commands.Issuer)
+            .Select(command => new FixtureCommandFeedback.Queued(new(command.Key.Command.Value)));
+        var feedback = retained.Value.OwnFeedback.Concat(queued)
+            .OrderBy(receipt => receipt.Key.Value, StringComparer.Ordinal)
+            .ToImmutableArray();
+
+        return retained.Value with
+        {
+            Revision = new(checked((ulong)retained.ViewRevision + (ulong)feedback.Length)),
+            OwnFeedback = feedback,
+        };
     }
 
     public FixtureCommandFeedback Submit(FixtureSubmission submission)

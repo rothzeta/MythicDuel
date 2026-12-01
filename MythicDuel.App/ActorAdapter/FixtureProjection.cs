@@ -3,6 +3,7 @@ using MythicDuel.Engine.FixtureCombat.Calculation;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
+using Raqia.Runtime.Contracts.Commands;
 using Raqia.Runtime.Contracts.Projections;
 using Raqia.Runtime.Projections;
 
@@ -41,8 +42,9 @@ internal static class FixtureProjection
             [.. position.Seats.Select(seat => SeatView(setup, seat))],
             [.. position.For(viewer).Hand.Select(card => CardView(setup, card))],
             pending, decision, position.Result, publicFeedback,
-            [.. receipts.Select(receipt => FixtureActorAdapter.Translate(new(receipt.Key.Command.Value),
-                receipt.Status, receipt.ReasonCode))]);
+            [.. receipts.Where(receipt => receipt.Status != CommandStatus.Queued)
+                .Select(receipt => FixtureActorAdapter.Translate(new(receipt.Key.Command.Value),
+                    receipt.Status, receipt.ReasonCode))]);
     }
 
     private static string DescribeCombat(FixtureCombatFact fact) => fact switch
