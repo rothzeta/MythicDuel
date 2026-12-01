@@ -26,7 +26,8 @@ internal static class FixtureConsole
         using var application = new FixtureSessionApplication(package);
         using var host = application.Create(new(package, seed));
         var session = new FixtureLiveSession(host);
-        Console.WriteLine($"Fixture seed {seed}, composition {application.Identity.AuthoritativeHash}");
+        if (botsOnly)
+            Console.WriteLine($"Fixture seed {seed}, composition {application.Identity.AuthoritativeHash}");
 
         for (var steps = 0; ;)
         {
