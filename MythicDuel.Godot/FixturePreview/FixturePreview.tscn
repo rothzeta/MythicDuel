@@ -1,0 +1,72 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://FixturePreview/FixturePreview.cs" id="1_preview"]
+[ext_resource type="PackedScene" path="res://FixtureScreen/FixtureScreen.tscn" id="2_screen"]
+
+[node name="FixturePreview" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_preview")
+
+[node name="Layout" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PreviewBar" type="MarginContainer" parent="Layout"]
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 18
+
+[node name="Controls" type="VBoxContainer" parent="Layout/PreviewBar"]
+
+[node name="Title" type="Label" parent="Layout/PreviewBar/Controls"]
+text = "MythicDuel · Fixture controls preview"
+theme_override_font_sizes/font_size = 21
+
+[node name="Description" type="Label" parent="Layout/PreviewBar/Controls"]
+text = "Preview only · Choose a sample, switch viewing Seat, and run work after a choice is queued."
+
+[node name="Toolbar" type="HBoxContainer" parent="Layout/PreviewBar/Controls"]
+theme_override_constants/separation = 10
+
+[node name="Combat" type="Button" parent="Layout/PreviewBar/Controls/Toolbar"]
+unique_name_in_owner = true
+text = "Combat sample"
+
+[node name="Defense" type="Button" parent="Layout/PreviewBar/Controls/Toolbar"]
+unique_name_in_owner = true
+text = "Defense sample"
+
+[node name="Retain" type="Button" parent="Layout/PreviewBar/Controls/Toolbar"]
+unique_name_in_owner = true
+text = "Retain sample"
+
+[node name="SampleSeparator" type="VSeparator" parent="Layout/PreviewBar/Controls/Toolbar"]
+
+[node name="Seat1" type="Button" parent="Layout/PreviewBar/Controls/Toolbar"]
+unique_name_in_owner = true
+text = "View Seat 1"
+
+[node name="Seat2" type="Button" parent="Layout/PreviewBar/Controls/Toolbar"]
+unique_name_in_owner = true
+text = "View Seat 2"
+
+[node name="ViewerSeparator" type="VSeparator" parent="Layout/PreviewBar/Controls/Toolbar"]
+
+[node name="Work" type="Button" parent="Layout/PreviewBar/Controls/Toolbar"]
+unique_name_in_owner = true
+text = "Run preview work"
+
+[node name="Separator" type="HSeparator" parent="Layout"]
+
+[node name="FixtureScreen" parent="Layout" instance=ExtResource("2_screen")]
+unique_name_in_owner = true
+layout_mode = 2

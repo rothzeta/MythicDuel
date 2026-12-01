@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://FixtureLive/FixtureLive.cs" id="1_live"]
+[ext_resource type="PackedScene" path="res://FixtureScreen/FixtureScreen.tscn" id="2_screen"]
+
+[node name="FixtureLive" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_live")
+ScreenScene = ExtResource("2_screen")
+
+[node name="Header" type="HBoxContainer" parent="."]
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Header"]
+size_flags_horizontal = 3
+text = "MythicDuel  ·  Fixture rules  ·  Seat 1 vs ranked bot"
+
+[node name="Restart" type="Button" parent="Header"]
+unique_name_in_owner = true
+text = "Restart duel"
+
+[node name="FixtureScreen" parent="." instance=ExtResource("2_screen")]
+layout_mode = 2
