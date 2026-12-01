@@ -28,6 +28,7 @@ public partial class FixtureLive : VBoxContainer
     private HumanChoice? input;
     private HumanChoice? lastHumanChoice;
     private FixtureLiveDiagnostics? diagnostics;
+    private bool suppressLeftRelease;
     private bool restartRequested;
     private bool recreateRequested;
 
@@ -231,6 +232,25 @@ public partial class FixtureLive : VBoxContainer
     }
 
     private void Render() => screen.Render(view, outstanding is not null, latestHumanFeedback);
+
+    public override void _Input(InputEvent @event)
+    {
+        if (@event is not InputEventMouseButton { ButtonIndex: MouseButton.Left } button)
+            return;
+
+        // Controls can change between clicks. Consume the continuation before GUI dispatch.
+        if (button.Pressed)
+        {
+            suppressLeftRelease = button.DoubleClick;
+            if (suppressLeftRelease)
+                GetViewport().SetInputAsHandled();
+        }
+        else if (suppressLeftRelease)
+        {
+            suppressLeftRelease = false;
+            GetViewport().SetInputAsHandled();
+        }
+    }
 
     public override void _UnhandledKeyInput(InputEvent @event)
     {

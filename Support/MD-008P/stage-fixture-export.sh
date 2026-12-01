@@ -14,6 +14,7 @@ managed="$install/data_MythicDuel.Godot_linuxbsd_x86_64"
 package="$install/content/fixture"
 startup="$install/override.cfg"
 required=(
+    "$executable"
     "$install/${stem%.*}.pck"
     "$managed/MythicDuel.Godot.dll"
     "$managed/MythicDuel.Godot.deps.json"
