@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'MythicDuel.Engine.Sim' Or '$(MSBuildProjectName)' == 'MythicDuel.Godot'">
+    <DefineConstants>$(DefineConstants);FIXTURE_EXCHANGE</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'MythicDuel.Engine.Sim' Or '$(MSBuildProjectName)' == 'MythicDuel.Godot'">
+    <Compile Include="$(MSBuildThisFileDirectory)ExchangeScenario.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)../MD-007D/CommandTrace.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)../MD-007D/DefenseScenario.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)../MD-007D/LawfulHistory.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)../MD-006T/ActorComparison.cs" />
+  </ItemGroup>
+</Project>

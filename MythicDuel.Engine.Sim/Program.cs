@@ -51,6 +51,14 @@ class Program
 {
     static void Main(string[] args)
     {
+#if FIXTURE_EXCHANGE
+        if (args is ["--mode", "fixture-exchange", ..])
+        {
+            Environment.ExitCode = Exchange.FixtureExchangeConsole.Run(args[2..]);
+            return;
+        }
+#endif
+
         if (args is ["--mode", "fixture", ..])
         {
             Environment.ExitCode = LiveFixture.FixtureConsole.RunAsync(args[2..]).GetAwaiter().GetResult();

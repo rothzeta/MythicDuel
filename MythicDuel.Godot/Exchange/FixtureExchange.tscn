@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Exchange/FixtureExchange.cs" id="1_exchange"]
+
+[node name="FixtureExchange" type="Node"]
+script = ExtResource("1_exchange")
