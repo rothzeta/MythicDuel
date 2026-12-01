@@ -1,0 +1,56 @@
+
+==> restore
+  Determining projects to restore...
+  Restored /tmp/raqia-assessment/src/Raqia.Runtime.Contracts/Raqia.Runtime.Contracts.csproj (in 161 ms).
+  Restored /tmp/raqia-assessment/tests/Raqia.Foundation.PluginFixture/Raqia.Foundation.PluginFixture.csproj (in 168 ms).
+  Restored /tmp/raqia-assessment/src/Raqia.Runtime/Raqia.Runtime.csproj (in 168 ms).
+  Restored /tmp/raqia-assessment/src/Raqia.Host.Headless/Raqia.Host.Headless.csproj (in 168 ms).
+  Restored /tmp/raqia-assessment/src/Raqia.Kernel/Raqia.Kernel.csproj (in 161 ms).
+  Restored /tmp/raqia-assessment/tests/Raqia.Conformance/Raqia.Conformance.csproj (in 209 ms).
+==> restore passed
+
+==> build
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Raqia.Kernel -> /tmp/raqia-assessment/src/Raqia.Kernel/bin/Debug/net10.0/Raqia.Kernel.dll
+  Raqia.Runtime.Contracts -> /tmp/raqia-assessment/src/Raqia.Runtime.Contracts/bin/Debug/net10.0/Raqia.Runtime.Contracts.dll
+  Raqia.Runtime -> /tmp/raqia-assessment/src/Raqia.Runtime/bin/Debug/net10.0/Raqia.Runtime.dll
+  Raqia.Host.Headless -> /tmp/raqia-assessment/src/Raqia.Host.Headless/bin/Debug/net10.0/Raqia.Host.Headless.dll
+  Raqia.Foundation.PluginFixture -> /tmp/raqia-assessment/tests/Raqia.Foundation.PluginFixture/bin/Debug/net10.0/Raqia.Foundation.PluginFixture.dll
+  Raqia.Conformance -> /tmp/raqia-assessment/tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:08.61
+==> build passed
+
+==> test
+You must install .NET to run this application.
+
+App: /tmp/raqia-assessment/tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance
+Architecture: x64
+App host version: 10.0.12
+.NET location: Not found
+
+The following locations were searched:
+  Application directory:
+    /tmp/raqia-assessment/tests/Raqia.Conformance/bin/Debug/net10.0/
+  Environment variable:
+    DOTNET_ROOT_X64 = <not set>
+    DOTNET_ROOT = <not set>
+  Registered location:
+    /etc/dotnet/install_location_x64 = <not set>
+  Default location:
+    /usr/share/dotnet
+
+Learn more:
+https://aka.ms/dotnet/app-launch-failed
+
+Download the .NET runtime:
+https://aka.ms/dotnet-core-applaunch?missing_runtime=true&arch=x64&rid=linux-x64&os=debian.13&apphost_version=10.0.12
+==> test FAILED (exit 131)
+
+BUILD FAILED: 1 step(s) failed.
+  - test failed with exit code 131.

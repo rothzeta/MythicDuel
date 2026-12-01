@@ -1,5 +1,20 @@
 # Mythic Duel Architecture Dossier
 
+## Status and current plan
+
+This directory preserves the historical custom-engine proposal, including its
+roadmap JSON, illustrative skeleton, project layout and decision records. The
+current implementation authority is the
+[Raqia adoption plan](../docs/plans/raqia-adoption/README.md). Its
+[orchestrator brief](../docs/plans/raqia-adoption/orchestrator.md), user stories
+and specification plans replace the old implementation sequence.
+
+The new direction retains a headless game domain, data-driven content, explicit
+C# rules, actor views and an early human-vs-bot duel. Raqia now supplies generic
+runtime infrastructure. The old equal-seed batch-equality and automatic POC
+deletion instructions are superseded. These files remain design evidence, not
+claims of implemented capabilities or mandatory new abstractions.
+
 This dossier proposes the architecture for the next version of the card game engine.
 
 The central recommendation is:

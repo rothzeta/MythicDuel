@@ -1,5 +1,9 @@
 # 01 — Architecture Overview
 
+Historical proposal. Use the [current Raqia adoption plan](../docs/plans/raqia-adoption/README.md)
+for implementation authority. The headless-domain/presentation separation remains
+useful; Raqia supplies generic runtime services rather than a new bespoke runtime.
+
 ## Executive decision
 
 Do **not** extend the current simulator into the final game engine.

@@ -2,6 +2,55 @@
 
 This repository contains a headless, deterministic .NET 10 simulator for the Mythic Duel v0 ruleset.
 
+## Current development plan
+
+The next version will use Raqia for the simulation runtime and Godot for desktop
+presentation. Implementation is planned, not delivered. Start with the
+[Raqia adoption plan](docs/plans/raqia-adoption/README.md) and its
+[orchestrator brief](docs/plans/raqia-adoption/orchestrator.md): 23 user stories,
+dependency gates, acceptance criteria and six specification plans lead from an
+early fixture duel to full rule/content coverage and a verified desktop build.
+
+`MythicDuel.Core` / `.Sim` / `.Tests` are the working POC and retained reference.
+`MythicDuel.Engine` / `.Engine.Sim` / `.Engine.Tests` are the unfinished V2
+scaffolding; their current outputs and test names do not establish a playable
+replacement. No Godot project exists yet. The commands below run the reference
+POC. See the [inspected baseline](docs/plans/raqia-adoption/baseline.md) for exact
+revisions, checks and limitations.
+
+## Agent setup
+
+This repository uses a pinned **Ruach 0.7.1** snapshot with 15 skills and seven
+role contracts. All roles use Codex: GPT-6.2 Sol for coordination, implementation,
+testing and lighter research/documentation work; GPT-6.2 Astra for architecture,
+review and declared escalation routes. See [routing and maintenance](.agents/README.md)
+and [engineering guidance](AGENTS.md).
+
+Install Git, Bun, Just, Herdr and Codex, and sign in to Codex. In a fresh checkout:
+
+```sh
+just setup
+just agent-check
+just resolve coordinator
+```
+
+After committing the intended changes, launch from an authorized Herdr terminal:
+
+```sh
+just coordinator mythicduel-lead --dry-run
+just coordinator mythicduel-lead
+```
+
+Workers start from committed HEAD; uncommitted files are not copied. Give the
+Coordinator the [migration execution brief](docs/plans/raqia-adoption/orchestrator.md)
+in the returned workspace. These setup commands do not themselves implement the
+migration. `just start ROLE NAME` launches another named role; a declared
+alternative can be selected with `--route ROUTE`. Codex launches use automatic
+approval review with workspace-write. Global configuration is unchanged.
+
+`just agent-check` checks agent setup, not gameplay. The reference build/test/run
+commands below remain the game checks until the migration provides pinned replacements.
+
 ## Purpose
 
 The simulator is intentionally narrow:

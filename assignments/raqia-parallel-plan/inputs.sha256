@@ -1,0 +1,13 @@
+83be5ae5f2218e5c5f74cdc975163b389437ebd19913ba57c0ed1dae699cf702  docs/plans/raqia-adoption/README.md
+077dcb10134bc992410408b6d07780a8cf5e37e47c3670391bdc797edafb7697  docs/plans/raqia-adoption/baseline.md
+47381ff0491e545f6b179fa129232cedf0f0e95febe3391dfbf9778eb95198f6  docs/plans/raqia-adoption/evidence/README.md
+2a30290e0b2b474337f52bcd23b453560221e0d5ccdd5fdac6a99253e5447af4  docs/plans/raqia-adoption/orchestrator.md
+997b9000e5b2d37c0301771a60c996e05e02d44f58645a280bc90fc818bc3784  docs/plans/raqia-adoption/specs/01-runtime-state.md
+cdca752210c33ffce2809f8c5c90d5ce7807df0b065a84546728d9df625f4693  docs/plans/raqia-adoption/specs/02-turns-choices.md
+37ef02ca630c154f16e864b4011e877006f0ca636599cf43f43b1099b663e04a  docs/plans/raqia-adoption/specs/03-actions-views.md
+e4515ef59d15db76c0a0e79b7c4f2e8b3d5785d1c00d8ae4c846b66e177acac3  docs/plans/raqia-adoption/specs/04-content-rules.md
+7c93548811aae1790e667c9a4d53710200520d7a59d2c216c0fc202bf3b84300  docs/plans/raqia-adoption/specs/05-godot-host.md
+530ee83170523592669d281076035598932c6ef23fc449487a69cac53839d56e  docs/plans/raqia-adoption/specs/06-verification-saves.md
+2b4805e1e33436c6a4645e786adc2bf470e4ce164ce55551a169c50f28da85b6  docs/plans/raqia-adoption/stories/01-first-playable.md
+52b7ac8bdad9336a2ee2bd8a1af23f48758d5564ceb59c581a3ecf6e8daecc89  docs/plans/raqia-adoption/stories/02-rules-content.md
+339cecb082d5b177481fab4aca1efe61b2dfb87bfbb8064222217b10cfc1ca16  docs/plans/raqia-adoption/stories/03-delivery.md

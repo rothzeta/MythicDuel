@@ -1,5 +1,9 @@
 # 08 — Development Plan
 
+Historical roadmap, superseded by the [Raqia adoption backlog](../docs/plans/raqia-adoption/README.md).
+Use its story dependencies and milestone gates. Preserve this document as design
+history; its phases are not a current completion tracker.
+
 ## Strategy
 
 Build a new engine cleanly.

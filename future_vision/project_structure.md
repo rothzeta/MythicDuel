@@ -1,5 +1,9 @@
 # Proposed Project Structure
 
+Historical layout. The [Raqia integration specification plan](../docs/plans/raqia-adoption/specs/01-runtime-state.md)
+owns the current proposed boundaries. Create projects only for implementation
+needs; this diagram is not a scaffold-generation checklist.
+
 ## Initial structure
 
 Start with:

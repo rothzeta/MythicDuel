@@ -1,0 +1,5 @@
+# Retain only the four inspected baseline receipts despite the root *.log rule.
+!mythicduel-build.log
+!mythicduel-tests.log
+!raqia-build.log
+!raqia-tests.log

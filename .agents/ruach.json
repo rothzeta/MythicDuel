@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "origin": "https://github.com/rothzeta/ruach.git",
+  "version": "0.7.1",
+  "revision": "a66f7b8475ec20769f8535e981a069e2f5bc63e9",
+  "files": {
+    "agents/architect.md": {
+      "sha256": "f46fac155ae994df2be0b6fb336d3c6f555d43f7ddb3a80facca313a36748d96",
+      "mode": 420
+    },
+    "agents/coordinator.md": {
+      "sha256": "ebe361d544bd37ebe4e1fbaa30a259be0f461904e4756303c3627112005662ef",
+      "mode": 420
+    },
+    "agents/implementer.md": {
+      "sha256": "cac2c632f341f07138c2d90ba469960c734da858db8c46f7c1df1700118e4e66",
+      "mode": 420
+    },
+    "agents/librarian.md": {
+      "sha256": "baef5bb509ad92fc40172fdf1faaa4023992c424535d8729dd9cd09f7018ab5c",
+      "mode": 420
+    },
+    "agents/reviewer.md": {
+      "sha256": "70170a1cc1bfa0c3070e56a930c51876418dc82d9460607f662eac4e29e26c84",
+      "mode": 420
+    },
+    "agents/scout.md": {
+      "sha256": "750eb21d2dc8e11bd7008207fba8d88d5744b789f7d646d939b50c1657db4376",
+      "mode": 420
+    },
+    "agents/tester.md": {
+      "sha256": "63c3de0422165cbd792d8db7b1bd34f4aeb83364d1952fe924dee361b792ff7f",
+      "mode": 420
+    },
+    "ruach-install.ts": {
+      "sha256": "d56626a5bed3523fc47378bc8b1c60949d3671d08c932b6d5747842c94fb5df6",
+      "mode": 493
+    },
+    "ruach/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "ruach/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-changelog/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-changelog/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-changelog/SKILL.md": {
+      "sha256": "9dea4c4d7a4e01b53ffa165d37c4b47ad2b7fda11d47ce01c712394cabc7fba2",
+      "mode": 420
+    },
+    "skills/ruach-changelog/package.json": {
+      "sha256": "2b1405c4055889e0495a7b8e69af721acac335a422a4cb1f8d48e2cc004535bc",
+      "mode": 420
+    },
+    "skills/ruach-changelog/references/harnesses.md": {
+      "sha256": "10fa3749969c1889cf10a53264a6704968aa24fe17420aa28173499e77032ce1",
+      "mode": 420
+    },
+    "skills/ruach-changelog/scripts/changelog.ts": {
+      "sha256": "b20a018b93197e9ce625504ae78cd62094fadc4a5debf00ffe3354fd6d9e31ae",
+      "mode": 420
+    },
+    "skills/ruach-changelog/scripts/register.ts": {
+      "sha256": "ca5a912c9b55af4a546800a03126ab73a50daf8bddb7e3c6b0c26cdc64ef6fde",
+      "mode": 420
+    },
+    "skills/ruach-changelog/tests/changelog.test.ts": {
+      "sha256": "4983be53d049c452b8994fa8bdd5f050d514bee43920ff63da4ce09f28f493d4",
+      "mode": 420
+    },
+    "skills/ruach-debugging/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-debugging/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-debugging/SKILL.md": {
+      "sha256": "9ca84fd3f2adec1de6adb34848a023a9e8af6b8c1dc1f40a735e2d0cf09f59ce",
+      "mode": 420
+    },
+    "skills/ruach-debugging/references/investigation.md": {
+      "sha256": "9818761ed884f16ac1667620e403977a8365848a8b2f722e2d2a906440148f12",
+      "mode": 420
+    },
+    "skills/ruach-handoff/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-handoff/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-handoff/SKILL.md": {
+      "sha256": "59e43c30321167aceaf5b59837db1c5e114c48f4d23bd340c5aa579957569445",
+      "mode": 420
+    },
+    "skills/ruach-handoff/bun.lock": {
+      "sha256": "d564407f51a908c9be1e45c67a5e20c17af80f7a0874a0d0f8495d028451c800",
+      "mode": 420
+    },
+    "skills/ruach-handoff/handoff.schema.json": {
+      "sha256": "b5a3962822d210a79677518fa12faf7c17c3e442368cc7f19882ac4415ab7952",
+      "mode": 420
+    },
+    "skills/ruach-handoff/package.json": {
+      "sha256": "2a8d74b5382dc15387d9ac42af407d0e624904ccb59b90b169ea98baecacfcc9",
+      "mode": 420
+    },
+    "skills/ruach-handoff/references/delivery.md": {
+      "sha256": "a51b9fcdf26fd47184c807dcd76bb22e044c46ffdb9ebbba2d4d8bac45064052",
+      "mode": 420
+    },
+    "skills/ruach-handoff/references/validator.md": {
+      "sha256": "0f8979eb61e80c13b6e42405ca8575daa16b7089ed93901b6ffed14a92449098",
+      "mode": 420
+    },
+    "skills/ruach-handoff/scripts/validate.ts": {
+      "sha256": "313d2acf5b762f239e6bd78c65e66362d15e2d050c7ca96ae2806ed35ea4231e",
+      "mode": 420
+    },
+    "skills/ruach-handoff/tests/validate.test.ts": {
+      "sha256": "9f02be732c33430338fb3c9aef202311e21e3e1443b66cf4cf3cdd928b2778cc",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/SKILL.md": {
+      "sha256": "80b1ccb5825462c55cd584659e80e99c90b751a898b7c639eb7208059bd9aff8",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/agents/openai.yaml": {
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/package.json": {
+      "sha256": "6493d43215064b128358e083fce8b3dff93d0a2890e27d71fe6b4c1fa258758e",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/references/config.md": {
+      "sha256": "ef41c96b3cfdf3f1f71544d96dc60450a7b47d1c9db160f462ef963f22cd5d6b",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/scripts/acceptance.ts": {
+      "sha256": "6516e718b800ddc7eaf71d74148c875ab3a845d90c1a627741dad302388e2612",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/scripts/common.ts": {
+      "sha256": "92487b59adbb723ec708fb816051aaf42f37e8a661bd47e04923871a6dd57855",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/scripts/scope-check.ts": {
+      "sha256": "1f5981ae887c2d80ffe48d2e3e6cc729be67dc5673e535fd02b30388552b627a",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/tests/eval.test.ts": {
+      "sha256": "a26e9ec0ae8af7a491565e3b6261018f48cc09d22f7c6b9b48e9a90530fde027",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/tests/fixtures/assignment.md": {
+      "sha256": "b8bd9824895df0734c121ea280986759737d787a2dd2d1fe577de09f112fb5c0",
+      "mode": 420
+    },
+    "skills/ruach-harness-eval/tests/fixtures/task.ts": {
+      "sha256": "42c23855a6ce2d702c9527bcd575d9dbfa4c4efe25d2f6b26b9af80ee37d3aeb",
+      "mode": 420
+    },
+    "skills/ruach-herdr/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-herdr/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-herdr/SKILL.md": {
+      "sha256": "7d7193b39b10aa19e491d2c56fa167f4d15b489aa4484462ca35933e993dee73",
+      "mode": 420
+    },
+    "skills/ruach-herdr/bun.lock": {
+      "sha256": "23e3ffdb9c847bfc2bc622e9f478b31f980511cdfab7e44c06c75177ec3c266f",
+      "mode": 420
+    },
+    "skills/ruach-herdr/package.json": {
+      "sha256": "fd488bff5a9fb6b6635ca94696fcf566e477d2b31ed3eb2ab56572d01e6c2004",
+      "mode": 420
+    },
+    "skills/ruach-herdr/references/adapters.md": {
+      "sha256": "d0ff0743ec385b1cc37508d97bb04db96197db0c814f58b364a468405882e334",
+      "mode": 420
+    },
+    "skills/ruach-herdr/references/agy.md": {
+      "sha256": "1745501a5fa663ededf6a5c92d39e258d23530cbaa93589e45e79e1c88c597ad",
+      "mode": 420
+    },
+    "skills/ruach-herdr/references/routing.md": {
+      "sha256": "342e6ddf20efbb741e1c58fc6d24e317a5f754cdae113c2c73392eee08eae21d",
+      "mode": 420
+    },
+    "skills/ruach-herdr/references/waiting.md": {
+      "sha256": "5c905ec319b2920ae5c884d0093d1f478a2434037a6fa8e70d757342a25fd422",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/agy.ts": {
+      "sha256": "d0ef7ecbc7db16c160e6e5dd8a537a1e59be44829a2e669965be590a857a5b99",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/claude.ts": {
+      "sha256": "9ad58b8764143958da81d85eef30f714f73081a4e0888cdd85a9c68e92b9122e",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/codex.ts": {
+      "sha256": "25dfbfb5ea09155f647675e1f89f545cb15b768e90cfe854d657620527eec2f3",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/dsh.ts": {
+      "sha256": "ee68d5ee1cbcb9f38dc38e90ee1ae35c0e1be02a81485e46f5f1afd19d8b88a7",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/goose.ts": {
+      "sha256": "5f6730ed4c12ad6c70d96e87ad53c31d807de50d7908e5065a123118a6961992",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/index.ts": {
+      "sha256": "fa877caa627edafe4138ed07e6b09cc85270b731e31563c9996f440cff681eaa",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/omp.ts": {
+      "sha256": "a008e27c8d07722e5141f4641bb00a696bc3d053f2674d629260c6ea723d608a",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/opencode.ts": {
+      "sha256": "06fdf406d5b5469decd5e9e24f30961e4e65f5afeee3cd804b5f7a20d007636c",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/adapters/pi.ts": {
+      "sha256": "8b3f60ff0f816138909207117c53ddcdd2a887c97b8283e85e7bc18f058d809f",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/contracts.ts": {
+      "sha256": "bdf4eb6c36fcf224d25318b09eac79dc108b142e122688edb308d8f7ab4843e2",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/launch-transport.ts": {
+      "sha256": "b52c4e31609e9e7868adc8fa9ccd2b074cf719fed4a48b277b8f577d7532ed2e",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/native-codex.ts": {
+      "sha256": "26e408aa1cc442e09b915f42d07d7db232f972e6e86999aa4f47395a3a5db99b",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/native-launch.ts": {
+      "sha256": "8c6fa379a805acc23caeb43998519dd06d1beca66acb5b0ae1ba59c3eb2943a1",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/native-opencode.ts": {
+      "sha256": "565c6e2772ca5321b2cae9682ee09ad9c2fe036bc305aa488ed29112628392a6",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/process.ts": {
+      "sha256": "3c36525f2f2d08782891dc15d1c4ed3d8999f57f532b55b57d4f9d2d00c16c10",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/routing.ts": {
+      "sha256": "a0b7fd4dec2ab3b75d23157cbfd39ef714ff8098f4dabdb57ef8bcd50a5b45e9",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/skills.ts": {
+      "sha256": "76baaa3c35326fa89c71a2b9d435ba9b9cf0f5d3352d8077821043bada51d790",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/spaces.ts": {
+      "sha256": "51af41ad49f21e3591a8f63d22999c3bcb20fcfce4bbc05bc87feb045a8640d5",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/wait-codex.ts": {
+      "sha256": "a97d39b28760764d53afa09b7e5648eb71e634dea19315d96e79a3a0e4da0b07",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/waiting.ts": {
+      "sha256": "cc61d59c83e79e8bea3c92be712e71ce9eee08badae3bc765b49b65dce023b26",
+      "mode": 420
+    },
+    "skills/ruach-herdr/scripts/worker.ts": {
+      "sha256": "c5632b60dc01a088e24f03d730f59019ce952481e3dae26c812511d6423c6626",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/agy.test.ts": {
+      "sha256": "bef35bcccfe9bbecfbeca18fb16ca5b72c714803a7c7bf36effadbb0a8bbbd8f",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/fake-cli.ts": {
+      "sha256": "1b89483902d46afb29a7efda515022a05f4e9f36359860c42e64e1c902fbf849",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/portable-routing/models.yaml": {
+      "sha256": "24741bd491a059ca239d2ef3fe4b594e7bbed068069d779d821c28018a8126b3",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/portable-routing/roles.yaml": {
+      "sha256": "6589ade3d85f892b2b8b0b4fb20c7d1819e03db248fc28df266d23062e06122d",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/portable-routing/routing.yaml": {
+      "sha256": "4ff6bb936a1d59f5e83290025e1359441c308d1ff2488bd242ea67ff6ba94365",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/routing/models.yaml": {
+      "sha256": "b520a998340f87c2c7944904271c71dae7f0cbd339b4edd73bdebba6107638ab",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/routing/roles.yaml": {
+      "sha256": "21c942e3a2b4067291ce883168edbc09a63607fc8f842a0b89c52e14f2928527",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/routing/routing.yaml": {
+      "sha256": "afd0d76c83ea64f5b53bd04c0ada9edda72d538d56938ec447c632a9e35ed690",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/terminal-client.ts": {
+      "sha256": "0955ebc21cb80d69e69d2a95a61e3cf76cda2c01719434f25e59ab066b85b89b",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/terminal-host.ts": {
+      "sha256": "6ebb296d615798f1e04ec7d88701c77201654e15a0410d1b62f33fb6675b9c80",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/fixtures/terminal-start.ts": {
+      "sha256": "abee9c7ad1f2ab2f7b1f91572e0e81ec8edb526dc08e71eaa20f6d5e11010628",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/launch-transport.test.ts": {
+      "sha256": "f75749bc6ab337083d4c2691b1cce8d95a035590f5bb0194a34b2284e2b1f8c1",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/spaces.test.ts": {
+      "sha256": "d93c9c2bd09fc7c399a169c5086e9cbf562319beef804a73f51263365896c1ee",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/wait-codex.test.ts": {
+      "sha256": "ff3203fe626c7c00e10102f4e935b52b1dde3dc4dc4d7bc300c2b1a5c6e62302",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/waiting.test.ts": {
+      "sha256": "ffba5e52cb011007bdda0e52053bb146ecd8201eb29ff8fbabee345f38fdb0ac",
+      "mode": 420
+    },
+    "skills/ruach-herdr/tests/worker.test.ts": {
+      "sha256": "8ef8605a9a0e36c95e239dac7a42ed4ef27a1e492725bd8b7f5d9965c7be6f9d",
+      "mode": 420
+    },
+    "skills/ruach-librarian/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-librarian/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-librarian/SKILL.md": {
+      "sha256": "4d34415e6255af4e77b85000c47bb5af7e5053bbcedda2372e3437f1b00f9b60",
+      "mode": 420
+    },
+    "skills/ruach-runtime-testing/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-runtime-testing/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-runtime-testing/SKILL.md": {
+      "sha256": "0bccb15ae24324138466641310ede6b14155488438c3c3e9e5a3c624c0eb8621",
+      "mode": 420
+    },
+    "skills/ruach-runtime-testing/references/capabilities.md": {
+      "sha256": "5a00a63a9aa1e89818032361ef2f4904e1f782f1c2def4d021898d7e99f6f098",
+      "mode": 420
+    },
+    "skills/ruach-runtime-testing/references/measurements.md": {
+      "sha256": "e2e0d4e803b2fa72c97f4a4cd91481f8fce76994c2404ba0bee019b8d9b6a4de",
+      "mode": 420
+    },
+    "skills/ruach-simplification/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-simplification/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-simplification/SKILL.md": {
+      "sha256": "6b94d7ed3673c32b9910d98f6fe9958d55a9e53b480c898ce2a1fcebbc532bc3",
+      "mode": 420
+    },
+    "skills/ruach-testing/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-testing/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-testing/SKILL.md": {
+      "sha256": "d0a3b269e7525fe339e7365085cbc30c88ac9f54919b613e15dc8c727f592186",
+      "mode": 420
+    },
+    "skills/ruach-testing/references/verification.md": {
+      "sha256": "7f45a34c594989016eb289c60b338269bb6737939d60a3638588c17f0ad1a918",
+      "mode": 420
+    },
+    "skills/ruach-workflow-bug-hunt/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-workflow-bug-hunt/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-workflow-bug-hunt/SKILL.md": {
+      "sha256": "dd73c05b3c61ada1387b6f7afd8a627e690a7847f4939be11f9d7f6a6b90431c",
+      "mode": 420
+    },
+    "skills/ruach-workflow-bugfix/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-workflow-bugfix/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-workflow-bugfix/SKILL.md": {
+      "sha256": "6c4c93c8b9aca62ccc082819c35bcc758610c4edea4848e12e2d7654c9fba2d7",
+      "mode": 420
+    },
+    "skills/ruach-workflow-council/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-workflow-council/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-workflow-council/SKILL.md": {
+      "sha256": "90e2f3f5e4cdf3edeaab6f5e6d3ccda659e0b14af6a74884995511e0e876d97d",
+      "mode": 420
+    },
+    "skills/ruach-workflow-council/references/rounds.md": {
+      "sha256": "28905800a271d5c762401a7464ea29fbf050958097cb2fe79d15ffbd68c9b564",
+      "mode": 420
+    },
+    "skills/ruach-workflow-feature/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-workflow-feature/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-workflow-feature/SKILL.md": {
+      "sha256": "60dd7698f56c8213505f46bd78243c280c9bb909bc6ea018fce51a7d38ad899b",
+      "mode": 420
+    },
+    "skills/ruach-workflow-knowledge/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-workflow-knowledge/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-workflow-knowledge/SKILL.md": {
+      "sha256": "c2ebc558b89af1cbb44c586917f962516e8058a7fd23d97b620d76cac3bc9d4e",
+      "mode": 420
+    },
+    "skills/ruach-workflow-qa/LICENSE": {
+      "sha256": "aa2ccec297ca553a287ccccb3260c4518770f027f5ac729b633364a6ef6b005f",
+      "mode": 420
+    },
+    "skills/ruach-workflow-qa/PROVENANCE.md": {
+      "sha256": "182e45cacc79384f867d51f39e304277cd71351b219f28881064b047e6cde503",
+      "mode": 420
+    },
+    "skills/ruach-workflow-qa/SKILL.md": {
+      "sha256": "13bb614ee84445e6d41aa7eeb20ce3286dd2bec56112896aefb2f55c59a74433",
+      "mode": 420
+    }
+  }
+}

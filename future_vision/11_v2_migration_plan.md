@@ -1,5 +1,11 @@
 # V2 Engine Incremental Migration Plan
 
+**Superseded.** Execute the [Raqia adoption plan](../docs/plans/raqia-adoption/README.md)
+and [orchestrator brief](../docs/plans/raqia-adoption/orchestrator.md).
+The text below is retained as history. In particular, do not require identical
+equal-seed POC/Raqia batch summaries (their RNG algorithms differ), and do not
+delete the POC projects at cutover. The current plan retains them as reference.
+
 The core skeleton for `MythicDuel.Engine` has been established. To complete the parallel rewrite and achieve parity with the reference simulator, the remaining mechanics must be implemented iteratively.
 
 ## Iteration 1: Core Combat & Damage

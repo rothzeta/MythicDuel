@@ -1,0 +1,14 @@
+
+==> test
+skipped WindowsExtendedRootReadsSameNestedFile (0ms)
+  Test is only supported on Windows
+
+Test run summary: Passed! - /tmp/raqia-assessment/tests/Raqia.Conformance/bin/Debug/net10.0/Raqia.Conformance.dll (net10.0|x64)
+  total: 354
+  failed: 0
+  succeeded: 353
+  skipped: 1
+  duration: 22s 878ms
+==> test passed
+
+BUILD SUCCEEDED: restore, build (zero warnings) and tests all passed.

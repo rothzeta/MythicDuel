@@ -1,0 +1,3 @@
+models:
+  sol: { harness: codex, native_model: gpt-6.2-sol }
+  astra: { harness: codex, native_model: gpt-6.2-astra }

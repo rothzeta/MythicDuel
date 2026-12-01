@@ -1,0 +1,4 @@
+routes:
+  sol-medium: { model: sol, effort: medium }
+  sol-high: { model: sol, effort: high }
+  astra-high: { model: astra, effort: high }

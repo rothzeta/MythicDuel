@@ -1,0 +1,12 @@
+  MythicDuel.Core -> /opt/dev/MythicDuel/MythicDuel.Core/bin/Debug/net10.0/MythicDuel.Core.dll
+  MythicDuel.Engine -> /opt/dev/MythicDuel/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  MythicDuel.Engine.Sim -> /opt/dev/MythicDuel/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll
+  MythicDuel.Engine.Tests -> /opt/dev/MythicDuel/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll
+  MythicDuel.Sim -> /opt/dev/MythicDuel/MythicDuel.Sim/bin/Debug/net10.0/MythicDuel.Sim.dll
+  MythicDuel.Tests -> /opt/dev/MythicDuel/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.26

@@ -1,0 +1,8 @@
+roles:
+  coordinator: { preferred: sol-high, alternatives: [astra-high] }
+  architect: { preferred: astra-high }
+  scout: { preferred: sol-medium }
+  implementer: { preferred: sol-high, alternatives: [astra-high] }
+  reviewer: { preferred: astra-high }
+  tester: { preferred: sol-high, alternatives: [astra-high] }
+  librarian: { preferred: sol-medium }

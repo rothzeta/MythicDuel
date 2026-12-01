@@ -1,0 +1,21 @@
+  Determining projects to restore...
+  Restored /opt/dev/MythicDuel/MythicDuel.Sim/MythicDuel.Sim.csproj (in 172 ms).
+  Restored /opt/dev/MythicDuel/MythicDuel.Core/MythicDuel.Core.csproj (in 161 ms).
+  Restored /opt/dev/MythicDuel/MythicDuel.Engine/MythicDuel.Engine.csproj (in 161 ms).
+  Restored /opt/dev/MythicDuel/MythicDuel.Engine.Sim/MythicDuel.Engine.Sim.csproj (in 171 ms).
+  Restored /opt/dev/MythicDuel/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj (in 2.52 sec).
+  Restored /opt/dev/MythicDuel/MythicDuel.Tests/MythicDuel.Tests.csproj (in 2.52 sec).
+/opt/dev/MythicDuel/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/opt/dev/MythicDuel/MythicDuel.Engine/MythicDuel.Engine.csproj]
+  MythicDuel.Engine -> /opt/dev/MythicDuel/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  MythicDuel.Engine.Tests -> /opt/dev/MythicDuel/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll
+Test run for /opt/dev/MythicDuel/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 30 ms - MythicDuel.Engine.Tests.dll (net10.0)
+  MythicDuel.Core -> /opt/dev/MythicDuel/MythicDuel.Core/bin/Debug/net10.0/MythicDuel.Core.dll
+  MythicDuel.Sim -> /opt/dev/MythicDuel/MythicDuel.Sim/bin/Debug/net10.0/MythicDuel.Sim.dll
+  MythicDuel.Tests -> /opt/dev/MythicDuel/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll
+Test run for /opt/dev/MythicDuel/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    77, Skipped:     0, Total:    77, Duration: 463 ms - MythicDuel.Tests.dll (net10.0)

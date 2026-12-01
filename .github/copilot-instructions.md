@@ -1,5 +1,15 @@
 # Copilot instructions — Mythic Duel v0
 
+## Current scope
+
+The maintainer selected a Raqia-backed domain and a Godot desktop host. Follow
+the [current adoption plan](../docs/plans/raqia-adoption/README.md) and
+[orchestrator brief](../docs/plans/raqia-adoption/orchestrator.md) for that work.
+The guidance below describes the retained v0 reference simulator. Its prohibition
+on UI and its hardcoded-content choices do not prohibit the planned new host or
+validated content packages. Preserve the POC during migration. The old V2 plan's
+equal-seed report equality and automatic POC deletion are superseded.
+
 This repository contains a .NET headless simulation engine for the Mythic Duel card game prototype.
 
 ## Project priority
