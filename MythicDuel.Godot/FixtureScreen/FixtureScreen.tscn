@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://FixtureScreen/FixtureScreen.cs" id="1_screen"]
+
+[node name="FixtureScreen" type="ScrollContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+script = ExtResource("1_screen")
+
+[node name="Margin" type="MarginContainer" parent="."]
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="Content" type="VBoxContainer" parent="Margin"]
+theme_override_constants/separation = 12
+
+[node name="Position" type="Label" parent="Margin/Content"]
+unique_name_in_owner = true
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 2
+
+[node name="Context" type="Label" parent="Margin/Content"]
+unique_name_in_owner = true
+autowrap_mode = 2
+
+[node name="Separator" type="HSeparator" parent="Margin/Content"]
+
+[node name="Columns" type="HBoxContainer" parent="Margin/Content"]
+theme_override_constants/separation = 18
+
+[node name="Board" type="VBoxContainer" parent="Margin/Content/Columns"]
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.55
+theme_override_constants/separation = 10
+
+[node name="Seats" type="HBoxContainer" parent="Margin/Content/Columns/Board"]
+unique_name_in_owner = true
+theme_override_constants/separation = 16
+
+[node name="FeedbackSeparator" type="HSeparator" parent="Margin/Content/Columns/Board"]
+
+[node name="Feedback" type="VBoxContainer" parent="Margin/Content/Columns/Board"]
+unique_name_in_owner = true
+theme_override_constants/separation = 6
+
+[node name="ControlsSeparator" type="VSeparator" parent="Margin/Content/Columns"]
+
+[node name="Player" type="VBoxContainer" parent="Margin/Content/Columns"]
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="Hand" type="VBoxContainer" parent="Margin/Content/Columns/Player"]
+unique_name_in_owner = true
+
+[node name="DecisionSeparator" type="HSeparator" parent="Margin/Content/Columns/Player"]
+
+[node name="Choices" type="VBoxContainer" parent="Margin/Content/Columns/Player"]
+unique_name_in_owner = true
