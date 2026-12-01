@@ -63,20 +63,44 @@ static void CheckPendingDefense(IFixtureHost host)
     Require(defender.Poll(new("attack-X")) is null && attacker.Poll(new("old-reply")) is null &&
         defender.Poll(new("unknown")) is null, "Foreign and unknown keys must have the same observation.");
 
-    var forge = new FixtureSubmission(new("block-C"), decision.Token, new FixtureAction.Block(new("C")));
-    var rejected = new FixtureCommandFeedback.Rejected(forge.Key, FixtureRejection.IllegalChoice);
-    Require(defender.Submit(forge) == rejected && defender.Poll(forge.Key) == rejected,
-        "The authored ineligible reply must have a safe rejection under the same key.");
-
-    var submission = new FixtureSubmission(new("block-A"), decision.Token, block);
-    Require(defender.Submit(submission) == new FixtureCommandFeedback.Queued(submission.Key),
-        "The authored eligible reply must return a queued status and its local key.");
-    _ = host.Step(1);
-    Require(defender.Poll(submission.Key) == new FixtureCommandFeedback.Committed(submission.Key),
-        "The authored terminal feedback must retain the same local key.");
     Console.WriteLine("Pending defense: both seats see X target S2-1 and keep their own hand and feedback.");
     Console.WriteLine("Seat2 choices for D: block A, block B, pass. Seat1 has no choices.");
-    Console.WriteLine("Authored feedback: block-C Rejected (IllegalChoice), block-A Queued then Committed.");
+
+    var forge = new FixtureSubmission(new("block-C"), decision.Token, new FixtureAction.Block(new("C")));
+    CheckReceiptHistory(host, defender, attacker, forge,
+        new FixtureCommandFeedback.Rejected(forge.Key, FixtureRejection.IllegalChoice));
+
+    var submission = new FixtureSubmission(new("block-A"), decision.Token, block);
+    CheckReceiptHistory(host, defender, attacker, submission, new FixtureCommandFeedback.Committed(submission.Key));
+}
+
+static void CheckReceiptHistory(
+    IFixtureHost host,
+    IFixtureActor defender,
+    IFixtureActor attacker,
+    FixtureSubmission submission,
+    FixtureCommandFeedback terminal)
+{
+    var key = submission.Key;
+    Require(defender.Poll(key) is null, $"{key.Value}: poll before submit must be unavailable.");
+    var queued = new FixtureCommandFeedback.Queued(key);
+    Require(defender.Submit(submission) == queued, $"{key.Value}: fresh submit must queue the command.");
+    Require(defender.Poll(key) == queued, $"{key.Value}: poll before step must return the queued receipt.");
+    Require(attacker.Poll(key) is null, $"{key.Value}: queued receipt must be unavailable to the other seat.");
+
+    _ = host.Step(1);
+    Require(defender.Poll(key) == terminal, $"{key.Value}: poll after step must return the expected terminal receipt.");
+    var retry = new FixtureSubmission(key, submission.Token, submission.Action);
+    Require(defender.Submit(retry) == terminal, $"{key.Value}: identical retry must return the stored terminal receipt.");
+    Require(defender.Poll(key) == terminal, $"{key.Value}: polling after retry must retain the terminal receipt.");
+    Require(attacker.Poll(key) is null && defender.Poll(new("unknown")) is null,
+        $"{key.Value}: foreign and unknown keys must remain unavailable after step and retry.");
+
+    var status = terminal is FixtureCommandFeedback.Rejected rejected
+        ? $"Rejected({rejected.Reason})"
+        : nameof(FixtureCommandFeedback.Committed);
+    Console.WriteLine($"Authored {key.Value} receipt went from unavailable to Queued on submit and pre-step poll.");
+    Console.WriteLine($"Authored {key.Value} receipt returned {status} on post-step poll and identical retry.");
 }
 
 static FixtureView Read(IFixtureActor actor)

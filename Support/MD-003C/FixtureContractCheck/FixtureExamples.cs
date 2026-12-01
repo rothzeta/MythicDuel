@@ -39,7 +39,7 @@ internal static class FixtureExamples
             Decision = null,
         };
 
-        return new AuthoredFixture(new AuthoredActor(first, []), new AuthoredActor(second, []));
+        return new AuthoredFixture(first, second, []);
     }
 
     internal static IFixtureHostFactory PendingDefense()
@@ -77,13 +77,12 @@ internal static class FixtureExamples
         };
         var block = new FixtureSubmission(new("block-A"), decision.Token, new FixtureAction.Block(a.Id));
         var forge = new FixtureSubmission(new("block-C"), decision.Token, new FixtureAction.Block(c.Id));
-        var rejected = new FixtureCommandFeedback.Rejected(forge.Key, FixtureRejection.IllegalChoice);
 
-        return new AuthoredFixture(new AuthoredActor(first, []), new AuthoredActor(second,
+        return new AuthoredFixture(first, second,
         [
-            new(block, new FixtureCommandFeedback.Queued(block.Key), new FixtureCommandFeedback.Committed(block.Key)),
-            new(forge, rejected, rejected),
-        ]));
+            new(block, new FixtureCommandFeedback.Committed(block.Key)),
+            new(forge, new FixtureCommandFeedback.Rejected(forge.Key, FixtureRejection.IllegalChoice)),
+        ]);
     }
 
     private static FixtureCardView Card(string id, string definition, string name, int attack, int vitality) =>
@@ -109,32 +108,54 @@ internal static class FixtureExamples
             []);
     }
 
-    private sealed record AuthoredReply(
-        FixtureSubmission Submission,
-        FixtureCommandFeedback OnSubmit,
-        FixtureCommandFeedback OnPoll);
+    private sealed record AuthoredReply(FixtureSubmission Submission, FixtureCommandFeedback Terminal);
 
     private sealed class AuthoredActor(FixtureView view, ImmutableArray<AuthoredReply> replies) : IFixtureActor
     {
+        private readonly Dictionary<FixtureCommandKey, FixtureCommandFeedback> admitted = [];
+
         public FixtureSeat Seat => view.Viewer;
 
         public FixtureView Refresh() => view;
 
-        public FixtureCommandFeedback Submit(FixtureSubmission submission) =>
-            replies.Single(reply => reply.Submission == submission).OnSubmit;
+        public FixtureCommandFeedback Submit(FixtureSubmission submission)
+        {
+            var reply = replies.Single(reply => reply.Submission == submission);
+            var key = reply.Submission.Key;
+            if (admitted.TryGetValue(key, out var existing))
+                return existing;
+
+            var queued = new FixtureCommandFeedback.Queued(key);
+            admitted.Add(key, queued);
+            return queued;
+        }
 
         public FixtureCommandFeedback? Poll(FixtureCommandKey key) =>
-            replies.SingleOrDefault(reply => reply.Submission.Key == key)?.OnPoll
+            admitted.GetValueOrDefault(key)
             ?? view.OwnFeedback.SingleOrDefault(feedback => feedback.Key == key);
+
+        public void PublishTerminalReplies()
+        {
+            foreach (var reply in replies)
+            {
+                var key = reply.Submission.Key;
+                if (admitted.GetValueOrDefault(key) is FixtureCommandFeedback.Queued)
+                    admitted[key] = reply.Terminal;
+            }
+        }
     }
 
-    private sealed class AuthoredFixture(IFixtureActor first, IFixtureActor second) : IFixtureHostFactory
+    private sealed class AuthoredFixture(
+        FixtureView first,
+        FixtureView second,
+        ImmutableArray<AuthoredReply> secondReplies) : IFixtureHostFactory
     {
-        public IFixtureHost Create(FixtureHostOptions options) => new AuthoredHost(first, second);
+        public IFixtureHost Create(FixtureHostOptions options) =>
+            new AuthoredHost(new AuthoredActor(first, []), new AuthoredActor(second, secondReplies));
     }
 
     // Supply authored snapshots and replies at the same interface as the live host.
-    private sealed class AuthoredHost(IFixtureActor first, IFixtureActor second) : IFixtureHost
+    private sealed class AuthoredHost(AuthoredActor first, AuthoredActor second) : IFixtureHost
     {
         public IFixtureActor BindActor(FixtureSeat seat) => seat switch
         {
@@ -143,7 +164,12 @@ internal static class FixtureExamples
             _ => throw new ArgumentOutOfRangeException(nameof(seat)),
         };
 
-        public FixtureStepResult Step(int workLimit) => FixtureStepResult.AwaitingInput;
+        public FixtureStepResult Step(int workLimit)
+        {
+            first.PublishTerminalReplies();
+            second.PublishTerminalReplies();
+            return FixtureStepResult.AwaitingInput;
+        }
 
         public void Close() { }
     }
