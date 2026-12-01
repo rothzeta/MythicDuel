@@ -1,0 +1,46 @@
+DISPLAY=:0 GODOT_PID=934438 XVFB_PID=934433
+window=2097155
+Window 2097155
+  Position: 36,40 (screen: 0)
+  Geometry: 1120x780
+Click (750,377) select River Hunter [X]
+Captured X11 window 2097155: 1120x780
+Saved 01-combat-targets.png
+Click (890,545) attack River Shrine [S2-1]
+Captured X11 window 2097155: 1120x780
+Saved 02-combat-queued.png
+Click (890,545) try the pending disabled target area
+Click (742,88) Run preview work
+Captured X11 window 2097155: 1120x780
+Saved 03-combat-rejected.png
+Click (896,377) select Young Hunter [Y] after rejection
+Click (890,510) attack Young Hunter [C]
+Click (742,88) Run preview work
+Click (220,88) open the defense sample as Seat 1
+Click (889,377) try the defender's control area as Seat 1
+Click (600,88) view as Seat 2
+Captured X11 window 2097155: 1120x780
+Saved 05-defense-seat-2.png
+Click (889,377) block with Stone Guard [A]
+Click (480,88) view as Seat 1 while Seat 2 has a queued command
+Captured X11 window 2097155: 1120x780
+Saved 04-defense-seat-1.png
+Click (600,88) return to Seat 2
+Click (742,88) Run preview work
+Click (220,88) reopen the defense sample
+Click (600,88) view as Seat 2
+Click (889,448) pass block
+Click (742,88) Run preview work
+Click (360,88) open the retain sample
+Captured X11 window 2097155: 1120x780
+Saved 06-retain-choices.png
+Click (889,377) retain Reed Keeper [H1]
+Click (742,88) Run preview work
+Click (360,88) reopen the retain sample
+Click (889,448) retain none
+Click (742,88) Run preview work
+Captured X11 window 2097155: 1120x780
+Saved 07-retain-none-captured.png
+Verified 6 typed submissions and all 30 receipt boundaries from OS click events.
+Godot exit 143 after evidence capture and SIGTERM
+Xvfb exit 0 after private display teardown

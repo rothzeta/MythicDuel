@@ -1,0 +1,51 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+MD008U runtime=.NET 10.0.12
+MD008U view=Seat1 window=Combat
+MD008U capture seat=Seat1 key=preview-1 token=preview-combat-1 action=DeclareAttack { Attacker = FixtureInstanceId { Value = X }, Target = Shrine { Id = FixtureShrineId { Value = S2-1 } } }
+MD008U before-submit key=preview-1 status=Absent
+MD008U submit key=preview-1 status=Queued
+MD008U pre-work-poll key=preview-1 status=Queued
+MD008U post-work-poll key=preview-1 status=Rejected(StaleDecision)
+MD008U identical-retry key=preview-1 status=Rejected(StaleDecision)
+MD008U capture seat=Seat1 key=preview-2 token=preview-combat-2 action=DeclareAttack { Attacker = FixtureInstanceId { Value = Y }, Target = Being { Id = FixtureInstanceId { Value = C } } }
+MD008U before-submit key=preview-2 status=Absent
+MD008U submit key=preview-2 status=Queued
+MD008U pre-work-poll key=preview-2 status=Queued
+MD008U post-work-poll key=preview-2 status=Committed
+MD008U identical-retry key=preview-2 status=Committed
+MD008U view=Seat1 window=PendingDefense
+MD008U view=Seat2 window=PendingDefense
+MD008U capture seat=Seat2 key=preview-3 token=preview-defense-1 action=Block { Blocker = FixtureInstanceId { Value = A } }
+MD008U before-submit key=preview-3 status=Absent
+MD008U submit key=preview-3 status=Queued
+MD008U pre-work-poll key=preview-3 status=Queued
+MD008U view=Seat1 window=PendingDefense
+MD008U view=Seat2 window=PendingDefense
+MD008U post-work-poll key=preview-3 status=Committed
+MD008U identical-retry key=preview-3 status=Committed
+MD008U view=Seat1 window=PendingDefense
+MD008U view=Seat2 window=PendingDefense
+MD008U capture seat=Seat2 key=preview-4 token=preview-defense-1 action=PassBlock { }
+MD008U before-submit key=preview-4 status=Absent
+MD008U submit key=preview-4 status=Queued
+MD008U pre-work-poll key=preview-4 status=Queued
+MD008U post-work-poll key=preview-4 status=Committed
+MD008U identical-retry key=preview-4 status=Committed
+MD008U view=Seat1 window=Retain
+MD008U capture seat=Seat1 key=preview-5 token=preview-retain-1 action=RetainOne { Card = FixtureInstanceId { Value = H1 } }
+MD008U before-submit key=preview-5 status=Absent
+MD008U submit key=preview-5 status=Queued
+MD008U pre-work-poll key=preview-5 status=Queued
+MD008U post-work-poll key=preview-5 status=Committed
+MD008U identical-retry key=preview-5 status=Committed
+MD008U view=Seat1 window=Retain
+MD008U capture seat=Seat1 key=preview-6 token=preview-retain-1 action=RetainNone { }
+MD008U before-submit key=preview-6 status=Absent
+MD008U submit key=preview-6 status=Queued
+MD008U pre-work-poll key=preview-6 status=Queued
+MD008U post-work-poll key=preview-6 status=Committed
+MD008U identical-retry key=preview-6 status=Committed
