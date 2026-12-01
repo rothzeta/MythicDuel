@@ -17,7 +17,7 @@ public partial class Probe : Node
                 : Path.Combine(Path.GetDirectoryName(executable)!, "content", "fixture");
 
             GD.Print($"MD-002 host={(editor ? "editor" : "export")} display={DisplayServer.GetName()} " +
-                $"runtime={RuntimeInformation.FrameworkDescription} cwd={Environment.CurrentDirectory} " +
+                $"runtime={RuntimeInformation.FrameworkDescription} cwd={System.Environment.CurrentDirectory} " +
                 $"executable={executable}");
             ProbeSession.Run(packageRoot, message => GD.Print($"MD-002 {message}"));
             GD.Print("MD-002 PASS");
