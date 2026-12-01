@@ -11,14 +11,14 @@ namespace MythicDuel.Support.MD007D;
 
 internal static partial class Program
 {
-    private static string Commit(FixtureSessionHost host, FixtureSeat seat, int number, string token, FixtureAction action)
+    private static string Commit(FixtureSessionHost host, FixtureSeat seat, int number, FixtureAction action)
     {
-        var request = Prepare(host, seat, number, token, action);
+        var request = Prepare(host, seat, number, action);
         Queue(host, seat, request);
         return Finish(host, seat, request);
     }
 
-    private static FixtureSubmission Prepare(FixtureSessionHost host, FixtureSeat seat, int number, string token, FixtureAction action)
+    private static FixtureSubmission Prepare(FixtureSessionHost host, FixtureSeat seat, int number, FixtureAction action)
     {
         var actor = host.BindActor(seat);
         var raw = host.BindRawCommands(seat);
@@ -27,8 +27,8 @@ internal static partial class Program
         Require(actor.Seat == seat && raw.Actor == FixturePlay.ActorFor(seat) &&
             raw.Issuer.Value == (seat == First ? "mythicduel.seat1" : "mythicduel.seat2") &&
             key.Value == $"command-{number}" && actor.Poll(key) is null && raw.ReadReceipt(new(key.Value)) is null &&
-            decision?.Token.Value == token && decision.Candidates.Any(candidate => candidate.Action == action),
-            $"Expected {seat}'s persistent issuer, unused command-{number} and exact legal {token} input {action}.");
+            decision is not null && decision.Candidates.Any(candidate => candidate.Action == action),
+            $"Expected {seat}'s persistent issuer, unused command-{number} and legal input {action}.");
         return new(key, decision!.Token, action);
     }
 

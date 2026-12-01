@@ -16,186 +16,133 @@ internal static partial class Program
     private const FixtureSeat First = FixtureSeat.Seat1;
     private const FixtureSeat Second = FixtureSeat.Seat2;
     private const ulong Seed = 123;
-    private static readonly FixtureInstanceId X = new("S1-C0001");
-    private static readonly FixtureInstanceId Y = new("S1-C0003");
-    private static readonly FixtureInstanceId A = new("S2-C0002");
-    private static readonly FixtureInstanceId B = new("S2-C0004");
-    private static readonly FixtureInstanceId C = new("S2-C0005");
-    private static readonly FixtureShrineId Shrine = new("S2-1");
-    private static readonly FixtureAction.DeclareAttack Attack = new(X, new FixtureAttackTarget.Shrine(Shrine));
-    private static readonly FixtureCombatFact.AttackDeclared Declared = new(First, X, Attack.Target);
-    private static readonly (string Name, FixtureAction Action)[] Replies =
-        [("block-a", new FixtureAction.Block(A)), ("block-b", new FixtureAction.Block(B)), ("pass", new FixtureAction.PassBlock())];
-
-    private static FixtureSessionHost Declare(FixtureSessionApplication app, string package)
-    {
-        using var dealt = app.Create(new(package, Seed));
-        var start = dealt.Capture();
-        var initial = dealt.ReadPosition();
-        var first = PrepareSide(initial.For(First), 2, 2,
-            [(X, 1, true), (Y, 3, true)], hand: 0, deck: 5);
-        var second = PrepareSide(initial.For(Second), 3, 1,
-            [(A, 2, true), (B, 4, true), (C, 4, false)], hand: 5, deck: 0);
-        var prepared = new DuelPosition(5, Second, FixtureWindow.Retain,
-            [first, second with { Shrines = second.Shrines.SetItem(0, new(Shrine, 4)) }],
-            new(Second, 12), null, null, null);
-        var host = app.Restore(start with
-        {
-            Owners = [start.Owners.Single() with { Data = DuelPositionCodec.Encode(prepared) }],
-        });
-        try
-        {
-            Console.WriteLine($"prepared seed={Seed} turn=5 actor=Seat2 retain d-12; physical cards={app.Setup.Seat1.Cards.Length + app.Setup.Seat2.Cards.Length}");
-            Commit(host, Second, 1, "d-12", new FixtureAction.RetainOne(new("S2-C0001")));
-            Commit(host, First, 1, "d-13", new FixtureAction.Advance());
-            var opening = host.ReadPosition().For(First);
-            Require(opening is { Offerings: 3, StandardAssaultsRemaining: 2 } &&
-                opening.Battlefield.All(being => being is { IsReady: true, Damage: 0 }),
-                "The live Combat entry must offer two slots with both attackers ready.");
-            Commit(host, First, 2, "d-14", Attack);
-            return host;
-        }
-        catch
-        {
-            host.Dispose();
-            throw;
-        }
-    }
-
-    private static DuelSeat PrepareSide(DuelSeat side, int turns, int offerings,
-        (FixtureInstanceId Id, int Entered, bool Ready)[] units, int hand, int deck)
-    {
-        var cards = side.Hand.AddRange(side.Deck);
-        var board = units.Select(unit => new DuelBeing(cards.Single(card => card.Id == unit.Id), unit.Entered, 0, unit.Ready));
-        var supply = cards.Where(card => units.All(unit => unit.Id != card.Id)).ToArray();
-        return side with
-        {
-            PersonalTurn = turns,
-            MaximumOfferings = turns,
-            Offerings = offerings,
-            Battlefield = [.. board],
-            Hand = [.. supply.Take(hand)],
-            Deck = [.. supply.Skip(hand).Take(deck)],
-            Discard = [.. supply.Skip(hand + deck)],
-        };
-    }
 
     private static string CheckPending(FixtureSessionHost host, bool queued)
     {
         var attacker = host.BindActor(First).Refresh();
         var defender = host.BindActor(Second);
         var view = defender.Refresh();
-        Require(attacker.Decision is null && attacker.RequiredActor == Second && attacker.PendingAttack == view.PendingAttack &&
-            view is { Turn: 6, ActiveSeat: First, RequiredActor: Second, Window: FixtureWindow.PendingDefense, Result: null } &&
-            view.PendingAttack == new FixturePendingAttack(X, Shrine) && view.Decision?.Token.Value == "d-15" &&
-            view.Decision.Candidates.SequenceEqual(Replies.Select(reply => new FixtureCandidate(reply.Action, default))),
-            "The live defender must retain the exact published attack, token and ordered free Block A, Block B, Pass options.");
-        var key = new FixtureCommandKey("command-2");
-        var oldKey = new FixtureCommandKey("command-1");
-        var prior = new FixtureCommandFeedback.Committed(oldKey);
-        var admission = new FixtureCommandFeedback.Queued(key);
-        Require(defender.Poll(oldKey) == prior && host.BindActor(First).Poll(key) is FixtureCommandFeedback.Committed &&
-            defender.Poll(key) == (queued ? admission : null) &&
-            view.OwnFeedback.SequenceEqual(queued ? [prior, admission] : [prior]) &&
-            host.NextCommandKey(Second).Value == (queued ? "command-3" : "command-2"),
-            "Seat2 must recover its earlier key and the correct generated key and idle feedback at this split.");
         var position = host.ReadPosition();
+        Require(attacker.Decision is null && attacker.RequiredActor == Second && attacker.PendingAttack == view.PendingAttack &&
+            view is { Turn: DeclarationTurn, ActiveSeat: First, RequiredActor: Second, Window: FixtureWindow.PendingDefense, Result: null } &&
+            view.PendingAttack == new FixturePendingAttack(X, Shrine) &&
+            view.Decision is { } decision && decision.Token == position.Decision?.Token &&
+            decision.Candidates.SequenceEqual(Replies.Select(reply => new FixtureCandidate(reply.Action, default))),
+            "The live defender must retain the exact published attack, token and ordered free Block A, Block B, Pass options.");
+        var key = new FixtureCommandKey($"command-{ReplyNumber}");
+        var prior = new FixtureCommandFeedback.Committed(new($"command-{ReplyNumber - 1}"));
+        var admission = new FixtureCommandFeedback.Queued(key);
+        var declarationKey = new FixtureCommandKey($"command-{DeclarationNumber}");
+        var expectedFeedback = Enumerable.Range(1, ReplyNumber - 1)
+            .Select(number => (FixtureCommandFeedback)new FixtureCommandFeedback.Committed(new($"command-{number}")));
+        if (queued)
+            expectedFeedback = expectedFeedback.Append(admission);
+        Require(defender.Poll(prior.Key) == prior &&
+            host.BindActor(First).Poll(declarationKey) == new FixtureCommandFeedback.Committed(declarationKey) &&
+            defender.Poll(key) == (queued ? admission : null) &&
+            view.OwnFeedback.SequenceEqual(expectedFeedback.OrderBy(feedback => feedback.Key.Value, StringComparer.Ordinal)) &&
+            host.NextCommandKey(Second).Value == $"command-{ReplyNumber + (queued ? 1 : 0)}",
+            "Seat2 must recover its earlier key and the correct generated key and idle feedback at this split.");
         Require(position.PendingAttack == new DuelPendingAttack(X, Shrine, Second, FixtureWindow.Combat) &&
-            position.For(First) is { Offerings: 3, StandardAssaultsRemaining: 1 } &&
-            position.For(Second) is { Offerings: 1, Deck.IsEmpty: true, Discard.Length: 8 } &&
+            position.For(First) is { Offerings: 5, StandardAssaultsRemaining: 1 } &&
+            position.For(Second) is { Offerings: 3, Deck.Length: 2, Discard.Length: 6 } &&
             position.For(First).Battlefield.Single(unit => unit.Card.Id == X) is { IsReady: false, Damage: 0 } &&
             position.Seats.SelectMany(side => side.Battlefield).All(being => being.Damage == 0) &&
-            position.For(Second).Shrines.Select(shrine => shrine.Damage).SequenceEqual([4, 0, 0]),
+            position.Seats.SelectMany(side => side.Shrines).All(shrine => shrine.Damage == 0),
             "Declaration alone must exhaust X, charge one slot, keep all damage unchanged and retain Combat as the resume window.");
         var checkpoint = host.Capture();
-        Require(checkpoint.Execution is { Step.Value: 3, Revision.Value: 3 } &&
+        CheckOpeningFacts(checkpoint);
+        Require(checkpoint.Execution is { Step.Value: DeclarationStep, Revision.Value: DeclarationStep } &&
             checkpoint.PendingCommands.Length == (queued ? 1 : 0) &&
-            checkpoint.UndeliveredFacts.Length == 2 &&
-            FixtureTurnActions.DecodeTurnStarted(checkpoint.UndeliveredFacts[0]) == new FixtureTurnStarted(6, First, 3, 5) &&
-            FixtureCombatFacts.Decode(checkpoint.UndeliveredFacts[1]) == Declared,
-            "The split must retain the pre-save turn start and exactly one declaration.");
-        Console.WriteLine($"pending Seat2 d-15 {X.Value}->{Shrine.Value} Block({A.Value}), Block({B.Value}), Pass; " +
-            $"Seat2 command-1=Committed command-2={(queued ? "Queued" : "unused")}");
+            checkpoint.UndeliveredFacts.Length == OpeningFacts.Length + 1 &&
+            FixtureCombatFacts.Decode(checkpoint.UndeliveredFacts[^1]) == Declared,
+            "The split must retain the live opening history and exactly one declaration.");
+        Console.WriteLine($"pending Seat2 {view.Decision!.Token.Value} {X.Value}->{Shrine.Value} Block({A.Value}), Block({B.Value}), Pass; " +
+            $"Seat2 {prior.Key.Value}=Committed {key.Value}={(queued ? "Queued" : "unused")}");
         return Views(host);
     }
 
-    private static FixtureSubmission Reply(FixtureAction action) => new(new("command-2"), new("d-15"), action);
+    private static FixtureSubmission Reply(FixtureSessionHost host, FixtureAction action) =>
+        new(new($"command-{ReplyNumber}"), host.BindActor(Second).Refresh().Decision!.Token, action);
 
     private static string Continue(FixtureSessionHost host, FixtureSubmission request, Checkpoint queued)
     {
         var trace = new List<string> { Describe("idle admitted defense", queued) };
         trace.Add(Finish(host, Second, request));
         var resolved = host.Capture();
-        CheckResolved(host, request.Action);
+        CheckResolved(host, request);
         Require(resolved.RandomStreams.SequenceEqual(queued.RandomStreams), "Combat must preserve the owned RNG.");
         trace.Add(Describe("resolved defense", resolved));
 
-        trace.Add(Commit(host, First, 3, "d-16", new FixtureAction.Advance()));
-        trace.Add(Commit(host, First, 4, "d-17", new FixtureAction.Advance()));
+        trace.Add(Commit(host, First, DeclarationNumber + 1, new FixtureAction.Advance()));
+        trace.Add(Commit(host, First, DeclarationNumber + 2, new FixtureAction.Advance()));
         var before = host.ReadPosition().For(Second);
         var preDraw = host.Capture();
         Require(preDraw.UndeliveredFacts.SequenceEqual(resolved.UndeliveredFacts) &&
             preDraw.RandomStreams.SequenceEqual(queued.RandomStreams) &&
-            before is { Deck.IsEmpty: true, Discard.Length: >= 8 } &&
-            before.Hand.Single().Id.Value == "S2-C0001", "The next Draw must need a real multi-card recycle.");
+            before.Deck.Length == 2 && before.Discard.Length == (request.Action == new FixtureAction.Block(B) ? 7 : 6) &&
+            before.Hand.Single().Id == SecondRetain, "The next Draw must need two cards from a real multi-card recycle.");
 
-        trace.Add(Commit(host, First, 5, "d-18", new FixtureAction.RetainOne(new("S1-C0002"))));
+        trace.Add(Commit(host, First, DeclarationNumber + 3, new FixtureAction.RetainOne(FirstRetain)));
         var after = host.ReadPosition();
         var drawn = after.For(Second);
         var recycled = host.Capture();
         var stream = recycled.RandomStreams.Single();
         var prior = queued.RandomStreams.Single();
-        Require(after is { Turn: 7, ActiveSeat: Second, Window: FixtureWindow.Main1, Decision.Token.Value: "d-19" } &&
-            drawn is { PersonalTurn: 4, Offerings: 4, Discard.IsEmpty: true, Hand.Length: 5 } &&
-            drawn.Hand[0] == before.Hand[0] &&
-            drawn.Hand.Skip(1).Concat(drawn.Deck).ToHashSet().SetEquals(before.Discard) &&
-            drawn.Deck.Length + 4 == before.Discard.Length &&
+        Require(after is { Turn: 10, ActiveSeat: Second, Window: FixtureWindow.Main1, Decision.Actor: Second } &&
+            drawn is { PersonalTurn: 5, Offerings: 5, Discard.IsEmpty: true, Hand.Length: 5 } &&
+            drawn.Hand.Take(3).SequenceEqual(before.Hand.Concat(before.Deck)) &&
+            drawn.Hand.Skip(3).Concat(drawn.Deck).ToHashSet().SetEquals(before.Discard) &&
+            drawn.Deck.Length + 2 == before.Discard.Length &&
             drawn.Battlefield.All(being => being is { IsReady: true, Damage: 0 }) &&
             drawn.Shrines.SequenceEqual(before.Shrines) &&
             stream.Stream == prior.Stream && stream.Algorithm == prior.Algorithm &&
             stream.Increment == prior.Increment && stream.State != prior.State &&
             recycled.UndeliveredFacts.Length == resolved.UndeliveredFacts.Length + 1 &&
             recycled.UndeliveredFacts.Take(resolved.UndeliveredFacts.Length).SequenceEqual(resolved.UndeliveredFacts) &&
-            FixtureTurnActions.DecodeTurnStarted(recycled.UndeliveredFacts[^1]) == new FixtureTurnStarted(7, Second, 4, 5),
-            "The real Draw must recycle the exact Discard, preserve the retained card and advance the owned RNG once through the shuffle.");
+            FixtureTurnActions.DecodeTurnStarted(recycled.UndeliveredFacts[^1]) == new FixtureTurnStarted(10, Second, 5, 5),
+            "Draw must keep the retained card and old Deck order, recycle the exact Discard and advance the owned RNG.");
         trace.Add(Describe("recycled Discard", recycled));
         Console.WriteLine($"Seat2 draw hand=[{string.Join(',', drawn.Hand.Select(card => card.Id.Value))}] " +
             $"deck=[{string.Join(',', drawn.Deck.Select(card => card.Id.Value))}]");
 
-        trace.Add(Commit(host, Second, 3, "d-19", new FixtureAction.Play(new("S2-C0001"))));
+        trace.Add(Commit(host, Second, ReplyNumber + 1, new FixtureAction.Play(SecondRetain)));
         var future = host.Capture();
         var played = host.ReadPosition().For(Second);
-        Require(played is { Offerings: 3, Hand.Length: 4 } &&
-            played.Battlefield.Single(being => being.Card.Id.Value == "S2-C0001") is
-            { EnteredOnTurn: 7, IsReady: false, Damage: 0 } &&
+        Require(played is { Offerings: 4, Hand.Length: 4 } &&
+            played.Battlefield.Single(being => being.Card.Id == SecondRetain) is
+            { EnteredOnTurn: 10, IsReady: false, Damage: 0 } &&
             played.Hand.SequenceEqual(drawn.Hand.Skip(1)) && played.Deck.SequenceEqual(drawn.Deck) &&
             played.Shrines.SequenceEqual(drawn.Shrines) && future.RandomStreams.SequenceEqual(recycled.RandomStreams) &&
             future.UndeliveredFacts.Length == recycled.UndeliveredFacts.Length + 1 &&
             future.UndeliveredFacts.Take(recycled.UndeliveredFacts.Length).SequenceEqual(recycled.UndeliveredFacts) &&
-            FixturePlay.DecodeFact(future.UndeliveredFacts[^1]) == new DuelPlayFact(1, Second, new("S2-C0001"), new("fixture.raider")),
+            FixturePlay.DecodeFact(future.UndeliveredFacts[^1]) == new DuelPlayFact(6, Second, SecondRetain, new("fixture.raider")),
             "The same restored defender must issue a fresh Play and append exactly its expected fact.");
         trace.Add(Describe("next defender command", future));
         return string.Join('\n', trace);
     }
 
-    private static void CheckResolved(FixtureSessionHost host, FixtureAction action)
+    private static void CheckResolved(FixtureSessionHost host, FixtureSubmission reply)
     {
         var checkpoint = host.Capture();
         var position = host.ReadPosition();
         var first = position.For(First);
         var second = position.For(Second);
-        Require(checkpoint.Execution is { Step.Value: 4, Revision.Value: 4 } && checkpoint.PendingCommands.IsEmpty &&
+        Require(checkpoint.Execution is { Step.Value: DeclarationStep + 1, Revision.Value: DeclarationStep + 1 } &&
+            checkpoint.PendingCommands.IsEmpty &&
             position is
             {
-                Turn: 6, ActiveSeat: First, Window: FixtureWindow.Combat, PendingAttack: null, Result: null,
-                Decision.Token.Value: "d-16"
+                Turn: DeclarationTurn, ActiveSeat: First, Window: FixtureWindow.Combat, PendingAttack: null, Result: null,
+                Decision.Actor: First
             } &&
-            first is { Offerings: 3, StandardAssaultsRemaining: 1 } && second.Offerings == 1 &&
-            host.BindActor(Second).Refresh().Decision is null && host.NextCommandKey(Second).Value == "command-3",
+            position.Decision.Token != reply.Token &&
+            first is { Offerings: 5, StandardAssaultsRemaining: 1 } && second.Offerings == 3 &&
+            host.BindActor(Second).Refresh().Decision is null && host.NextCommandKey(Second).Value == $"command-{ReplyNumber + 1}",
             "Exactly one reply must consume the token and return to Seat1 Combat without another charge.");
+        var action = reply.Action;
         var blockedA = action == new FixtureAction.Block(A);
         var blockedB = action == new FixtureAction.Block(B);
-        var shrineDamage = action is FixtureAction.PassBlock ? 7 : 4;
+        var shrineDamage = action is FixtureAction.PassBlock ? 3 : 0;
         (FixtureInstanceId Id, int Damage, bool Ready)[] expectedAttackers =
             blockedB ? [(Y, 0, true)] : [(X, blockedA ? 1 : 0, false), (Y, 0, true)];
         (FixtureInstanceId Id, int Damage, bool Ready)[] expectedDefenders =
@@ -207,7 +154,8 @@ internal static partial class Program
             first.Shrines.All(shrine => shrine.Damage == 0) &&
             second.Shrines.Select(shrine => shrine.Damage).SequenceEqual([shrineDamage, 0, 0]),
             "The resolution must match the oracle's exact readiness, damage and Discard outcomes.");
-        var targets = expectedDefenders.Select(being => new FixtureAttackTarget.Being(being.Id)).Cast<FixtureAttackTarget>()
+        var targets = expectedDefenders.OrderBy(being => being.Id.Value, StringComparer.Ordinal)
+            .Select(being => new FixtureAttackTarget.Being(being.Id)).Cast<FixtureAttackTarget>()
             .Concat(second.Shrines.Select(shrine => new FixtureAttackTarget.Shrine(shrine.Id)));
         var expectedOffers = targets.Select(target => new FixtureCandidate(new FixtureAction.DeclareAttack(Y, target), new(0, 0, 1)))
             .Append(new(new FixtureAction.Advance(), default));
@@ -222,13 +170,12 @@ internal static partial class Program
             FixtureAction.Block =>
                 [Declared, new FixtureCombatFact.BeingDamaged(B, 3, 3), new FixtureCombatFact.BeingDamaged(X, 2, 2),
                     new FixtureCombatFact.BeingDiscarded(B, Second), new FixtureCombatFact.BeingDiscarded(X, First)],
-            FixtureAction.PassBlock => [Declared, new FixtureCombatFact.ShrineDamaged(Shrine, 3, 7)],
+            FixtureAction.PassBlock => [Declared, new FixtureCombatFact.ShrineDamaged(Shrine, 3, 3)],
             _ => throw new InvalidOperationException("Expected a defense action."),
         };
-        Require(checkpoint.UndeliveredFacts.Length == expectedFacts.Length + 1 &&
-            FixtureTurnActions.DecodeTurnStarted(checkpoint.UndeliveredFacts[0]) == new FixtureTurnStarted(6, First, 3, 5) &&
-            checkpoint.UndeliveredFacts.Skip(1).Select(FixtureCombatFacts.Decode).SequenceEqual(expectedFacts),
-            "Ordered facts must contain the pre-split turn start, one declaration and exactly the chosen resolution.");
+        CheckOpeningFacts(checkpoint);
+        Require(checkpoint.UndeliveredFacts.Skip(OpeningFacts.Length).Select(FixtureCombatFacts.Decode).SequenceEqual(expectedFacts),
+            "The live history must be followed by one declaration and exactly the chosen resolution.");
     }
 
     private static (FixtureInstanceId, int, bool) BeingState(DuelBeing being) => (being.Card.Id, being.Damage, being.IsReady);
@@ -240,6 +187,7 @@ internal static partial class Program
         var actor = holder.BindActor(Second);
         var id = holder.InstanceId;
         var view = CheckPending(holder, queued: false);
+        var pass = Reply(holder, new FixtureAction.PassBlock());
         var good = File.ReadAllBytes(validSave);
         Require(good.AsSpan().SequenceEqual(Capture(holder)), "The incumbent must start from the identical valid defense.");
         var before = Directory.EnumerateFiles(saves).ToDictionary(path => path, path => Hash(File.ReadAllBytes(path)));
@@ -274,17 +222,16 @@ internal static partial class Program
             Console.WriteLine($"semantic refusal: {error.Message}");
         }
         Require(ReferenceEquals(holder, incumbent) && holder.InstanceId == id &&
-            ReferenceEquals(holder.BindActor(Second), actor) && actor.Refresh().Decision?.Token.Value == "d-15" &&
+            ReferenceEquals(holder.BindActor(Second), actor) && actor.Refresh().Decision?.Token == pass.Token &&
             Views(holder) == view && Capture(holder).AsSpan().SequenceEqual(good),
             "A failed restore must preserve the incumbent, original defending port, decision and full checkpoint.");
-        var pass = Reply(new FixtureAction.PassBlock());
-        Require(actor.Refresh().Decision!.Token == pass.Token, "Answer the incumbent's original token.");
-        Commit(holder, Second, 2, pass.Token.Value, pass.Action);
-        CheckResolved(holder, pass.Action);
+        Queue(holder, Second, pass);
+        Finish(holder, Second, pass);
+        CheckResolved(holder, pass);
         Describe("incumbent after original Pass", holder.Capture());
         Require(before.All(entry => Hash(File.ReadAllBytes(entry.Key)) == entry.Value) &&
             File.ReadAllBytes(impossible).AsSpan().SequenceEqual(bytes) && PackageHashes(package) == packageBefore,
             "Semantic refusal and incumbent play must preserve all existing files and the package.");
-        Console.WriteLine($"incumbent id={id.Value} retained and original d-15 Pass committed.");
+        Console.WriteLine($"incumbent id={id.Value} retained and original {pass.Token.Value} Pass committed.");
     }
 }

@@ -54,7 +54,7 @@ internal static partial class Program
                 Require(File.ReadAllBytes(pending).AsSpan().SequenceEqual(Capture(host)),
                     "Every independent control must reach the same published pending save.");
 
-            var request = Prepare(host, Second, 2, "d-15", action);
+            var request = Prepare(host, Second, ReplyNumber, action);
             Queue(host, Second, request);
             var queuedView = CheckPending(host, queued: true);
             var queued = Path.Combine(saves, $"{answer}-queued.json");
@@ -119,10 +119,10 @@ internal static partial class Program
         Describe("restored", host.Capture());
         File.WriteAllText("boundary-view.json", CheckPending(host, queued: split == "queued"));
 
-        var request = Reply(action);
+        var request = Reply(host, action);
         if (split == "pending")
         {
-            Require(Prepare(host, Second, 2, "d-15", action) == request,
+            Require(Prepare(host, Second, ReplyNumber, action) == request,
                 "Restore must recover the exact unused reply key and token.");
             Queue(host, Second, request);
             CheckPending(host, queued: true);
