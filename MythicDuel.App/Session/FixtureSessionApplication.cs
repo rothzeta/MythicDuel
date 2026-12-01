@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.Json;
 using MythicDuel.App.ActorAdapter;
 using MythicDuel.App.FixtureHostContract;
+using MythicDuel.Engine.FixtureCombat.Resolution;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
@@ -107,6 +108,7 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
         var completedStep = checkpoint?.Execution.Step ?? default;
         var decisionBoundary = operations.Revision;
         var handlers = FixtureTurnActions.Handlers(owner).Add(new FixturePlay(owner, Setup))
+            .AddRange(FixtureCombatActions.Handlers(owner, Setup))
             .Select(handler => new PublishedDecisionHandler(handler, () => decisionBoundary));
         var services = new SessionServices(
             (stage, step) =>
@@ -193,6 +195,10 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
             FixtureTurnActions.AdvanceId.Value,
             FixtureTurnActions.RetainId.Value,
             FormattableString.Invariant($"turn-actions-v{FixtureTurnActions.PayloadVersion}"),
+            FixtureCombatActions.AttackId.Value,
+            FixtureCombatActions.DefendId.Value,
+            FormattableString.Invariant($"combat-actions-v{FixtureCombatActions.PayloadVersion}"),
+            FixtureCombatFacts.Schema.Value,
             FixtureProjection.Key.Id.Value,
             FormattableString.Invariant($"projection-v{FixtureProjection.Key.SchemaVersion}"),
             new Pcg32RandomProvider().Algorithm.ToString(),
@@ -209,7 +215,9 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
     {
         public ActorId Actor => actor;
 
-        public ImmutableArray<ActionDescriptor> Actions => FixtureTurnActions.Descriptors;
+        public ImmutableArray<ActionDescriptor> Actions { get; } =
+            [.. FixtureTurnActions.Descriptors.Concat(FixtureCombatActions.Descriptors)
+                .OrderBy(descriptor => descriptor.Id.Value, StringComparer.Ordinal)];
 
         public ActionAvailability? Evaluate(ActionId action)
         {
@@ -223,6 +231,8 @@ public sealed class FixtureSessionApplication : IFixtureHostFactory, IDisposable
                 FixtureAction.Play => action == FixturePlay.ActionId,
                 FixtureAction.Advance => action == FixtureTurnActions.AdvanceId,
                 FixtureAction.RetainOne or FixtureAction.RetainNone => action == FixtureTurnActions.RetainId,
+                FixtureAction.DeclareAttack => action == FixtureCombatActions.AttackId,
+                FixtureAction.Block or FixtureAction.PassBlock => action == FixtureCombatActions.DefendId,
                 _ => false,
             });
             return new(action, available, []);

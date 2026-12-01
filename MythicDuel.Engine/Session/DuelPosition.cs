@@ -1,5 +1,7 @@
 using System.Collections.Immutable;
 using System.Globalization;
+using System.Text.Json.Serialization;
+using MythicDuel.Engine.FixtureCombat.Calculation;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.Ids;
 
@@ -48,6 +50,9 @@ public sealed record DuelPosition(
     FixtureWin? Result,
     DuelPlayFact? LastPlay)
 {
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public ImmutableArray<FixtureCombatFact> LastCombat { get; init; }
+
     public DuelSeat For(FixtureSeat seat) => seat switch
     {
         FixtureSeat.Seat1 => Seats[0],

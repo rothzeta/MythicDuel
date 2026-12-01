@@ -36,6 +36,7 @@ public static class FixtureTurnRules
         {
             Window = window,
             Decision = new(actor, checked(previous.Version + 1)),
+            LastCombat = default,
         };
     }
 

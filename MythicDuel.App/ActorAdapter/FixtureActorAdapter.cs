@@ -1,3 +1,4 @@
+using MythicDuel.Engine.FixtureCombat.Resolution;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
@@ -30,7 +31,8 @@ internal sealed class FixtureActorAdapter(
         if (IsClosed)
             return new FixtureCommandFeedback.Rejected(submission.Key, FixtureRejection.SessionClosed);
 
-        return FixturePlay.TryEncode(submission, out var request) || FixtureTurnActions.TryEncode(submission, out request)
+        return FixturePlay.TryEncode(submission, out var request) || FixtureTurnActions.TryEncode(submission, out request) ||
+            FixtureCombatActions.TryEncode(submission, out request)
             ? Translate(commands.Submit(request))
             : new FixtureCommandFeedback.Rejected(submission.Key, FixtureRejection.InvalidSubmission);
     }

@@ -1,3 +1,4 @@
+using MythicDuel.Engine.FixtureCombat.Resolution;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.FixtureTurns;
 using Raqia.Kernel;
@@ -85,6 +86,9 @@ public sealed class DuelOwner(FixtureSetup setup) : IStateOwner<DuelPosition>
         if (state.LastPlay is { } play && (play.Id < 1 ||
             !cards.Any(card => card.Id == play.Card && card.Definition == play.Definition && card.Owner == play.Seat)))
             return "The public play must reference a card in the duel.";
+
+        if (!FixtureCombatFacts.IsPublic(state))
+            return "The latest combat facts must reference public zones and outcomes.";
 
         return ValidContinuation(state) ? null : "The decision, attack or result does not match the window.";
     }

@@ -1,5 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using System.Text.Json.Serialization.Metadata;
+using MythicDuel.Engine.FixtureCombat.Resolution;
 using Raqia.Runtime.Contracts;
 
 namespace MythicDuel.Engine.Session;
@@ -23,6 +25,7 @@ internal static class FixtureEncoding
         RespectRequiredConstructorParameters = true,
         RespectNullableAnnotations = true,
         IgnoreReadOnlyProperties = true,
+        TypeInfoResolver = new DefaultJsonTypeInfoResolver { Modifiers = { FixtureCombatFacts.ConfigureJsonType } },
     };
 
     internal static CanonicalPayload Encode<T>(T value) =>

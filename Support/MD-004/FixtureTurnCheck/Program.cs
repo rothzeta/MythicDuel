@@ -76,9 +76,23 @@ internal static partial class Program
             else
                 Commit(host, actor, new FixtureAction.Advance());
             var combat = RequireWindow(actor, FixtureWindow.Combat, turn);
+            var finish = new FixtureCandidate(new FixtureAction.Advance(), default);
+            FixtureCandidate[] combatChoices = [finish];
+            if (turn >= 3)
+            {
+                var attacker = new FixtureInstanceId($"S{(int)seat}-C0001");
+                var enemy = $"S{(int)opponent.Seat}";
+                combatChoices =
+                [
+                    new(new FixtureAction.DeclareAttack(attacker, new FixtureAttackTarget.Being(new($"{enemy}-C0001"))), new(0, 0, 1)),
+                    .. Enumerable.Range(1, 3).Select(index => new FixtureCandidate(
+                        new FixtureAction.DeclareAttack(attacker, new FixtureAttackTarget.Shrine(new($"{enemy}-{index}"))), new(0, 0, 1))),
+                    finish,
+                ];
+            }
             Require(combat.Seats[(int)seat - 1].Resources.StandardAssaultsRemaining == 2 &&
-                combat.Decision!.Candidates.SequenceEqual([new(new FixtureAction.Advance(), default)]),
-                "Combat must open with two Standard Assaults and the finish choice.");
+                combat.Decision!.Candidates.SequenceEqual(combatChoices),
+                "Combat must open with two Standard Assaults, ready attacker choices and finish last.");
             Commit(host, actor, new FixtureAction.Advance());
             RequireWindow(actor, FixtureWindow.Main2, turn);
             var otherFeedback = opponent.Refresh().OwnFeedback;

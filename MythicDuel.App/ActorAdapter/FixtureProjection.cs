@@ -1,4 +1,5 @@
 using System.Collections.Immutable;
+using MythicDuel.Engine.FixtureCombat.Calculation;
 using MythicDuel.Engine.FixtureContracts;
 using MythicDuel.Engine.FixtureTurns;
 using MythicDuel.Engine.Session;
@@ -33,6 +34,8 @@ internal static class FixtureProjection
         ImmutableArray<string> publicFeedback = position.LastPlay is { } played
             ? [$"{played.Seat} played {setup.Definition(played.Definition).Name} ({played.Card.Value})."]
             : [];
+        if (!position.LastCombat.IsDefaultOrEmpty)
+            publicFeedback = publicFeedback.AddRange(position.LastCombat.Select(DescribeCombat));
 
         return new(viewer, default, position.Turn, position.ActiveSeat, position.Window, required,
             [.. position.Seats.Select(seat => SeatView(setup, seat))],
@@ -41,6 +44,27 @@ internal static class FixtureProjection
             [.. receipts.Select(receipt => FixtureActorAdapter.Translate(new(receipt.Key.Command.Value),
                 receipt.Status, receipt.ReasonCode))]);
     }
+
+    private static string DescribeCombat(FixtureCombatFact fact) => fact switch
+    {
+        FixtureCombatFact.AttackDeclared attack =>
+            $"{attack.Seat} declared {attack.Attacker.Value} against {TargetName(attack.Target)}.",
+        FixtureCombatFact.BeingDamaged damage =>
+            FormattableString.Invariant($"{damage.Being.Value} took {damage.Amount} damage."),
+        FixtureCombatFact.BeingDiscarded removed => $"{removed.Being.Value} moved to {removed.Owner} Discard.",
+        FixtureCombatFact.ShrineDamaged damage =>
+            FormattableString.Invariant($"{damage.Shrine.Value} took {damage.Amount} damage."),
+        FixtureCombatFact.ShrineBroken broken => $"{broken.Shrine.Value} broke.",
+        FixtureCombatFact.DuelWon won => $"{won.Result.Winner} won.",
+        _ => throw new ArgumentOutOfRangeException(nameof(fact)),
+    };
+
+    private static string TargetName(FixtureAttackTarget target) => target switch
+    {
+        FixtureAttackTarget.Being being => being.Id.Value,
+        FixtureAttackTarget.Shrine shrine => shrine.Id.Value,
+        _ => throw new ArgumentOutOfRangeException(nameof(target)),
+    };
 
     private static FixtureSeatView SeatView(FixtureSetup setup, DuelSeat seat)
     {

@@ -7,6 +7,7 @@ using Raqia.Runtime.Contracts;
 using Raqia.Runtime.Contracts.Actions;
 using Raqia.Runtime.Contracts.Commands;
 using Raqia.Runtime.Contracts.Operations;
+using CombatCalculation = MythicDuel.Engine.FixtureCombat.Calculation.FixtureCombat;
 
 namespace MythicDuel.Engine.FixtureTurns;
 
@@ -72,7 +73,8 @@ public static class FixtureTurnActions
         {
             FixtureWindow.Main1 or FixtureWindow.Main2 =>
                 FixturePlay.Candidates(setup, position, seat).Add(new(new FixtureAction.Advance(), default)),
-            FixtureWindow.Combat => [new(new FixtureAction.Advance(), default)],
+            FixtureWindow.Combat => CombatCalculation.Candidates(position, seat).Add(new(new FixtureAction.Advance(), default)),
+            FixtureWindow.PendingDefense => CombatCalculation.Candidates(position, seat),
             FixtureWindow.Retain => [.. position.For(seat).Hand.OrderBy(card => card.Id.Value, StringComparer.Ordinal)
                 .Select(card => new FixtureCandidate(new FixtureAction.RetainOne(card.Id), default)),
                 new(new FixtureAction.RetainNone(), default)],
