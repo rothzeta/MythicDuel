@@ -179,21 +179,82 @@ CheckAttacks(spent, [], allTargets);
 Reject("Spent budget", spent, Seat1, new("d-12"), shrineAttack, FixtureCombatRejection.NoAssaultsRemaining);
 Console.WriteLine("Declaration controls: wrong, missing, off-Battlefield and broken targets, opposing/exhausted/new attackers and spent budget preserve the input.");
 
-var reversed = Prepare() with { Turn = 5, ActiveSeat = Seat2, Decision = new(Seat2, 12) };
-var seat2Side = reversed.For(Seat2);
-var seat2Being = Being(reversed, a);
-reversed = reversed.WithSeat(reversed.For(Seat1) with { PersonalTurn = 2, MaximumOfferings = 2 })
-    .WithSeat(seat2Side with
+// At seed 123, Seat1 plays X and Y on turn 1. Seat2 plays A, B and C on turn 4.
+// On turn 5, C spends the first Assault against S1-1 and Seat1 passes.
+var seat2Opening = setup.CreatePosition();
+var openingSeat1 = seat2Opening.For(Seat1);
+var openingSeat2 = seat2Opening.For(Seat2);
+var firstShrine = openingSeat1.Shrines[0];
+var reversed = seat2Opening with
+{
+    Turn = 5,
+    ActiveSeat = Seat2,
+    Window = FixtureWindow.Combat,
+    Decision = new(Seat2, 25),
+    LastPlay = new(5, Seat2, c, openingSeat2.Hand[2].Definition),
+    LastCombat = [new ShrineDamaged(firstShrine.Id, 2, 2)],
+    Seats =
+    [
+        openingSeat1 with
+        {
+            PersonalTurn = 2, Offerings = 2, MaximumOfferings = 2, StandardAssaultsRemaining = 2,
+            Deck = [],
+            Hand = [openingSeat1.Hand[2]],
+            Battlefield = [new(openingSeat1.Hand[0], 1, 0, true), new(openingSeat1.Hand[1], 1, 0, true)],
+            Discard = [openingSeat1.Deck[0], openingSeat1.Hand[3], openingSeat1.Hand[4]],
+            Shrines = openingSeat1.Shrines.SetItem(0, firstShrine with { Damage = 2 }),
+        },
+        openingSeat2 with
+        {
+            PersonalTurn = 3, Offerings = 3, MaximumOfferings = 3, StandardAssaultsRemaining = 1,
+            Deck = [],
+            Hand = [openingSeat2.Deck[0], openingSeat2.Hand[3], openingSeat2.Hand[4]],
+            Battlefield =
+            [
+                new(openingSeat2.Hand[0], 4, 0, true),
+                new(openingSeat2.Hand[1], 4, 0, true),
+                new(openingSeat2.Hand[2], 4, 0, false),
+            ],
+        },
+    ],
+};
+FixtureSeat[] openingInitiative = [Seat1, Seat2, Seat1, Seat2, Seat2];
+Require(reversed.Turn == openingInitiative.Length && reversed.ActiveSeat == openingInitiative[^1] &&
+    reversed.Window == FixtureWindow.Combat && reversed.Decision?.Actor == Seat2 && reversed.PendingAttack is null,
+    "Seat2 setup: Seat2 must own the turn 5 Combat decision.");
+foreach (var side in reversed.Seats)
+{
+    var lastReady = Array.LastIndexOf(openingInitiative, side.Seat) + 1;
+    Require(side.PersonalTurn == openingInitiative.Count(seat => seat == side.Seat) &&
+        side.MaximumOfferings == side.PersonalTurn,
+        $"Seat2 setup: {side.Seat} must have the personal turn and Offering maximum for turn 5.");
+    foreach (var being in side.Battlefield)
     {
-        Battlefield = seat2Side.Battlefield.Replace(seat2Being, seat2Being with { EnteredOnTurn = 4 }),
-    });
+        Require(being.Card.Owner == side.Seat && being.EnteredOnTurn >= 1 && being.EnteredOnTurn <= lastReady &&
+            openingInitiative[being.EnteredOnTurn - 1] == side.Seat,
+            $"Seat2 setup: {being.Card.Id.Value} entered on turn {being.EnteredOnTurn}, outside {side.Seat}'s turns.");
+        var isReady = being.EnteredOnTurn < lastReady && being.Card.Id != c;
+        Require(being.IsReady == isReady,
+            $"Seat2 setup: {being.Card.Id.Value} readiness disagrees with Ready on turn {lastReady} and C's Assault.");
+    }
+}
+Require(reversed.For(Seat2).StandardAssaultsRemaining == 1 && Being(reversed, c).EnteredOnTurn < reversed.Turn,
+    "Seat2 setup: C can spend the first Assault, leaving one Assault for A.");
+Require(Being(reversed, a).IsReady && Being(reversed, x).IsReady,
+    "Seat2 setup: A must be ready to attack and X ready before it is targeted.");
 var seat2Attack = new FixtureAction.DeclareAttack(a, new FixtureAttackTarget.Being(x));
 var seat2Expected = reversed with
 {
-    Decision = new(Seat2, 13),
-    Seats = [reversed.For(Seat1) with { Battlefield = [Being(reversed, x) with { Damage = 1 }, Being(reversed, y)] },
-        reversed.For(Seat2) with { StandardAssaultsRemaining = 0,
-            Battlefield = [Being(reversed, a) with { Damage = 3, IsReady = false }, Being(reversed, b), Being(reversed, c)] }],
+    Decision = new(Seat2, 26),
+    Seats =
+    [
+        reversed.For(Seat1) with { Battlefield = [Being(reversed, x) with { Damage = 1 }, Being(reversed, y)] },
+        reversed.For(Seat2) with
+        {
+            StandardAssaultsRemaining = 0,
+            Battlefield = [Being(reversed, a) with { Damage = 3, IsReady = false }, Being(reversed, b), Being(reversed, c)],
+        },
+    ],
 };
 Accept("Seat2 declares direct attack", reversed, seat2Attack, seat2Expected, charge,
     new AttackDeclared(Seat2, a, seat2Attack.Target), new BeingDamaged(x, 1, 1), new BeingDamaged(a, 3, 3));
