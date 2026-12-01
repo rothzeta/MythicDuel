@@ -1,0 +1,1013 @@
+{
+  "TurnLimit": [
+    {
+      "Seed": 123,
+      "Seat1": {
+        "Id": "Red",
+        "DeckName": "red-hunter-evolution",
+        "Faction": "Red",
+        "Broken": 0
+      },
+      "Seat2": {
+        "Id": "Iron",
+        "DeckName": "iron-snarecraft-control",
+        "Faction": "Iron",
+        "Broken": 0
+      },
+      "ExecutedTurns": 80,
+      "CountedTurns": 80,
+      "LastTurnNumber": 80,
+      "ReportedTurnCount": 81,
+      "EndReason": "Timeout",
+      "Outcome": "AdjudicatedRed",
+      "WinnerId": "Red",
+      "WinnerSeat": "Seat1",
+      "ReportedWinner": "red-hunter-evolution",
+      "AdjudicatedWinner": "red-hunter-evolution",
+      "TimeoutDraws": 0,
+      "TimeoutAdjudicatedRed": 1,
+      "TimeoutAdjudicatedIron": 0
+    },
+    {
+      "Seed": 123,
+      "Seat1": {
+        "Id": "Red",
+        "DeckName": "iron-snarecraft-control",
+        "Faction": "Iron",
+        "Broken": 0
+      },
+      "Seat2": {
+        "Id": "Iron",
+        "DeckName": "red-hunter-evolution",
+        "Faction": "Red",
+        "Broken": 0
+      },
+      "ExecutedTurns": 80,
+      "CountedTurns": 80,
+      "LastTurnNumber": 80,
+      "ReportedTurnCount": 81,
+      "EndReason": "Timeout",
+      "Outcome": "AdjudicatedRed",
+      "WinnerId": "Red",
+      "WinnerSeat": "Seat1",
+      "ReportedWinner": "iron-snarecraft-control",
+      "AdjudicatedWinner": "iron-snarecraft-control",
+      "TimeoutDraws": 0,
+      "TimeoutAdjudicatedRed": 1,
+      "TimeoutAdjudicatedIron": 0
+    },
+    {
+      "Seed": 123,
+      "Seat1": {
+        "Id": "Red",
+        "DeckName": "iron-snarecraft-control",
+        "Faction": "Iron",
+        "Broken": 0
+      },
+      "Seat2": {
+        "Id": "Iron",
+        "DeckName": "iron-snarecraft-control",
+        "Faction": "Iron",
+        "Broken": 0
+      },
+      "ExecutedTurns": 80,
+      "CountedTurns": 80,
+      "LastTurnNumber": 80,
+      "ReportedTurnCount": 81,
+      "EndReason": "Timeout",
+      "Outcome": "AdjudicatedRed",
+      "WinnerId": "Red",
+      "WinnerSeat": "Seat1",
+      "ReportedWinner": "iron-snarecraft-control",
+      "AdjudicatedWinner": "iron-snarecraft-control",
+      "TimeoutDraws": 0,
+      "TimeoutAdjudicatedRed": 1,
+      "TimeoutAdjudicatedIron": 0
+    },
+    {
+      "Seed": 123,
+      "Seat1": {
+        "Id": "Red",
+        "DeckName": "iron-snarecraft-control",
+        "Faction": "Iron",
+        "Broken": 1
+      },
+      "Seat2": {
+        "Id": "Iron",
+        "DeckName": "red-hunter-evolution",
+        "Faction": "Red",
+        "Broken": 1
+      },
+      "ExecutedTurns": 80,
+      "CountedTurns": 80,
+      "LastTurnNumber": 80,
+      "ReportedTurnCount": 81,
+      "EndReason": "Timeout",
+      "Outcome": "AdjudicatedRed",
+      "WinnerId": "Red",
+      "WinnerSeat": "Seat1",
+      "ReportedWinner": "iron-snarecraft-control",
+      "AdjudicatedWinner": "iron-snarecraft-control",
+      "TimeoutDraws": 0,
+      "TimeoutAdjudicatedRed": 1,
+      "TimeoutAdjudicatedIron": 0
+    },
+    {
+      "Seed": 123,
+      "Seat1": {
+        "Id": "Red",
+        "DeckName": "iron-snarecraft-control",
+        "Faction": "Iron",
+        "Broken": 1
+      },
+      "Seat2": {
+        "Id": "Iron",
+        "DeckName": "red-hunter-evolution",
+        "Faction": "Red",
+        "Broken": 0
+      },
+      "ExecutedTurns": 80,
+      "CountedTurns": 80,
+      "LastTurnNumber": 80,
+      "ReportedTurnCount": 81,
+      "EndReason": "Timeout",
+      "Outcome": "AdjudicatedIron",
+      "WinnerId": "Iron",
+      "WinnerSeat": "Seat2",
+      "ReportedWinner": "red-hunter-evolution",
+      "AdjudicatedWinner": "red-hunter-evolution",
+      "TimeoutDraws": 0,
+      "TimeoutAdjudicatedRed": 0,
+      "TimeoutAdjudicatedIron": 1
+    }
+  ],
+  "Smith": [
+    {
+      "DiscountAlreadyUsed": false,
+      "Seat": "Seat2",
+      "ExpectedHost": 59,
+      "NamedHosts": [
+        {
+          "DefinitionId": "iron.bonecrackercub",
+          "Id": 59,
+          "AttachedRelicId": 62
+        },
+        {
+          "DefinitionId": "iron.packharrier",
+          "Id": 60,
+          "AttachedRelicId": null
+        }
+      ],
+      "ChosenSpearId": 62,
+      "BeforeSpendingCandidateHosts": [
+        59,
+        60
+      ],
+      "FinalSpearHost": 59,
+      "FinalSpearZone": "Attached",
+      "EndOfferings": 0,
+      "SmithOfferingDiscountSaved": 1,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "CardPlayed",
+          "Message": "Iron Guard entered the battlefield.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "CardPlayed",
+          "Message": "Bone Spear attached to Bone-Cracker Cub.",
+          "Data": null
+        }
+      ]
+    },
+    {
+      "DiscountAlreadyUsed": false,
+      "Seat": "Seat2",
+      "ExpectedHost": 60,
+      "NamedHosts": [
+        {
+          "DefinitionId": "iron.bonecrackercub",
+          "Id": 59,
+          "AttachedRelicId": null
+        },
+        {
+          "DefinitionId": "iron.packharrier",
+          "Id": 60,
+          "AttachedRelicId": 62
+        }
+      ],
+      "ChosenSpearId": 62,
+      "BeforeSpendingCandidateHosts": [
+        59,
+        60
+      ],
+      "FinalSpearHost": 60,
+      "FinalSpearZone": "Attached",
+      "EndOfferings": 0,
+      "SmithOfferingDiscountSaved": 1,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "CardPlayed",
+          "Message": "Iron Guard entered the battlefield.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "CardPlayed",
+          "Message": "Bone Spear attached to Pack Harrier.",
+          "Data": null
+        }
+      ]
+    },
+    {
+      "DiscountAlreadyUsed": true,
+      "Seat": "Seat2",
+      "ExpectedHost": 59,
+      "NamedHosts": [
+        {
+          "DefinitionId": "iron.bonecrackercub",
+          "Id": 59,
+          "AttachedRelicId": null
+        },
+        {
+          "DefinitionId": "iron.packharrier",
+          "Id": 60,
+          "AttachedRelicId": 62
+        }
+      ],
+      "ChosenSpearId": 63,
+      "BeforeSpendingCandidateHosts": [
+        59,
+        60
+      ],
+      "FinalSpearHost": null,
+      "FinalSpearZone": "Discard",
+      "EndOfferings": 0,
+      "SmithOfferingDiscountSaved": 1,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "CardPlayed",
+          "Message": "Bone Spear attached to Pack Harrier.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "CardPlayed",
+          "Message": "Iron Guard entered the battlefield.",
+          "Data": null
+        }
+      ]
+    }
+  ],
+  "MilkAndAsh": [
+    {
+      "InitialMemory": 0,
+      "RequestedShrine": "red.shrine.baobab",
+      "Recipient": null,
+      "EndOfferings": 1,
+      "EndMemory": 0,
+      "RiteZone": "Discard",
+      "BeforeCombatMain2Candidates": [
+        {
+          "ShrineName": null,
+          "UnitId": null,
+          "Kind": "PlayRite",
+          "CardId": 60
+        }
+      ],
+      "ShrineDamage": [
+        {
+          "DefinitionId": "red.shrine.baobab",
+          "Damage": 4
+        },
+        {
+          "DefinitionId": "red.shrine.rootstone",
+          "Damage": 0
+        },
+        {
+          "DefinitionId": "red.shrine.moonlitroots",
+          "Damage": 0
+        }
+      ],
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "Young Hunter attacks Iron Hyena Den.",
+          "Data": null
+        }
+      ]
+    },
+    {
+      "InitialMemory": 1,
+      "RequestedShrine": "red.shrine.baobab",
+      "Recipient": "red.shrine.baobab",
+      "EndOfferings": 0,
+      "EndMemory": 0,
+      "RiteZone": "Forgotten",
+      "BeforeCombatMain2Candidates": [
+        {
+          "ShrineName": null,
+          "UnitId": null,
+          "Kind": "PlayRite",
+          "CardId": 60
+        }
+      ],
+      "ShrineDamage": [
+        {
+          "DefinitionId": "red.shrine.baobab",
+          "Damage": 1
+        },
+        {
+          "DefinitionId": "red.shrine.rootstone",
+          "Damage": 0
+        },
+        {
+          "DefinitionId": "red.shrine.moonlitroots",
+          "Damage": 0
+        }
+      ],
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "Young Hunter attacks Iron Hyena Den.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "OfferingSpent",
+          "Message": "Spent 1 Offerings on Offering of Milk and Ash.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "MemorySpent",
+          "Message": "Spent 1 Memory on Offering of Milk and Ash.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "ShrineRestored",
+          "Message": "Shrine of the Red Baobab restored by 3 (Offering of Milk and Ash.).",
+          "Data": null
+        }
+      ]
+    },
+    {
+      "InitialMemory": 1,
+      "RequestedShrine": "red.shrine.rootstone",
+      "Recipient": "red.shrine.baobab",
+      "EndOfferings": 0,
+      "EndMemory": 0,
+      "RiteZone": "Forgotten",
+      "BeforeCombatMain2Candidates": [
+        {
+          "ShrineName": null,
+          "UnitId": null,
+          "Kind": "PlayRite",
+          "CardId": 60
+        }
+      ],
+      "ShrineDamage": [
+        {
+          "DefinitionId": "red.shrine.baobab",
+          "Damage": 1
+        },
+        {
+          "DefinitionId": "red.shrine.rootstone",
+          "Damage": 3
+        },
+        {
+          "DefinitionId": "red.shrine.moonlitroots",
+          "Damage": 0
+        }
+      ],
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "Young Hunter attacks Iron Hyena Den.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "OfferingSpent",
+          "Message": "Spent 1 Offerings on Offering of Milk and Ash.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "MemorySpent",
+          "Message": "Spent 1 Memory on Offering of Milk and Ash.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "ShrineRestored",
+          "Message": "Shrine of the Red Baobab restored by 3 (Offering of Milk and Ash.).",
+          "Data": null
+        }
+      ]
+    }
+  ],
+  "RedMoon": [
+    {
+      "Name": "same-turn",
+      "Seed": 123,
+      "Caster": {
+        "Seat": "Seat1",
+        "Faction": "Red",
+        "LegacyId": "Red"
+      },
+      "Defender": {
+        "Seat": "Seat2",
+        "Faction": "Iron",
+        "LegacyId": "Iron"
+      },
+      "Rite": {
+        "DefinitionId": "red.ritualofredmoon",
+        "Id": 59,
+        "FinalZone": "Forgotten"
+      },
+      "Attacker": {
+        "DefinitionId": "red.baobabguardian",
+        "Id": 60
+      },
+      "Target": {
+        "DefinitionId": "iron.ironguard",
+        "Id": 61,
+        "BaseVitality": 3,
+        "ZoneAfterFirstTurn": "Discard",
+        "DamageAfterFirstTurn": 4,
+        "FinalZone": "Discard"
+      },
+      "CasterOfferingsAfterFirstTurn": 0,
+      "CasterMemoryAfterFirstTurn": 0,
+      "FinalCasterMemory": 0,
+      "FinalDefenderMemory": 0,
+      "RiteAwards": 0,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDrawn",
+          "Message": "Ritual of Red Moon drawn from draw phase.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Ritual of Red Moon.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardPlayed",
+          "Message": "Ritual of Red Moon resolved.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "DamageDealt",
+          "Message": "Ritual of Red Moon deals 2 to Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardForgotten",
+          "Message": "Ritual of Red Moon moved to Forgotten (rite resolved).",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "Baobab Guardian attacks Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "UnitDied",
+          "Message": "Iron Guard died in combat.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDiscarded",
+          "Message": "Ritual of Red Moon discarded at end step.",
+          "Data": null
+        }
+      ],
+      "Turns": [
+        {
+          "TurnNumber": 1,
+          "Player": "Red",
+          "Main1Actions": [
+            "Main 1: resolved Ritual of Red Moon (dealt 2 to Iron Guard)"
+          ],
+          "Attacks": [
+            {
+              "Attacker": "Baobab Guardian",
+              "Target": "Iron Guard",
+              "Defender": "Iron Guard",
+              "PreparedTriggers": [],
+              "Calculations": [
+                "Wounded reduces Iron Guard from 2 to 1.",
+                "Baobab Guardian becomes Wounded."
+              ],
+              "DamageEvents": [
+                "Iron Guard deals 1 to Baobab Guardian.",
+                "Baobab Guardian deals 2 to Iron Guard."
+              ],
+              "Result": "Baobab Guardian survives, Iron Guard removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "immediate",
+      "Seed": 123,
+      "Caster": {
+        "Seat": "Seat1",
+        "Faction": "Red",
+        "LegacyId": "Red"
+      },
+      "Defender": {
+        "Seat": "Seat2",
+        "Faction": "Iron",
+        "LegacyId": "Iron"
+      },
+      "Rite": {
+        "DefinitionId": "red.ritualofredmoon",
+        "Id": 59,
+        "FinalZone": "Forgotten"
+      },
+      "Attacker": {
+        "DefinitionId": "red.baobabguardian",
+        "Id": 60
+      },
+      "Target": {
+        "DefinitionId": "iron.ironhyenaraider",
+        "Id": 61,
+        "BaseVitality": 2,
+        "ZoneAfterFirstTurn": "Discard",
+        "DamageAfterFirstTurn": 2,
+        "FinalZone": "Discard"
+      },
+      "CasterOfferingsAfterFirstTurn": 0,
+      "CasterMemoryAfterFirstTurn": 1,
+      "FinalCasterMemory": 1,
+      "FinalDefenderMemory": 0,
+      "RiteAwards": 1,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDrawn",
+          "Message": "Ritual of Red Moon drawn from draw phase.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Ritual of Red Moon.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardPlayed",
+          "Message": "Ritual of Red Moon resolved.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "DamageDealt",
+          "Message": "Ritual of Red Moon deals 2 to Iron Hyena Raider.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "UnitDied",
+          "Message": "Iron Hyena Raider died from Ritual of Red Moon.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "MemoryGained",
+          "Message": "Gained 1 Memory (Ritual of Red Moon gained Memory.).",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardForgotten",
+          "Message": "Ritual of Red Moon moved to Forgotten (rite resolved).",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDiscarded",
+          "Message": "Ritual of Red Moon discarded at end step.",
+          "Data": null
+        }
+      ],
+      "Turns": [
+        {
+          "TurnNumber": 1,
+          "Player": "Red",
+          "Main1Actions": [
+            "Main 1: resolved Ritual of Red Moon (dealt 2 to Iron Hyena Raider, destroyed it, gained 1 Memory)"
+          ],
+          "Attacks": []
+        }
+      ]
+    },
+    {
+      "Name": "expiry",
+      "Seed": 123,
+      "Caster": {
+        "Seat": "Seat1",
+        "Faction": "Red",
+        "LegacyId": "Red"
+      },
+      "Defender": {
+        "Seat": "Seat2",
+        "Faction": "Iron",
+        "LegacyId": "Iron"
+      },
+      "Rite": {
+        "DefinitionId": "red.ritualofredmoon",
+        "Id": 59,
+        "FinalZone": "Forgotten"
+      },
+      "Attacker": {
+        "DefinitionId": "red.baobabguardian",
+        "Id": 60
+      },
+      "Target": {
+        "DefinitionId": "iron.ironguard",
+        "Id": 61,
+        "BaseVitality": 3,
+        "ZoneAfterFirstTurn": "Battlefield",
+        "DamageAfterFirstTurn": 0,
+        "FinalZone": "Discard"
+      },
+      "CasterOfferingsAfterFirstTurn": 0,
+      "CasterMemoryAfterFirstTurn": 0,
+      "FinalCasterMemory": 0,
+      "FinalDefenderMemory": 0,
+      "RiteAwards": 0,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDrawn",
+          "Message": "Ritual of Red Moon drawn from draw phase.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Ritual of Red Moon.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardPlayed",
+          "Message": "Ritual of Red Moon resolved.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "DamageDealt",
+          "Message": "Ritual of Red Moon deals 2 to Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardForgotten",
+          "Message": "Ritual of Red Moon moved to Forgotten (rite resolved).",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDiscarded",
+          "Message": "Ritual of Red Moon discarded at end step.",
+          "Data": null
+        },
+        {
+          "Turn": 3,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "Baobab Guardian attacks Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 3,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "Baobab Guardian attacks Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 3,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "UnitDied",
+          "Message": "Iron Guard died in combat.",
+          "Data": null
+        }
+      ],
+      "Turns": [
+        {
+          "TurnNumber": 1,
+          "Player": "Red",
+          "Main1Actions": [
+            "Main 1: resolved Ritual of Red Moon (dealt 2 to Iron Guard)"
+          ],
+          "Attacks": []
+        },
+        {
+          "TurnNumber": 2,
+          "Player": "Iron",
+          "Main1Actions": [],
+          "Attacks": []
+        },
+        {
+          "TurnNumber": 3,
+          "Player": "Red",
+          "Main1Actions": [],
+          "Attacks": [
+            {
+              "Attacker": "Baobab Guardian",
+              "Target": "Iron Guard",
+              "Defender": "Iron Guard",
+              "PreparedTriggers": [],
+              "Calculations": [
+                "Baobab Guardian becomes Wounded.",
+                "Iron Guard becomes Wounded."
+              ],
+              "DamageEvents": [
+                "Iron Guard deals 2 to Baobab Guardian.",
+                "Baobab Guardian deals 2 to Iron Guard."
+              ],
+              "Result": "Baobab Guardian survives, Iron Guard survives"
+            },
+            {
+              "Attacker": "Baobab Guardian",
+              "Target": "Iron Guard",
+              "Defender": "Iron Guard",
+              "PreparedTriggers": [],
+              "Calculations": [
+                "Wounded reduces Iron Guard from 2 to 1.",
+                "Baobab Guardian becomes Wounded."
+              ],
+              "DamageEvents": [
+                "Iron Guard deals 1 to Baobab Guardian.",
+                "Baobab Guardian deals 2 to Iron Guard."
+              ],
+              "Result": "Baobab Guardian survives, Iron Guard removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "same-turn-with-River-Hunter",
+      "Seed": 123,
+      "Caster": {
+        "Seat": "Seat1",
+        "Faction": "Red",
+        "LegacyId": "Red"
+      },
+      "Defender": {
+        "Seat": "Seat2",
+        "Faction": "Iron",
+        "LegacyId": "Iron"
+      },
+      "Rite": {
+        "DefinitionId": "red.ritualofredmoon",
+        "Id": 59,
+        "FinalZone": "Forgotten"
+      },
+      "Attacker": {
+        "DefinitionId": "red.riverhunter",
+        "Id": 60
+      },
+      "Target": {
+        "DefinitionId": "iron.ironguard",
+        "Id": 61,
+        "BaseVitality": 3,
+        "ZoneAfterFirstTurn": "Discard",
+        "DamageAfterFirstTurn": 5,
+        "FinalZone": "Discard"
+      },
+      "CasterOfferingsAfterFirstTurn": 0,
+      "CasterMemoryAfterFirstTurn": 1,
+      "FinalCasterMemory": 1,
+      "FinalDefenderMemory": 0,
+      "RiteAwards": 0,
+      "Events": [
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDrawn",
+          "Message": "Ritual of Red Moon drawn from draw phase.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "OfferingSpent",
+          "Message": "Spent 2 Offerings on Ritual of Red Moon.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardPlayed",
+          "Message": "Ritual of Red Moon resolved.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "DamageDealt",
+          "Message": "Ritual of Red Moon deals 2 to Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardForgotten",
+          "Message": "Ritual of Red Moon moved to Forgotten (rite resolved).",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "AttackDeclared",
+          "Message": "River Hunter attacks Iron Guard.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Iron",
+          "Type": "UnitDied",
+          "Message": "Iron Guard died in combat.",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "MemoryGained",
+          "Message": "Gained 1 Memory (River Hunter destroyed an enemy.).",
+          "Data": null
+        },
+        {
+          "Turn": 1,
+          "Phase": 1,
+          "Player": "Red",
+          "Type": "CardDiscarded",
+          "Message": "Ritual of Red Moon discarded at end step.",
+          "Data": null
+        }
+      ],
+      "Turns": [
+        {
+          "TurnNumber": 1,
+          "Player": "Red",
+          "Main1Actions": [
+            "Main 1: resolved Ritual of Red Moon (dealt 2 to Iron Guard)"
+          ],
+          "Attacks": [
+            {
+              "Attacker": "River Hunter",
+              "Target": "Iron Guard",
+              "Defender": "Iron Guard",
+              "PreparedTriggers": [],
+              "Calculations": [
+                "Wounded reduces Iron Guard from 2 to 1.",
+                "River Hunter becomes Wounded."
+              ],
+              "DamageEvents": [
+                "Iron Guard deals 1 to River Hunter.",
+                "River Hunter deals 3 to Iron Guard."
+              ],
+              "Result": "River Hunter survives, Iron Guard removed"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

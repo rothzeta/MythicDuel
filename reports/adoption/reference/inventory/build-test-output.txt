@@ -1,0 +1,83 @@
+Reference build, exit 0
+
+  Determining projects to restore...
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/MythicDuel.Engine.csproj (in 139 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Core/MythicDuel.Core.csproj (in 139 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Sim/MythicDuel.Sim.csproj (in 154 ms).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Sim/MythicDuel.Engine.Sim.csproj (in 154 ms).
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.slnx]
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.slnx]
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj (in 5.66 sec).
+  Restored /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj (in 5.66 sec).
+  MythicDuel.Core -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Core/bin/Debug/net10.0/MythicDuel.Core.dll
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/MythicDuel.Engine.csproj]
+  MythicDuel.Engine -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  MythicDuel.Engine.Sim -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Sim/bin/Debug/net10.0/MythicDuel.Engine.Sim.dll
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.
+  MythicDuel.Engine.Tests -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll
+  MythicDuel.Sim -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Sim/bin/Debug/net10.0/MythicDuel.Sim.dll
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.
+  MythicDuel.Tests -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll
+
+Build succeeded.
+
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.slnx]
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.slnx]
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/Bots/RandomLegalBot.cs(11,45): warning CS8603: Possible null reference return. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/MythicDuel.Engine.csproj]
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.
+    5 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:21.82
+
+VSTest under default sandbox, exit 1
+
+  Determining projects to restore...
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.slnx]
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json. [/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.slnx]
+  All projects are up-to-date for restore.
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/MythicDuel.Engine.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.
+  MythicDuel.Engine -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine/bin/Debug/net10.0/MythicDuel.Engine.dll
+  MythicDuel.Engine.Tests -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll
+Test run for /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+System.Net.Sockets.SocketException (13): Permission denied
+   at System.Net.Sockets.Socket..ctor(AddressFamily addressFamily, SocketType socketType, ProtocolType protocolType)
+   at System.Net.Sockets.TcpListener..ctor(IPEndPoint localEP)
+   at Microsoft.VisualStudio.TestPlatform.CommunicationUtilities.SocketServer.Start(String endPoint) in /_/src/vstest/src/Microsoft.TestPlatform.CommunicationUtilities/SocketServer.cs:line 63
+   at Microsoft.VisualStudio.TestPlatform.CommunicationUtilities.TestRequestSender.InitializeCommunication() in /_/src/vstest/src/Microsoft.TestPlatform.CommunicationUtilities/TestRequestSender.cs:line 168
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyOperationManager.SetupChannel(IEnumerable`1 sources, String runSettings) in /_/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyOperationManager.cs:line 207
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyExecutionManager.InitializeTestRun(TestRunCriteria testRunCriteria, IInternalTestRunEventsHandler eventHandler) in /_/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyExecutionManager.cs:line 184
+Results File: /tmp/mythicduel-md-001r.lLIdXM/test-results/reference_net10.0_20261201171504.trx
+
+Test Run Aborted.
+/opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/MythicDuel.Tests.csproj : warning NU1900: Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.
+  MythicDuel.Core -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Core/bin/Debug/net10.0/MythicDuel.Core.dll
+  MythicDuel.Sim -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Sim/bin/Debug/net10.0/MythicDuel.Sim.dll
+  MythicDuel.Tests -> /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll
+Test run for /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+System.Net.Sockets.SocketException (13): Permission denied
+   at System.Net.Sockets.Socket..ctor(AddressFamily addressFamily, SocketType socketType, ProtocolType protocolType)
+   at System.Net.Sockets.TcpListener..ctor(IPEndPoint localEP)
+   at Microsoft.VisualStudio.TestPlatform.CommunicationUtilities.SocketServer.Start(String endPoint) in /_/src/vstest/src/Microsoft.TestPlatform.CommunicationUtilities/SocketServer.cs:line 63
+   at Microsoft.VisualStudio.TestPlatform.CommunicationUtilities.TestRequestSender.InitializeCommunication() in /_/src/vstest/src/Microsoft.TestPlatform.CommunicationUtilities/TestRequestSender.cs:line 168
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyOperationManager.SetupChannel(IEnumerable`1 sources, String runSettings) in /_/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyOperationManager.cs:line 207
+   at Microsoft.VisualStudio.TestPlatform.CrossPlatEngine.Client.ProxyExecutionManager.InitializeTestRun(TestRunCriteria testRunCriteria, IInternalTestRunEventsHandler eventHandler) in /_/src/vstest/src/Microsoft.TestPlatform.CrossPlatEngine/Client/ProxyExecutionManager.cs:line 184
+Results File: /tmp/mythicduel-md-001r.lLIdXM/test-results/reference_net10.0_20261201171505.trx
+
+Test Run Aborted.
+
+VSTest with local IPC, exit 0
+
+Test run for /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Engine.Tests/bin/Debug/net10.0/MythicDuel.Engine.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: /tmp/mythicduel-md-001r.lLIdXM/test-results-permitted/reference_net10.0_20261201171533.trx
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 26 ms - MythicDuel.Engine.Tests.dll (net10.0)
+Test run for /opt/dev/MythicDuel-worktrees/mythicduel-m0-md-001r/MythicDuel.Tests/bin/Debug/net10.0/MythicDuel.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: /tmp/mythicduel-md-001r.lLIdXM/test-results-permitted/reference_net10.0_20261201171535.trx
+
+Passed!  - Failed:     0, Passed:    77, Skipped:     0, Total:    77, Duration: 570 ms - MythicDuel.Tests.dll (net10.0)
